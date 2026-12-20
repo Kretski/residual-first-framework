@@ -1,0 +1,88 @@
+{
+    "status":  "D1A_TIMING_AND_PREFIX_REPLAY_COMPLETE_REVIEW_REQUIRED",
+    "historical_tag":  "v3.0-stopped-0-edge",
+    "historical_commit":  "a6486bd4fc2047224cf193773a021ee8cb005ba1",
+    "repository_base":  "f5fb009ffad2295b993a15b07eb8a34351c83803",
+    "planned_branch":  "o4c-d1-engineering",
+    "readiness_report_sha256":  "c3d1c70ce367ef730746e4a0c603ec82476b8b971ab6994564f8a863c5e9690e",
+    "readiness_report_bytes":  739477,
+    "pilot_draft_sha256":  "c6f16565e4778dfcda8204ada377ae53377b75eb85ba6e22d3760000b0e03960",
+    "addendum_draft_sha256":  "8e6a28be81496f3ef360878f52df618069dc219c0ce5c5bd52f704de99fb9307",
+    "record_script_sha256":  "f2c28b8e4dd5f0611cb369ac4e6e07917000367ba92a8c4335b3ea45d870d2ca",
+    "capacity":  {
+                     "status":  "D1A_CAPACITY_BLOCKED_24H",
+                     "original_XPHM":  {
+                                           "attempts":  12,
+                                           "valid":  12,
+                                           "min_seconds":  1.97,
+                                           "mean_seconds":  2.1821666666666668,
+                                           "p90_seconds_nearest_rank":  2.519,
+                                           "max_seconds":  2.533,
+                                           "sum_seconds":  26.186
+                                       },
+                     "original_EOB":  {
+                                          "attempts":  48,
+                                          "valid":  20,
+                                          "min_seconds":  11.429,
+                                          "mean_seconds":  14.165354166666665,
+                                          "p90_seconds_nearest_rank":  16.741,
+                                          "max_seconds":  16.941,
+                                          "sum_seconds":  679.9369999999999
+                                      },
+                     "replay_XPHM":  {
+                                         "attempts":  12,
+                                         "valid":  12,
+                                         "min_seconds":  3.53,
+                                         "mean_seconds":  3.8097500000000006,
+                                         "p90_seconds_nearest_rank":  4.066,
+                                         "max_seconds":  4.362,
+                                         "sum_seconds":  45.717000000000006
+                                     },
+                     "replay_EOB":  {
+                                        "attempts":  48,
+                                        "valid":  48,
+                                        "min_seconds":  17.916,
+                                        "mean_seconds":  19.538437500000004,
+                                        "p90_seconds_nearest_rank":  21.029,
+                                        "max_seconds":  21.673,
+                                        "sum_seconds":  937.84500000000014
+                                    },
+                     "successful_generation_only_estimate_hours":  11.414669444444447,
+                     "full_attempt_cap_mean_estimate_hours":  22.829338888888895,
+                     "generation_planning_estimate_hours":  30.671666666666667,
+                     "generation_cap_hours_proposed_v03":  24,
+                     "margin_factor":  1.25,
+                     "planned_max_candidates":  7040,
+                     "planned_max_event_subspace_scans":  91520,
+                     "storage_and_scan_budget":  "NOT_VERIFIED",
+                     "scope":  "Three historical events only; estimate is not a guaranteed bound or representative validation.",
+                     "observed_host_free_bytes_at_review":  {
+                                                                "C":  14110900224,
+                                                                "D":  54619009024
+                                                            },
+                     "execution_authorized":  false
+                 },
+    "plan_ledger_sha256_external":  "4f95a4dc23600a70472b59e0cdb4ee749bbf3ee4c475ad7483fc150d877f7ec0",
+    "phase_report_sha256":  "88042dc25e05d404413f4308e646ff4c56b425bbcc343031dc201bcd57becfa3",
+    "convergence_report_sha256":  "fab0e85e6c12b90ade5ace00f0306269131677c71ec16d74de39dc9903cbcebb",
+    "replay_report_sha256":  "c2188e37decdcb45be1d8041e5f82146cb59b84bffc1905ddcf4ef5e8f6cb46d",
+    "capacity_probe_sha256":  "283aef28d27a32ac764fb1ada5455040f914100955ab98939bbff9efb733a763",
+    "summary":  {
+                    "events_completed":  44,
+                    "planned_events":  44,
+                    "timing_tests_completed":  308,
+                    "timing_tests_planned":  308,
+                    "original_residual_limits_met":  132,
+                    "proposed_residual_limits_met":  308,
+                    "proposed_delay_limits_met":  308,
+                    "prefix_reconstruction_events_passed":  44,
+                    "prefix_generation_attempts":  1408,
+                    "reference_generations":  44,
+                    "max_original_abs_residual":  0.6830149404924493,
+                    "max_proposed_abs_residual":  4.0220557618533212E-07,
+                    "max_proposed_delay_error_us":  9.0823048736228128E-05
+                },
+    "scientific_execution_authorized":  false,
+    "original_eob_raw_convergence_verdict":  "FAIL_PRESERVED",
+    "pilot_spec_status":  "V0.3_DRAFT_REVIEW_REQUIRED_CAPACITY_BLOCKED"
+}
