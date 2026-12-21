@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "stage": "historical_only_generation",
+  "candidate_start_inclusive": 8,
+  "candidate_end_exclusive": 48,
+  "required_per_pool": 20,
+  "pool_order": [
+    "calibration_XPHM",
+    "calibration_EOB",
+    "check_XPHM",
+    "check_EOB"
+  ],
+  "event_order": "frozen search then confirm; ledger order",
+  "max_candidates": 7040,
+  "required_waveforms": 3520,
+  "active_runner_limit_seconds": 129600.0,
+  "candidate_limit_seconds": 180.0,
+  "scan_budget_hours_conditional": 12,
+  "scan_count_conditional": 91520,
+  "retry_factors": [
+    1,
+    2,
+    4
+  ],
+  "forecast_margin": 1.25,
+  "prior_p90_seconds": {
+    "XPHM": 4.066,
+    "EOB": 21.029
+  },
+  "forecast_min_completed_events": 3,
+  "td_max_samples": 16777216,
+  "minimum_host_C_free_GiB": 8,
+  "minimum_run_free_GiB": 3,
+  "minimum_WSL_available_KiB": 524288,
+  "worker_rss_fraction": 0.8,
+  "raw_strain_access": false,
+  "o4c_access": false,
+  "noise_simulations": false,
+  "statistical_execution_authorized": false,
+  "duplicate_policy": "reject exact raw complex64 bytes matching any known engineering waveform or previously retained pilot array (global); consume candidate",
+  "resume_policy": "clean boundary pause only; no retry of recorded attempt; unclean termination blocks review"
+}
