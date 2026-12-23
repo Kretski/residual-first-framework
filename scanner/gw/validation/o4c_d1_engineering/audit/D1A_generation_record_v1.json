@@ -1,0 +1,53 @@
+{
+    "status":  "D1A_GENERATION_VERIFIED",
+    "run_id":  "6a90b051ca70ae34edcf2bf5faca13b12e69abd52f8def3fef6aa9a58624d0f3",
+    "freeze_commit":  "edf916ef292db7e6eedb71cafa1a458a66a1ff2e",
+    "manifest_sha256":  "a8cc78dbfb1b6161b4685bdf33414dfd1c8a0bba17724c6e63383c900bfdb647",
+    "state_sha256":  "d9b092b583efe0022e3b08d1ad5a118f5145fefe1e0f9f9afb2c1d0af9916e11",
+    "active_runner_seconds":  22421.386727966998,
+    "verification":  {
+                         "status":  "D1A_GENERATION_MANIFEST_REVERIFIED",
+                         "manifest_sha256":  "a8cc78dbfb1b6161b4685bdf33414dfd1c8a0bba17724c6e63383c900bfdb647",
+                         "summary":  {
+                                         "events_completed":  44,
+                                         "pools_completed":  176,
+                                         "pools_planned":  176,
+                                         "attempted":  3520,
+                                         "accepted":  3520,
+                                         "rejected":  0,
+                                         "duplicate_rejections":  0,
+                                         "family_timing":  {
+                                                               "XPHM":  {
+                                                                            "attempted":  1760,
+                                                                            "accepted":  1760,
+                                                                            "rejected":  0,
+                                                                            "rejection_rate":  0.0,
+                                                                            "count":  1760,
+                                                                            "median_s":  2.290152438498808,
+                                                                            "p95_s":  2.9225613250000606,
+                                                                            "max_s":  5.669531312999993,
+                                                                            "sum_s":  4086.9749456160407
+                                                                        },
+                                                               "EOB":  {
+                                                                           "attempted":  1760,
+                                                                           "accepted":  1760,
+                                                                           "rejected":  0,
+                                                                           "rejection_rate":  0.0,
+                                                                           "count":  1760,
+                                                                           "median_s":  9.725635257998874,
+                                                                           "p95_s":  12.143349122000018,
+                                                                           "max_s":  23.5311931870001,
+                                                                           "sum_s":  17788.76363989808
+                                                                       }
+                                                           },
+                                         "rejection_reasons":  {
+
+                                                               }
+                                     },
+                         "exact_overlap_count":  0,
+                         "scientific_execution_authorized":  false
+                     },
+    "statistical_independence_established":  false,
+    "scientific_execution_authorized":  false,
+    "o4c_access":  false
+}
