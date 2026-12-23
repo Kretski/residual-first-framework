@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "parent_generation_run_id": "6a90b051ca70ae34edcf2bf5faca13b12e69abd52f8def3fef6aa9a58624d0f3",
+  "parent_manifest_sha256": "a8cc78dbfb1b6161b4685bdf33414dfd1c8a0bba17724c6e63383c900bfdb647",
+  "historical_events": 44,
+  "cohorts": [
+    "search",
+    "confirm"
+  ],
+  "truths_sigma_cat": [
+    0.0,
+    0.5,
+    -0.5,
+    1.0,
+    -1.0,
+    2.0,
+    -2.0,
+    4.0,
+    -4.0,
+    8.0,
+    -8.0
+  ],
+  "trials": 40,
+  "check_order": [
+    "fresh",
+    "reuse"
+  ],
+  "grid_points": 321,
+  "scan_count": 91520,
+  "attempt_budget": 1,
+  "active_runner_seconds_limit": 43200.0,
+  "master_seed": 20261220,
+  "rng": "PCG64DXSM/SeedSequence",
+  "rng_key": "[20261220,0xD1A,cohort,stage,truth,event,trial,domain]",
+  "arms": {
+    "H0": [
+      0,
+      "linear",
+      "union"
+    ],
+    "J0": [
+      0,
+      "linear",
+      "joint"
+    ],
+    "H1": [
+      1,
+      "linear",
+      "union"
+    ],
+    "H2": [
+      1,
+      "higher",
+      "union"
+    ],
+    "J": [
+      1,
+      "higher",
+      "joint"
+    ]
+  },
+  "contrasts": [
+    [
+      "H0-U",
+      "fresh",
+      "H0",
+      "fresh"
+    ],
+    [
+      "H0",
+      "fresh",
+      "J0",
+      "fresh"
+    ],
+    [
+      "H0",
+      "reuse",
+      "H0",
+      "fresh"
+    ],
+    [
+      "J",
+      "reuse",
+      "J",
+      "fresh"
+    ],
+    [
+      "H0",
+      "fresh",
+      "H1",
+      "fresh"
+    ],
+    [
+      "H1",
+      "fresh",
+      "H2",
+      "fresh"
+    ],
+    [
+      "H2",
+      "fresh",
+      "J",
+      "fresh"
+    ]
+  ],
+  "unpair_B_offset": 20,
+  "min_quantile": 0.9,
+  "edge_high_count": 20,
+  "edge_low_count": 4,
+  "coverage_floor_count": 32,
+  "material_count": 6,
+  "large_count": 12,
+  "generation_allowed": false,
+  "strain_access": false,
+  "o4c_access": false,
+  "qualification_authorized": false
+}
