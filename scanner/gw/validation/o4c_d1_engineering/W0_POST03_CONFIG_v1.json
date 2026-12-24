@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "diagnostic": 3,
+  "historical_events": 44,
+  "cohorts": {
+    "search": 24,
+    "confirm": 20
+  },
+  "reference": "first_argmax_historical_XPHM_log_likelihood",
+  "reference_only": true,
+  "additional_reference_archives": [],
+  "generation_route": "full_fixed_reference_roster_if_incomplete_archive",
+  "logical_jobs_max": 88,
+  "internal_model_calls_max": 176,
+  "families": {
+    "XPHM": "IMRPhenomXPHM",
+    "EOB": "SEOBNRv5PHM"
+  },
+  "factors": [
+    1,
+    2,
+    4
+  ],
+  "generation_and_inventory_seconds": 21600.0,
+  "generation_job_seconds": 180.0,
+  "projection_seconds": 7200.0,
+  "projection_event_seconds": 120.0,
+  "td_max_samples": 16777216,
+  "reference_relative_L2_max": 1e-06,
+  "historical_A_sigma_relative_max": 0.0001,
+  "GLS_relative_tolerance": 1e-08,
+  "QR_orthogonality_relative_max": 1e-08,
+  "event_low_strict": 0.3,
+  "event_large_inclusive": 1.0,
+  "catalog_large_inclusive": 1.0,
+  "low_counts": {
+    "search": 22,
+    "confirm": 18
+  },
+  "large_counts": {
+    "search": 12,
+    "confirm": 10
+  },
+  "phase_max_rad": 0.1,
+  "time_boundary_inclusive_s": 0.09995000000000001,
+  "minimum_C_free_GiB": 8,
+  "minimum_D_free_GiB": 3,
+  "minimum_tmp_free_GiB": 2,
+  "minimum_WSL_MemAvailable_KiB": 524288,
+  "worker_tree_rss_fraction": 0.8,
+  "separate_generation_and_projection_cli_authorizations": true,
+  "strain_access": false,
+  "o4c_access": false,
+  "noise_simulations": false,
+  "qualification_authorized": false,
+  "repeat_attempts": false
+}
