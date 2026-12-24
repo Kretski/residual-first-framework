@@ -1,0 +1,2702 @@
+{
+  "status": "W0A_REFERENCE_ROSTER_SEALED_W0G_REQUIRED",
+  "lineage": {
+    "freeze_commit": "5563ccf210eafe8c5e480dd3f226dc52092a742d",
+    "freeze_hashes": {
+      "code/w0_post03_v1.py": "ae25e8fa652b67a22111911b43065b20b343d9bb55decb838f262e65f6538ce0",
+      "W0_WAVEFORM_DISCRIMINATION_PROTOCOL_v0.2_DRAFT.md": "c417e0146a341c4f34f9a98f63440716e6f462692685497edb700cfecb82c8e3",
+      "W0_POST03_IMPLEMENTATION_v1.0.md": "2ceb230a74f406c4d41c77df0cf1470fababdf4f029a0812d44f0eca22b60906",
+      "W0_POST03_CONFIG_v1.json": "431cccd4000215384008008c1a852653a7e1723a095a184f075c9c2a3fecd06d",
+      "W0_POST03_FREEZE_v1.sha256": "c8a355cbc07f57aeb082d2ef175a8645e9d4d6ccc1b436773fe3a3ddcfe4f3ea"
+    },
+    "config": {
+      "version": "1.0",
+      "diagnostic": 3,
+      "historical_events": 44,
+      "cohorts": {
+        "search": 24,
+        "confirm": 20
+      },
+      "reference": "first_argmax_historical_XPHM_log_likelihood",
+      "reference_only": true,
+      "additional_reference_archives": [],
+      "generation_route": "full_fixed_reference_roster_if_incomplete_archive",
+      "logical_jobs_max": 88,
+      "internal_model_calls_max": 176,
+      "families": {
+        "XPHM": "IMRPhenomXPHM",
+        "EOB": "SEOBNRv5PHM"
+      },
+      "factors": [
+        1,
+        2,
+        4
+      ],
+      "generation_and_inventory_seconds": 21600.0,
+      "generation_job_seconds": 180.0,
+      "projection_seconds": 7200.0,
+      "projection_event_seconds": 120.0,
+      "td_max_samples": 16777216,
+      "reference_relative_L2_max": 1e-06,
+      "historical_A_sigma_relative_max": 0.0001,
+      "GLS_relative_tolerance": 1e-08,
+      "QR_orthogonality_relative_max": 1e-08,
+      "event_low_strict": 0.3,
+      "event_large_inclusive": 1.0,
+      "catalog_large_inclusive": 1.0,
+      "low_counts": {
+        "search": 22,
+        "confirm": 18
+      },
+      "large_counts": {
+        "search": 12,
+        "confirm": 10
+      },
+      "phase_max_rad": 0.1,
+      "time_boundary_inclusive_s": 0.09995000000000001,
+      "minimum_C_free_GiB": 8,
+      "minimum_D_free_GiB": 3,
+      "minimum_tmp_free_GiB": 2,
+      "minimum_WSL_MemAvailable_KiB": 524288,
+      "worker_tree_rss_fraction": 0.8,
+      "separate_generation_and_projection_cli_authorizations": true,
+      "strain_access": false,
+      "o4c_access": false,
+      "noise_simulations": false,
+      "qualification_authorized": false,
+      "repeat_attempts": false
+    },
+    "generation_manifest_sha256": "a8cc78dbfb1b6161b4685bdf33414dfd1c8a0bba17724c6e63383c900bfdb647",
+    "pilot_report_sha256": "72ee156f1096a96670ea80045c1a87286ab03b8cd19868b1a1812cf6902cff45",
+    "post02_sha256": "8d93efd342769384f9666675596638ec5c95f5ab09e36520c172c882e95aedb6",
+    "parent_state_sha256": "1231f7c2677afe54fbb960bc1810c075740908d0ded7ad2b83621b261b988d06",
+    "historical_geometry": {
+      "GW150914": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW150914_095045_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "7e80af10053f18a6443606b6b69cc4dabe23ca29b5727b2d2ea4a624adb8b8b2",
+        "basis_meta_sha256": "5b59c7adae44e875391b5e38f85bfff0821b7ef9deba2429f29b14ea18736f20",
+        "basis_npz_sha256": "057e549bc040f8645c05e08ff44b7673d2ebc709f76eb2be8e58bda53da67845",
+        "D_meta_sha256": "25000f94b8e16bf34f7eca351dae109452eacf9b6d8160398d7e07d990c8eeb7"
+      },
+      "GW170104": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170104_101158_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "e2f373c5c5a12f07bcfdbce2a6d456f2f1135c95c70119831d89517a8b231caa",
+        "basis_meta_sha256": "40be9f571e7189b791106f179b1cd3d05ed429e5dddd8b43a66c1b718cab1149",
+        "basis_npz_sha256": "a1273cef2ca6687eb515766696e7b0f9b409214b333e95f91c6aafd9a4aafe11",
+        "D_meta_sha256": "08426f072963249f135ff0db017908d4937180e4d9d3adc2ac69735e80c38af8"
+      },
+      "GW170809": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170809_082821_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "21360573943d718ad3c112772f08a2f77714c2f6edf5a5cad42e18252c031862",
+        "basis_meta_sha256": "20216901d5a3898070938d0b4263a6803330e1b065f9ae55f1c8ea4215b54d65",
+        "basis_npz_sha256": "9ab5f15a098985dead36a7034269fbcb8cc086e802d3b170b58c755694a3a254",
+        "D_meta_sha256": "5864c1f5a6f4b052adc787df5b6b7d4a761b1c64a72301fc07aaa42e9c209dab"
+      },
+      "GW170814": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170814_103043_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "9cab3c79c3307da567e9a82a291f0a4713aa50ce8b7bd6bda82035a72e8428df",
+        "basis_meta_sha256": "3e9d88b9757ac549f736056e0064f8f61aa1ad847abece0351103f2be02edaff",
+        "basis_npz_sha256": "e75c0b50e5a4accd8a79e6bea951de544ecf1dd9ffd6a04a2c8c9b374677b4fc",
+        "D_meta_sha256": "c655a0613875fcf4c90ff6ab544127ac3713031f194d0a4d170d030e544076b8"
+      },
+      "GW170818": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170818_022509_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "b21b9baaee89cd6d2278738c5dbb2cae1986ef6f32a5e9afc20e615c944695cc",
+        "basis_meta_sha256": "93e4a71575bc8562aeadbc6a3651d229fec753a7579adf2ca49591616255e8f7",
+        "basis_npz_sha256": "a67db04a17d18abc6ef06fa7b56cf3fea58e05606fbd1fe85417f001000de3b0",
+        "D_meta_sha256": "60c6a48147c07beab1b3b4a79033173b3fe25c0b955c4453706bb62e7097af68"
+      },
+      "GW170823": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170823_131358_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "c04b3e8fb837b8085d61eb3962b241f21f0a5376d5ccf2b3d56bdb7f96ff037e",
+        "basis_meta_sha256": "1b7235574471cad5a8d4d25ba83711591cbe7c69bd6c0cf0258bc63e155a6c21",
+        "basis_npz_sha256": "2d47a47c4d25e78b2ce1d9f161e2e2562f124a020bb2c80bff48fab75dc4908a",
+        "D_meta_sha256": "e3a6416abc183a9eda81b872ae3bf2a121dd7d2ce68c1239ca11a2eaec75f632"
+      },
+      "GW190408_181802": {
+        "shape": [
+          3,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190408_181802_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "333e4f08c1b98a23d6d20c05fce9d628a0f8223b8a620ff78f29608a4f9485b9",
+        "basis_meta_sha256": "199e3745b1cd780627de7a4c3d15fb8b8b9c0a6f96efb3b8eac815f0ed571db5",
+        "basis_npz_sha256": "b4547616a9ec38bb552c89d5d460809de415a51fdd7931244436fc6ca04a9240",
+        "D_meta_sha256": "706d6dfe78fe3dc9393b0aee047cedc51d0e5a4a9257b0f2821e48b1914ddec8"
+      },
+      "GW190412": {
+        "shape": [
+          3,
+          14177
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "6c980d16f307ec13a4c653d0c11c754c8de5ee4d51bf6bca2d12503ddfdbb667",
+        "basis_meta_sha256": "f112f307473f3ff45c0ee5b9bdd8a8bed6bc94d8a78bda32e49ba754ee39c6f6",
+        "basis_npz_sha256": "6e6e7bd24e03a3edc65d78e361b27ac7ba608dd38276f4a13059c601d5540209",
+        "D_meta_sha256": "f7e0036182c1e2fadb1448298a2ccc67c1da2407d5cbef2b55e89d8fe748cadf"
+      },
+      "GW190503_185404": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190503_185404_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "d16c87c7f10c5db5f41d810767dc6f1f9cd5977d8aab59cc4f2b37be289744e5",
+        "basis_meta_sha256": "69cb755517372f806b369ea386507efa42dc85d58bf74b093c6d81537bca165e",
+        "basis_npz_sha256": "81287e6498c689f9347f6f5a7eb79ff6c4decad246e8f8441049ae8a8896abe9",
+        "D_meta_sha256": "79fb8c243407f32a6156c43e32b6bb6f3c88af66f4ddb880a2875ccd98efa219"
+      },
+      "GW190513_205428": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190513_205428_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f08b5526ac7ec4b9b0dcda02c1307b72c2827dafa809ba458c05301cb6b7a33b",
+        "basis_meta_sha256": "f4838193a25e5b60ffb45e1b7a8d92eedfc48b2e0029a8b876793e3d4e3894d5",
+        "basis_npz_sha256": "e9a148b591305995b941207aa7943c0618c853529607623f5cbba84fa50bff9e",
+        "D_meta_sha256": "365de8a2bafe0771462b3ce88add74211a2c3f10f84a547b65358da523715563"
+      },
+      "GW190519_153544": {
+        "shape": [
+          3,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190519_153544_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f91c002bf821b1614446628bd00b866c7b99f0a848043edf81114f57756e4315",
+        "basis_meta_sha256": "aa27d57c656a9d3b38b784d689a090af65f76168cf8f96ae313100a9c05470f6",
+        "basis_npz_sha256": "6db7987d3f0eb7735505e0044851a692d2a882992e194c5275daba9a6b183a7a",
+        "D_meta_sha256": "6411d5bfe30107da0b54eb83cf1e02a7e5fe412b0aa343c0e373f8ee1ebfae2e"
+      },
+      "GW190521_074359": {
+        "shape": [
+          2,
+          817
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "5cbaabb67896a0cf34b10fd76ca9eac2d60028be8e88cae1cfe9a3c0f3eba9d5",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190521_074359_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "0d3abf0fd84ff73e1cd19592404750fb8924c826d5bbd078892d9a72a28f9585",
+        "basis_meta_sha256": "29fb877e74b3348afd26e3dcf3113bc0214902bf9f51ae8a7ba44a5246579454",
+        "basis_npz_sha256": "2a1759efe0065faab518d857b6507881a635e274720c50bb11f476c3073295ae",
+        "D_meta_sha256": "ec7f81f9d0ffc0736f3332de3164634abe76954e99e2aecaf5b494d4c3f3167d"
+      },
+      "GW190630_185205": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190630_185205_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a477dfc0237e83840dd663fd5e1805d378f4036a93ac8526379ce4dd1f66359a",
+        "basis_meta_sha256": "4ee3101b9bcb2568c8758675ab1fcb67ae1f7008d621557e4ac64a9f6ef4a7b1",
+        "basis_npz_sha256": "d506894d5167eac65fce8ef6ec4885cfc0f76a5657b0ce0f263435bad04352a9",
+        "D_meta_sha256": "6cec754d9d0f76582eef4efa4d437962a09330c8fa485ae835eaccdd84d87172"
+      },
+      "GW190706_222641": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190706_222641_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "9d778656af805e7c58f385572c2d08397afbb1a429ac7477f44ba01ba6a77c74",
+        "basis_meta_sha256": "a5a593a1e9b274c6bb1af3d035ee10708e596734062dbfc560de18f59b1db3e2",
+        "basis_npz_sha256": "7cac937c23e3d4c827f2d1495e60bd7a821c76fc820250fa3a8f0bb77b78fbbc",
+        "D_meta_sha256": "608df206c1075e569299ea10dcb2a2b6e1ae472132d3c62138100aac6c71efce"
+      },
+      "GW190708_232457": {
+        "shape": [
+          2,
+          14177
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190708_232457_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "02690ace2616a2802e71854cf3201e423f96d3b024f36fd674bf7e9dab8c79c8",
+        "basis_meta_sha256": "58a5378264355037e9399939073c7009e61bf8eb4fd3aff64328f1f0d9587114",
+        "basis_npz_sha256": "0076e6216bbd4f2e5fb119e7226d9aa48d778fda1b03a8abeb36c1e788b7f403",
+        "D_meta_sha256": "ec4cbbbbe94d180e82b258114f23b0e9f2a9061617d342cff14599a08d92ea25"
+      },
+      "GW190910_112807": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190910_112807_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a7f9f5a28baf738c999889515973a491a2e58cc8e2282c1028ed4ffff19363c3",
+        "basis_meta_sha256": "f3d5e8b317fe762894ee8c499f9e5a23cb92436d6529489726b80f98daad7e93",
+        "basis_npz_sha256": "08a6d771b91b5d97194d010c305c24787f1fa9cc3cfeec395634ba58eb99202e",
+        "D_meta_sha256": "42a3119cdd2feb37964c6f37ec9f093d9f188e3dac9bc05f1561bb3a7c6181e1"
+      },
+      "GW191109_010717": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191109_010717_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "adc018db59d6b7194356e0d238903c51444fd64340f9fd6b82e2e87fea00c4d4",
+        "basis_meta_sha256": "a70d7d883d6664514c7734afe04688e4adf6558dc41888fb695eb676d1cc9af8",
+        "basis_npz_sha256": "8019ea8520b60cbf3b42a4a69bd805d71b85e4a70d969bdf69f91fb99eb79414",
+        "D_meta_sha256": "30aa0efb8b2e41b361b89b7eb24f9f74e6cbf1dc6ea1f4ba357cd7472fbf2009"
+      },
+      "GW191129_134029": {
+        "shape": [
+          2,
+          32449
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191129_134029_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f2bb8a73b5bd30d0456f0a4405c5197b86fc830dcd8c1a2b0346fada249de235",
+        "basis_meta_sha256": "7387914cfa6d302e0f46d2b64e20491dcd216b7043e4a98670925bd6be859858",
+        "basis_npz_sha256": "836d346db16405aa5979b06d5094e2d05571a81fb8f5ee5ff1b1e96115f0fadb",
+        "D_meta_sha256": "ab4c8356e28c9eb8bcf79e3b0fd510e16936fddbb7039ab7376782549e566668"
+      },
+      "GW191216_213338": {
+        "shape": [
+          2,
+          32449
+        ],
+        "ifos": [
+          "H1",
+          "V1"
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191216_213338_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "11af53699c37a61e09dae099a5a19327d183a0dd282c108118b96fd26f165532",
+        "basis_meta_sha256": "4c6203dfb743af4c854cff33f8642c52000aa68abfab6d64d0f1456f7e76d3b5",
+        "basis_npz_sha256": "5a0ae52418e0bb6754fa9f0a1b229b14a8f18568b0eb3f950effaaa2fad4c7e4",
+        "D_meta_sha256": "be84016473e7b717497a183e3a2bdb01be84717842f2aeebd0851e88babe2cfa"
+      },
+      "GW191222_033537": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191222_033537_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "8692fb06be955c2d6940aba406d9d497a7d3b096dd48569a7d4cca5afc0d9d30",
+        "basis_meta_sha256": "94449abd52aad0d34c537f43dea91780b525c5ebb06dd43721a6e46e880a5650",
+        "basis_npz_sha256": "354e34bc54380cfcf057268d02f61b5f5b8098ddaf8277c9ac05ca23ba40ccb5",
+        "D_meta_sha256": "e7a4ea6fbe23b825cc5270958f1fb2b7d70f5ce2bede57507b8233c989119b57"
+      },
+      "GW200112_155838": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200112_155838_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "1f610396e7da42c99da87178259527b22a1a6df226eb49def8a05ddc28be037a",
+        "basis_meta_sha256": "b7ce4d61ed52035c643537123fc4baa8b4fe0437d98001a0a90468762cca3ca9",
+        "basis_npz_sha256": "a7f7e2c3b8fc26d6406b6eaa83b12da8f17ad8a3f6fd63416f31ef33d75e5bed",
+        "D_meta_sha256": "3cf9e7856bf884e591f77f2f6f0d7067d0e8351ec6acdd17e1bc19a35f4bdb15"
+      },
+      "GW200129_065458": {
+        "shape": [
+          3,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200129_065458_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "788d4958c95c9e233d51f1786d0afd0ff2227a4bcc5ff48d251e0b49f04acf35",
+        "basis_meta_sha256": "047ef55b07dc4df7b814037f2597e0c964e5a2e70755d1f4b6f832d1cfe4981f",
+        "basis_npz_sha256": "86fc068df2356e6e9ff6a5515a291bc5248319eebb3e72d9dbd80757f3d8eb4f",
+        "D_meta_sha256": "5864226c640d88e4f62668a2017aedc5c89c36fb743ded4b84dfbfa0292117b1"
+      },
+      "GW200224_222234": {
+        "shape": [
+          3,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200224_222234_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "57d119b2169df5d999e9077dac59575bd475e6bffc3f52e8dcdfeb76285d8e4d",
+        "basis_meta_sha256": "bc1a0a8f7792291161cc2382d6144b0425387caa9884bb146d0a558286546810",
+        "basis_npz_sha256": "0af7a3de331f3c09196366be3861eff18bceaea9c420a047b87d3049f159325e",
+        "D_meta_sha256": "a19f29415aebb97c190f712739253b4852936b9888555d676751b498d6cadf8f"
+      },
+      "GW200311_115853": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200311_115853_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a424786afff812bc6a25940f4b0fcfb459f6e0be01c20634491416545da08f79",
+        "basis_meta_sha256": "10c4b3e8f191bba614e8333728113e43cdb69a1ada7867d99d5c1b609f849020",
+        "basis_npz_sha256": "503688b96a05bcc24ea04b365c5a0b7544e3a49745b615e4953bdf5ed52bcd87",
+        "D_meta_sha256": "efa3d5e5e4df93fd2284c2358e9621043684eca0d436a3897ef50b44c9bbf0dc"
+      },
+      "GW230601_224134": {
+        "shape": [
+          2,
+          1709
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "a374e571a1c64408d2a13d42c4f754bf916a40d4a1d1986686230f1836e247fa",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230601_224134-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b3cfc92d73606f61bbed324a95ddad74e0cd5c70e605681301dee69e91cb9ce5",
+        "basis_meta_sha256": "7143338bd86de83c3d954475faf7351d9a2f83b6e346fa192703bd9d078e91bf",
+        "basis_npz_sha256": "98fb96a6249511991f425e17394add97eba22d7784abd79d1dcf18e4429ce8e4",
+        "D_meta_sha256": "08664eca31959b43091d39646830cc34d7164e0c9b9d1c58579c21ed28489c08"
+      },
+      "GW230627_015337": {
+        "shape": [
+          2,
+          113409
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "a097ad4da45b16077e7eaf8c26b2660663e53f5f496de3a7ce189014c696ebfa",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230627_015337-combined_PEDataRelease.hdf5",
+        "pe_sha256": "2fc3f1c4d144bd6aa6ad8afa8eb075b8f28b80b862b73406fccd06ca68f13956",
+        "basis_meta_sha256": "2fe2bce86eb312bee60d9c4838fbdf70e95b0bfd8cfc5afb7dbea78eaef9ae0b",
+        "basis_npz_sha256": "542d0e530ac6b7cebb96e3b127c20a39eaacc65d247709db9ff51af9813a72db",
+        "D_meta_sha256": "1c32b5e72e5e884b304d2a25175aa29c209a0760caa0a11cedb97f9ce0372643"
+      },
+      "GW230628_231200": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230628_231200-combined_PEDataRelease.hdf5",
+        "pe_sha256": "180189f779d65ce5c71dc6cd351c5d821ab1855568ac6d131c1b13e9d416aaec",
+        "basis_meta_sha256": "8399e8d68d166a3d9d455d42c47dc92dd740c8b17b7c276b4198bb02c3be75a2",
+        "basis_npz_sha256": "e828feefb33be695e78ccda6b82a465facf1fb297dca64a6591fca49d894ded2",
+        "D_meta_sha256": "968d5f1f53c71270abb26ee579e5384621eefdf96b86fcdc5f440b1e383dcbf9"
+      },
+      "GW230731_215307": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230731_215307-combined_PEDataRelease.hdf5",
+        "pe_sha256": "d35fcb27ecd43e3fbffba7b1ac41d92783c70279ca36ff9d4fb8dcd37486eedd",
+        "basis_meta_sha256": "ace732fe2724abca8c9a5847f81813e9ddf0388e4913ca12797e6f1bdad2a574",
+        "basis_npz_sha256": "d7b2446a1d78fc534e2652e9ec7b365261de676c0b34b3b485ac1816fb8843f8",
+        "D_meta_sha256": "fe3fed4f46f0d0c2378bd680dcbf7d5ef61e65e3bef4846307d998dda404f8c7"
+      },
+      "GW230811_032116": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230811_032116-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ecb3041178e898f1d941af5ba7a744a8b124796a98393f5d5cfa3e50445b195c",
+        "basis_meta_sha256": "463c4c79150dea315e0c93e1f017e5647e2f095c29321202ef15a06af031c6a0",
+        "basis_npz_sha256": "cd4944902c36a35f734a141f72a962b530d3732f9395752ea11546c03b17c0f2",
+        "D_meta_sha256": "89fee226e23e1a01221710a250296e0d8844a40988674d8da66928d5683b3005"
+      },
+      "GW230914_111401": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230914_111401-combined_PEDataRelease.hdf5",
+        "pe_sha256": "3fdac185ea4fd0982003f5a10b6d93cf5d39051d58371174d7ac5ff48a7db11f",
+        "basis_meta_sha256": "2be86b30861fd78ee0744636301d116d5aa198f56475413804973e5a3e5bf0aa",
+        "basis_npz_sha256": "50facde13646c8ac3489d47700dae6d9beda6a65431e1ef70e7f905b536abedb",
+        "D_meta_sha256": "9b97900f1d21d9926f6cb9e56e41595d42baa944a7be59843c675e6ea1346669"
+      },
+      "GW230919_215712": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230919_215712-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b07b0c9b21dcf1204a6cbfebbf67ebdf87ef880a3a9da13abc5b4ef28710f17e",
+        "basis_meta_sha256": "cc7ab19f9dd1a4e4e704b5d52dbf6d61956e469c0c9ae8742812076f0b9a8be4",
+        "basis_npz_sha256": "68e20436f62b75e7cdcdd536bbeb2554d0cb8b4160f0e56f90b0fd614eb15ade",
+        "D_meta_sha256": "52df17d64ae4c08620226d47a08da1954188dd89ef2fa5e1f48151bfff065335"
+      },
+      "GW230922_020344": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230922_020344-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b17f46cd333f3b0a3e47cbc9750895b6ca2d53085b814356c6dc8e7694dcae4a",
+        "basis_meta_sha256": "7b046cb1a44c248ff6532136938f804c95dc7ee59be5fd46f2525a2364aa506b",
+        "basis_npz_sha256": "3f25cec3e7604c48d749d560de6788ad3de37333de7f570de4f2e83aee7a90eb",
+        "D_meta_sha256": "a45f1bb295cda988b59c11b8354c47ab2b873a76e5f478bbfbf7b07934e2c0e1"
+      },
+      "GW230922_040658": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230922_040658-combined_PEDataRelease.hdf5",
+        "pe_sha256": "f67b5370788dde60f9502514e270ed07c569d4fc0844c9df5e44cc47046a818c",
+        "basis_meta_sha256": "8da5fb2f3d25c671e582c9570d50a944031f2709e3a0aa51240ca603821f4825",
+        "basis_npz_sha256": "f7e5a32d3ed44db236607a6469af2245f20e53bddfb2a402296d4db4a35005d1",
+        "D_meta_sha256": "2e2c7841148627cf113dbe1a3a059cd60d029b7973661a4a873fdb825fb48b4d"
+      },
+      "GW230924_124453": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230924_124453-combined_PEDataRelease.hdf5",
+        "pe_sha256": "79945b8d0bf97c49914dc3e55a364a2716dfdfd0e6a5b6dff592ebc25c602f52",
+        "basis_meta_sha256": "1716c69f9282d0d71c996e40f1e1da8eb1b813b994c242301dac624a0b13970d",
+        "basis_npz_sha256": "328737b8c19ab0b13b11d7bd97224053d101087dc8c516d6a3c2159ff1853bef",
+        "D_meta_sha256": "9b03abb43be5bb10261eb46abc27d6aa429ecf5d17cd9f3785a1e8f4ebe6e175"
+      },
+      "GW230927_043729": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230927_043729-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ac858b63cae70425c9f70e2cc748f9a210f64c0d36e0da6eca8e75fcb9c27848",
+        "basis_meta_sha256": "7d9861df7c5daec46b5034bd56d3d0d6b196875509c555412fd7024b70b9e827",
+        "basis_npz_sha256": "ad64a9123b3430903ce535ea16ca42445d46fde26cd9ae06f1330c85d679d208",
+        "D_meta_sha256": "68cef1dcfaaad3cf58d713f8feee940eb49cfca5ddb9c4a8f9139dcd3ab3c721"
+      },
+      "GW230927_153832": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230927_153832-combined_PEDataRelease.hdf5",
+        "pe_sha256": "0136ef1b1061a60c21b8358dcf7cf40eb61ffd8bab012722fb4d5b54b2bb0c55",
+        "basis_meta_sha256": "ca9b2ba3857986f7f98e2d4b2b008f7c4f3cfe4bc506a620ff1ccfa99daeb1cd",
+        "basis_npz_sha256": "ee908325d9a670a8e7ed5b895bd0f92b4a219e96734544470c85664fd57c1d78",
+        "D_meta_sha256": "d325564467b0d0210c7ea2b2a44ae8528d4143e934c3326fa4df8ba88b2078f3"
+      },
+      "GW231020_142947": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231020_142947-combined_PEDataRelease.hdf5",
+        "pe_sha256": "9112dbfb5cbcbfd7b59705cec4c4f413282c21de93366c575748612a723f987a",
+        "basis_meta_sha256": "e10fe682c956d7fc88bd6d06954d62cc48c4c0f3088610ba7abdb8116e1cf6f5",
+        "basis_npz_sha256": "aa1ddfa2082fc4b4795c53bf3bfe31c6607a8b4e7915ef2b3d8ffec4dfa34b0f",
+        "D_meta_sha256": "28bd1fd4b9ece02536c5d675e7c567a655a2303b0ded2fdc4e8b76e6e1199034"
+      },
+      "GW231028_153006": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231028_153006-combined_PEDataRelease.hdf5",
+        "pe_sha256": "24e95c071812664788d2498b5b2530afd776a1ead57dbfeed4a474eff610151d",
+        "basis_meta_sha256": "759a49f3bf1c652b37cce7027b50013b57f86559911d6f73898f387efd17f87f",
+        "basis_npz_sha256": "ab872f9fa74b8006a4796b11c02de3ac5a7019de2207d43b7e6c33070c48aceb",
+        "D_meta_sha256": "fbd0246dd187ade87d77915b0d5d11255e39cb473be2221dee45c1a7e03495b9"
+      },
+      "GW231102_071736": {
+        "shape": [
+          2,
+          1712
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "f7f583d7c1ca77f705b31a76016ce3f175bae94f0a159131779c4d232f303b92",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231102_071736-combined_PEDataRelease.hdf5",
+        "pe_sha256": "589b76f406e2c48fb34dc0226f0ba2f367327c4ed4cf4895aa0e47702fc78e99",
+        "basis_meta_sha256": "dc2c6139e07632eb5e41bfb640de0349a9d6ffe975b66b7d622929679ada930f",
+        "basis_npz_sha256": "8cf8d54685f65b242b9198cd41ea9a68147e4c92be442fe273f57174e3ae1865",
+        "D_meta_sha256": "14c121bac5c9655c26cca5c87c838ce6c2cde6abb00832fc54afd3dad7a9f898"
+      },
+      "GW231108_125142": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231108_125142-combined_PEDataRelease.hdf5",
+        "pe_sha256": "1f4e9b752ff5bda91dd66e6909cc0bf6979916c5c6c6df565b4a4f9a385510dc",
+        "basis_meta_sha256": "ee1842ec597f46be6c9fe85ad8422613069d2e20b7c30640f95cdad5cd42d708",
+        "basis_npz_sha256": "c92a4c0c480c2ed29ab020a84f3dce66668dc425141c4644844787659198abd4",
+        "D_meta_sha256": "fe63f3842135679615ba6f1fecf4e5ed402d5b61c7ee639ee95dc63e5504e1df"
+      },
+      "GW231206_233134": {
+        "shape": [
+          2,
+          3345
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "f516ea6ae301e11d53cd212dc8465cf5b1a55d766ab6ddcbc5b50ed09d7d050b",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231206_233134-combined_PEDataRelease.hdf5",
+        "pe_sha256": "a23fa9fbb6caa69849e6ed1968f37ce96f7598edd830ccb650c8efcace11cc8b",
+        "basis_meta_sha256": "b8d0a9def160e563c9eea5fa3e6ecdd2def6528f5635120ad39c0e663841557e",
+        "basis_npz_sha256": "304f756ffd616b7ab74831d75c7af275600d2e8a4a83575a0596667b65cb871b",
+        "D_meta_sha256": "092825268818c06773f813fd1b0be632460ab50044d8b3255baa9035c20efb92"
+      },
+      "GW231206_233901": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231206_233901-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ca144927366031effda10f813d79cb6ed71a10cfd0fb598835daa8cbf022aa1e",
+        "basis_meta_sha256": "8ac98c28a763c2cae5c672d17e4c8b7914d77c2bb82242332a6410644ab78c6a",
+        "basis_npz_sha256": "bbe3b89f9f8c277ef17d1c59bc0c06c2558fabf1fea7f87e8e1286f878a9a8d1",
+        "D_meta_sha256": "884691267f019731ce4ef5b1e608c7b4e8101141169161a52d06c2381345be42"
+      },
+      "GW231224_024321": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231224_024321-combined_PEDataRelease.hdf5",
+        "pe_sha256": "8897477797dee47aede25466b5bb43f135e6efa51543cd6914f5c0b46902a779",
+        "basis_meta_sha256": "0802a0d88c17c179c00b26095c08e0522df8a5d63521daaf1a95ca12e378c128",
+        "basis_npz_sha256": "107830f83dab630da3d403aadae219b4554eba2b8b8cd5374dc72a12e0d62546",
+        "D_meta_sha256": "759b0c5f8d03780777b0d5c1a2fddf8be6f09f1bd9b7bb8280912787105ce1c2"
+      },
+      "GW231226_101520": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231226_101520-combined_PEDataRelease.hdf5",
+        "pe_sha256": "611cb4c64129a3048382f1afc862b521968d533247c7fe7a2c813aaa8f6087c2",
+        "basis_meta_sha256": "9311f6456bbe4059a1d299682fce21d01393710fae36096f5617c2d72762991c",
+        "basis_npz_sha256": "6a634a452e05c659076e5b1751bde4808a99ab4f43ba866769fa680e441fe2bd",
+        "D_meta_sha256": "9fefd98d8e437b582186e44dbcd5edd3f9801cfce3a5b65ec1905cffa1ab70d1"
+      }
+    },
+    "historical_source": {
+      "tag": "v3.0-stopped-0-edge",
+      "commit": "a6486bd4fc2047224cf193773a021ee8cb005ba1",
+      "source_normalized_sha256": {
+        "module1_run.py": "b19052151187634c7ae676c70036cc9ee56cb2013b1b6ae3fa06976999983ba5",
+        "module1_event.py": "37fafe2dcdebe7581508032d27338376ad8fd8d8f8d9e16f462a1c516cae8177",
+        "module1_catalog.py": "c6fd6f550b18319d13deeff3e15b3d2c403c0198c050b1de9c30c1174092de5f",
+        "module1_offsource.py": "4a42e246af8edbddf8e90cd1368c92af438ba7566835c8dbc8e6378f737cebae",
+        "module1_calibration.py": "04e640d6b5eca76d5ec4d741f9f7b8bb4d3a2854e81fd5e5de735e1eb2ca7e28",
+        "module1_cosmo.py": "6faaf55a0860f4dc73ef0a0a2970579d1d5c904fcd4e5401de374d6f4ca17dad",
+        "f3_derivatives.py": "52e36491c92669ca738eebe6e455b8ce5cadfbca3994367a4dc49fc215ecfd07",
+        "residual_check.py": "dcf311c02a71ab4e7ab966210a95bf762ea5435425eaa759c39dca21a8753f7e",
+        "module2_run.py": "d4ccf7b478d88fbe0d0179cc4a350893d4ddc1ab02cca50dcb395d45a1a0739d",
+        "module3_run.py": "0b125d9eea5271f2731d2dfc40c698c02bb4d356b9d5bfb95914ca9cee003735",
+        "supplement_onsource.py": "350e6e8051fe805e241d1f2d9901f98ca8663d74d6fbd6e900e58278d5417e14",
+        "supplement_validation.py": "3c5fc0df510debb7f790ab71be8cca840b165fbf9afb18a192d7de6db13a7050"
+      },
+      "cohorts": {
+        "search": {
+          "events": [
+            "GW150914",
+            "GW170104",
+            "GW170809",
+            "GW170814",
+            "GW170818",
+            "GW170823",
+            "GW190408_181802",
+            "GW190412",
+            "GW190503_185404",
+            "GW190513_205428",
+            "GW190519_153544",
+            "GW190521_074359",
+            "GW190630_185205",
+            "GW190706_222641",
+            "GW190708_232457",
+            "GW190910_112807",
+            "GW191109_010717",
+            "GW191129_134029",
+            "GW191216_213338",
+            "GW191222_033537",
+            "GW200112_155838",
+            "GW200129_065458",
+            "GW200224_222234",
+            "GW200311_115853"
+          ],
+          "git_bytes_sha256": "0b692ad299bb367288beeff3a1177fd03db7c1e6ff0a51b34d29c4fa5a702921",
+          "local_bytes_sha256": "0b692ad299bb367288beeff3a1177fd03db7c1e6ff0a51b34d29c4fa5a702921",
+          "ordered_membership_equal": true
+        },
+        "confirm": {
+          "events": [
+            "GW230601_224134",
+            "GW230627_015337",
+            "GW230628_231200",
+            "GW230731_215307",
+            "GW230811_032116",
+            "GW230914_111401",
+            "GW230919_215712",
+            "GW230922_020344",
+            "GW230922_040658",
+            "GW230924_124453",
+            "GW230927_043729",
+            "GW230927_153832",
+            "GW231020_142947",
+            "GW231028_153006",
+            "GW231102_071736",
+            "GW231108_125142",
+            "GW231206_233134",
+            "GW231206_233901",
+            "GW231224_024321",
+            "GW231226_101520"
+          ],
+          "git_bytes_sha256": "561ef135fd2859a1419920282890872037293d86f31d0579a2e78793353432be",
+          "local_bytes_sha256": "561ef135fd2859a1419920282890872037293d86f31d0579a2e78793353432be",
+          "ordered_membership_equal": true
+        }
+      }
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "h5py": "3.16.0",
+      "lal": "7.7.1",
+      "lalsimulation": "6.2.1",
+      "bilby": "2.8.2",
+      "pyseobnr": "0.3.7",
+      "pyseobnr.GenerateWaveform": "imported",
+      "python": "3.11.16"
+    },
+    "grid": {
+      "search": {
+        "events": [
+          "GW150914",
+          "GW170104",
+          "GW170809",
+          "GW170814",
+          "GW170818",
+          "GW170823",
+          "GW190408_181802",
+          "GW190412",
+          "GW190503_185404",
+          "GW190513_205428",
+          "GW190519_153544",
+          "GW190521_074359",
+          "GW190630_185205",
+          "GW190706_222641",
+          "GW190708_232457",
+          "GW190910_112807",
+          "GW191109_010717",
+          "GW191129_134029",
+          "GW191216_213338",
+          "GW191222_033537",
+          "GW200112_155838",
+          "GW200129_065458",
+          "GW200224_222234",
+          "GW200311_115853"
+        ],
+        "s_min": 6.507978133763922e-11,
+        "grid_sha256": "f9a3f8edcad2dbad3d59f0585cf2e3450c5fe5a5e73054f227e11629a3b40792"
+      },
+      "confirm": {
+        "events": [
+          "GW230601_224134",
+          "GW230627_015337",
+          "GW230628_231200",
+          "GW230731_215307",
+          "GW230811_032116",
+          "GW230914_111401",
+          "GW230919_215712",
+          "GW230922_020344",
+          "GW230922_040658",
+          "GW230924_124453",
+          "GW230927_043729",
+          "GW230927_153832",
+          "GW231020_142947",
+          "GW231028_153006",
+          "GW231102_071736",
+          "GW231108_125142",
+          "GW231206_233134",
+          "GW231206_233901",
+          "GW231224_024321",
+          "GW231226_101520"
+        ],
+        "s_min": 2.3373615185674025e-11,
+        "grid_sha256": "08fb970c3b3a9d5128100e2566a4f99546cd741238f421462bff9a9bcb6255cf"
+      }
+    },
+    "patched_source_sha256": "5e09ca66ccfa291af72452e31368cdff830109c2f38d865b843eb2af07f91986",
+    "plan_sha256": "4f95a4dc23600a70472b59e0cdb4ee749bbf3ee4c475ad7483fc150d877f7ec0",
+    "payload_bytes": 17035392,
+    "historical_roots": [
+      "/home/lenovo/gw",
+      "/home/lenovo/gwdata/pe"
+    ]
+  },
+  "rows": [
+    {
+      "event": "GW150914",
+      "cohort": "search",
+      "reference_row": 22009,
+      "parameter_sha256": "c46a950b8ead1b14d24b0a0a2b4031e88af207c3a69d003348b5e99d224b353d",
+      "physical_conversion_sha256": "7700523112e6997f558273778151371c1a8debb26116fd75904ee6655bbe03fa",
+      "context": {
+        "event": "GW150914",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "b0d4e881af4f49b97eda7ad5bf99dbeb6c81698fcd8a5b0cca2377a9b4e1d6a8",
+          "L1": "9cc29b780f718f162915e5b745ea2d57a8083efa446ecad591adefb46b912865"
+        },
+        "mean_calibration_sha256": {
+          "H1": "56c2b45888e86a073e9f047e3782dc709b5e205c889a12348580a8bd463b20b3",
+          "L1": "b0376394827c833eb9696a9b0a427243cb3b193cc97ec9171d29e8d86731cb25"
+        },
+        "projection_phase_reference_sha256": "99f75ef08b3bdf9e9a0a9a8b16c23d853be50d5347c9e41b76dbfbd6d76a90d5",
+        "pe_sha256": "7e80af10053f18a6443606b6b69cc4dabe23ca29b5727b2d2ea4a624adb8b8b2",
+        "basis_meta_sha256": "5b59c7adae44e875391b5e38f85bfff0821b7ef9deba2429f29b14ea18736f20",
+        "basis_npz_sha256": "057e549bc040f8645c05e08ff44b7673d2ebc709f76eb2be8e58bda53da67845",
+        "D_meta_sha256": "25000f94b8e16bf34f7eca351dae109452eacf9b6d8160398d7e07d990c8eeb7"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW170104",
+      "cohort": "search",
+      "reference_row": 54499,
+      "parameter_sha256": "c40c463c3b67a2bb2e29add5d224ded7cff83319f911d0ba6d558359f4c9769e",
+      "physical_conversion_sha256": "4a67f270bd8a963a62d8415246384d60f078e40d6e13df42f894b0bec7f7f805",
+      "context": {
+        "event": "GW170104",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "EOB_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "whitening_sha256": {
+          "H1": "17737a061a5890bc375200b1521162a0c6106ff7286f806448fa1af031149e99",
+          "L1": "48cdd440f9c05876226bf340009f147cb9c022d4abbfa3cd682d9d91852360f0"
+        },
+        "mean_calibration_sha256": {
+          "H1": "4640bbcc160b4c7b5c51fa0edf887b9c87db57eb03041aaec1c640926d5a3150",
+          "L1": "2422b0b3d52a446a586549306801eeaef92d67420de76ca3ebf93fb5e82c5fd3"
+        },
+        "projection_phase_reference_sha256": "e38e7bd4e192e786402250a0ba246204c016f68fe14a463a95ba58bf1a6aa526",
+        "pe_sha256": "e2f373c5c5a12f07bcfdbce2a6d456f2f1135c95c70119831d89517a8b231caa",
+        "basis_meta_sha256": "40be9f571e7189b791106f179b1cd3d05ed429e5dddd8b43a66c1b718cab1149",
+        "basis_npz_sha256": "a1273cef2ca6687eb515766696e7b0f9b409214b333e95f91c6aafd9a4aafe11",
+        "D_meta_sha256": "08426f072963249f135ff0db017908d4937180e4d9d3adc2ac69735e80c38af8"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW170809",
+      "cohort": "search",
+      "reference_row": 50797,
+      "parameter_sha256": "29653b37f986e2279cd11ad92eaaa51e3841cc630b95e47971bb9ac2fcdc6b63",
+      "physical_conversion_sha256": "48075d5226862ca7f37fb20766a736c622dee64dfa5e442d755e4c2a30093ed3",
+      "context": {
+        "event": "GW170809",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "4e9acb177cef90a53149e330374afa88036efc1e0dcae447dd183f7552581190",
+          "L1": "d16efb03fea3a6d3b8177e43e7068a22efc869e14fef0b06f832719e22238ef7"
+        },
+        "mean_calibration_sha256": {
+          "H1": "9ac4ff044e0ac06a862fc4bd77c0718d722c8d963a4878d5caf026ac45aad4cc",
+          "L1": "4826b8683e0655e71bfc9a3bd4888171357b545bf85bc4b36441df45515ea822"
+        },
+        "projection_phase_reference_sha256": "f5e66b506930b5f31a7c2bd1f894a07da3b163ed3dc2153ff6573199017169ac",
+        "pe_sha256": "21360573943d718ad3c112772f08a2f77714c2f6edf5a5cad42e18252c031862",
+        "basis_meta_sha256": "20216901d5a3898070938d0b4263a6803330e1b065f9ae55f1c8ea4215b54d65",
+        "basis_npz_sha256": "9ab5f15a098985dead36a7034269fbcb8cc086e802d3b170b58c755694a3a254",
+        "D_meta_sha256": "5864c1f5a6f4b052adc787df5b6b7d4a761b1c64a72301fc07aaa42e9c209dab"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW170814",
+      "cohort": "search",
+      "reference_row": 7891,
+      "parameter_sha256": "25b11bf1a82ded30a261458360c481792aebd2a150448b1c91620ccfffde325f",
+      "physical_conversion_sha256": "a76101b61984ae660895a9e54fa8a422c8e4d4a36880da6350c8057b655a8cae",
+      "context": {
+        "event": "GW170814",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "821ffd82b853e69226bd6ce5438f42d5d60c71d1c704e0f720d92f3ed0df3619",
+          "L1": "22ff3bb6c6d31e07a5d5fec33280c47b54deae6dbfc4146c7cc17101e7e49766",
+          "V1": "e368e029de349f1a415f5d1bf4548629b65adb4836c6b1bdda9272e82e237650"
+        },
+        "mean_calibration_sha256": {
+          "H1": "2d3c960c04e0c77c3d9039f5c02da5d7533242553372769ae3bb03d878de2e7c",
+          "L1": "341c663dae7596b320a58c350089827c52e5414ffe2d465a730e2ba00eefdd90",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "d1e9f868c25d708e2c10c8bd3da0a0842fd0d38eca3e854e260fe4b5b58915be",
+        "pe_sha256": "9cab3c79c3307da567e9a82a291f0a4713aa50ce8b7bd6bda82035a72e8428df",
+        "basis_meta_sha256": "3e9d88b9757ac549f736056e0064f8f61aa1ad847abece0351103f2be02edaff",
+        "basis_npz_sha256": "e75c0b50e5a4accd8a79e6bea951de544ecf1dd9ffd6a04a2c8c9b374677b4fc",
+        "D_meta_sha256": "c655a0613875fcf4c90ff6ab544127ac3713031f194d0a4d170d030e544076b8"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW170818",
+      "cohort": "search",
+      "reference_row": 53793,
+      "parameter_sha256": "68eb0f5a049ba7466b78a888ad0d3780895c376091972cc678d0230d845dceb4",
+      "physical_conversion_sha256": "2543a2c96f1e647cd0bcfeed9ad307b3dc2e754d9ae5d060b12126e5f5425917",
+      "context": {
+        "event": "GW170818",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "adb15c5677e55aa54e0863701467423da80cd41e06ec0a75b563a229fbe456ec",
+          "L1": "ca7e9611350e431e504cea5716ed5ead44fc9f3bf1f64ddad77b65f89f3bc47f",
+          "V1": "a6cc3b6ef8da3476ea587a1066d9cc922af866a38453b38356eb5640ffe9a68b"
+        },
+        "mean_calibration_sha256": {
+          "H1": "58944c6c5ae77e765c442c01a85c35af2e31d62c2a3aa3f8242f6851eb1d2ed4",
+          "L1": "0f1af71146cc0ba47af13a905e2849c5cce0a66aed2c0e4c1009ad0c66e5c309",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "43865bb8ce2210eb1b36a95a6ea44d8cd3b3222f914caa99c1ec6fd90555048e",
+        "pe_sha256": "b21b9baaee89cd6d2278738c5dbb2cae1986ef6f32a5e9afc20e615c944695cc",
+        "basis_meta_sha256": "93e4a71575bc8562aeadbc6a3651d229fec753a7579adf2ca49591616255e8f7",
+        "basis_npz_sha256": "a67db04a17d18abc6ef06fa7b56cf3fea58e05606fbd1fe85417f001000de3b0",
+        "D_meta_sha256": "60c6a48147c07beab1b3b4a79033173b3fe25c0b955c4453706bb62e7097af68"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW170823",
+      "cohort": "search",
+      "reference_row": 12571,
+      "parameter_sha256": "0c4df57ed863f5897365c45d2ca514535307ee46202500a55e93edbfbb199fb5",
+      "physical_conversion_sha256": "13d47fb715337c61c76eca3ca65b3e1f55db73be6214bc8888db360fec31068e",
+      "context": {
+        "event": "GW170823",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "f8ade64c1d2583f6cc59c2fbd82b3e41f0c34a0d59ce0418a7c316c047bae8b5",
+          "L1": "966aad752bf26710bcad6735e4060f428e8964979f3b5c0aae48ad668b960e92"
+        },
+        "mean_calibration_sha256": {
+          "H1": "d9d470b252d451d4c2027f88386d960d2fc9a3b337cd8106722d10dcf4a9c8b3",
+          "L1": "ea777ff813a07f9e237e22d839a18366a4eb7b7858d038f18f916aa212489e32"
+        },
+        "projection_phase_reference_sha256": "a5768940cf9ed6096980a8e628458dfb6931ee68741ea249f5e80ba1f2d18829",
+        "pe_sha256": "c04b3e8fb837b8085d61eb3962b241f21f0a5376d5ccf2b3d56bdb7f96ff037e",
+        "basis_meta_sha256": "1b7235574471cad5a8d4d25ba83711591cbe7c69bd6c0cf0258bc63e155a6c21",
+        "basis_npz_sha256": "2d47a47c4d25e78b2ce1d9f161e2e2562f124a020bb2c80bff48fab75dc4908a",
+        "D_meta_sha256": "e3a6416abc183a9eda81b872ae3bf2a121dd7d2ce68c1239ca11a2eaec75f632"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190408_181802",
+      "cohort": "search",
+      "reference_row": 53394,
+      "parameter_sha256": "0fa9c788294fe4b350b21a1689ae00119192653e6f01ec471da8ee80aed0c117",
+      "physical_conversion_sha256": "a685ff4f10e33235e4a00f37bfba48c70c9e0bcf02f457f816c24b23cdc2add9",
+      "context": {
+        "event": "GW190408_181802",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "EOB_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "whitening_sha256": {
+          "H1": "61cc410bf05b18e1bec958a676866485e5c90016e985638efda5784d0c8b499e",
+          "L1": "f400ce68695af9dae277d6d8dfd04156925accd2f2a6bf44d35ac1b09f12a9b6",
+          "V1": "5d2f89d942d1d1dd3bcfaf0d095e8f59277fa40455388c0bf807c65e55b33cd8"
+        },
+        "mean_calibration_sha256": {
+          "H1": "afecb59d6bd7c4b4f9163c093ed2eb4b02b811b8ece02265af8397bbc7854c57",
+          "L1": "902bd21df275161b3f31ec998cf99b08f3fb3de07ce2c030a272218b5bc8cf9a",
+          "V1": "08aa46f4e8ea4227b9c7cb5b5b2cd156a6bb9ff6854f4ed540ab6e3513f91e6f"
+        },
+        "projection_phase_reference_sha256": "a2a722bfb349bb12f586a5934ed7e4ac331668931fbd87a8d9c489efcd48a252",
+        "pe_sha256": "333e4f08c1b98a23d6d20c05fce9d628a0f8223b8a620ff78f29608a4f9485b9",
+        "basis_meta_sha256": "199e3745b1cd780627de7a4c3d15fb8b8b9c0a6f96efb3b8eac815f0ed571db5",
+        "basis_npz_sha256": "b4547616a9ec38bb552c89d5d460809de415a51fdd7931244436fc6ca04a9240",
+        "D_meta_sha256": "706d6dfe78fe3dc9393b0aee047cedc51d0e5a4a9257b0f2821e48b1914ddec8"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190412",
+      "cohort": "search",
+      "reference_row": 14515,
+      "parameter_sha256": "6a809d611fdc96b66f416236a4caff9000d6e8760497344af3c44dacc625fe6f",
+      "physical_conversion_sha256": "2cf245d312cfb49ce849cb16312f16a7c0f7e4faf574041ffb786d4c35c8cdef",
+      "context": {
+        "event": "GW190412",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          14177
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "XPHM_settings_sha256": "9cd7efc3227091239f622f0aa99e6a29a7c88e7caf9392ea26516bbb3e11af36",
+        "EOB_settings_sha256": "9cd7efc3227091239f622f0aa99e6a29a7c88e7caf9392ea26516bbb3e11af36",
+        "whitening_sha256": {
+          "H1": "6cb6c0ba651985cbf8e5e18230aebc25c2f5ca662fda85011c8167619c4763fe",
+          "L1": "eadd3c967b0ffabadbab353722205157e2d655ccca00a958f91ca8ee6dc8fa9e",
+          "V1": "7c5efcf11b8f23c7e8d8bd4769a4b98c8c0344cc2211fa13073b704bc42a9127"
+        },
+        "mean_calibration_sha256": {
+          "H1": "096339ddc7b02ce46bb5e91c939ae4bce934ad80baa759c8dfa7145c6dbec6b2",
+          "L1": "7ee573da51d510117bd8fb527b6982ae17ec95516db50d231d83f642c1898736",
+          "V1": "34661838d92267c3fd1009ade79622b2e1f899a66a60a6557053150eab8dd118"
+        },
+        "projection_phase_reference_sha256": "61c8c992370ed84314d0d5ce2e7a4d380fbafe4717cf7c645867d790229ab38d",
+        "pe_sha256": "6c980d16f307ec13a4c653d0c11c754c8de5ee4d51bf6bca2d12503ddfdbb667",
+        "basis_meta_sha256": "f112f307473f3ff45c0ee5b9bdd8a8bed6bc94d8a78bda32e49ba754ee39c6f6",
+        "basis_npz_sha256": "6e6e7bd24e03a3edc65d78e361b27ac7ba608dd38276f4a13059c601d5540209",
+        "D_meta_sha256": "f7e0036182c1e2fadb1448298a2ccc67c1da2407d5cbef2b55e89d8fe748cadf"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190503_185404",
+      "cohort": "search",
+      "reference_row": 7666,
+      "parameter_sha256": "8fa7d9beeeba7c07ebf28d3a3e5653c237a6815072cc782af5b2ad2d2c18767d",
+      "physical_conversion_sha256": "a0652b548ff75a307f54dfaee62fc29332a80e8fbb9adf10f7a52f6177532828",
+      "context": {
+        "event": "GW190503_185404",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "b3802168055f555d225c3ddb2342307ebb3925153fece66a507b767a3975b561",
+          "L1": "a6d4388e0a1b425a4e90ab2c80dddbedf4647f56289a951b4b7d528120bf461e",
+          "V1": "6f39b92f5bbfe25ce657b4bafe9697b2e7ca63769789771582f56b136260a49b"
+        },
+        "mean_calibration_sha256": {
+          "H1": "d2b25525fc2e33f79639fbef4527382cf734c63cdf04dca06d3a15891bd2185a",
+          "L1": "fc199d9dbd1c4defc6b40d5682522bdc030831e5a74b945d806c6abb4d110b7c",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "f5dfcce3f689fecc8d915d87a07a2c68d0e9674d59c9f23275c0d9f235f3f055",
+        "pe_sha256": "d16c87c7f10c5db5f41d810767dc6f1f9cd5977d8aab59cc4f2b37be289744e5",
+        "basis_meta_sha256": "69cb755517372f806b369ea386507efa42dc85d58bf74b093c6d81537bca165e",
+        "basis_npz_sha256": "81287e6498c689f9347f6f5a7eb79ff6c4decad246e8f8441049ae8a8896abe9",
+        "D_meta_sha256": "79fb8c243407f32a6156c43e32b6bb6f3c88af66f4ddb880a2875ccd98efa219"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190513_205428",
+      "cohort": "search",
+      "reference_row": 39135,
+      "parameter_sha256": "81ea477667c34ee1b451dbbc6104547568e62602d68aaed2636c93ebbf6ef4c9",
+      "physical_conversion_sha256": "5f69c065aacba325b7db18486ab12e13e6d314e824ebe72d44a0907981859f46",
+      "context": {
+        "event": "GW190513_205428",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "50305a094f0a65766ba96089cfb16fd8e598481bd8fbbdebe01a9c48727b0b23",
+          "L1": "85cabd3af97dfcdea247f50dff54eba657ba792880e0c12b43184677b8bba175",
+          "V1": "6aeb17a5de18847e32cb7b37ddf7d6919304f1eb707e82a4603d0f40ffb6e32b"
+        },
+        "mean_calibration_sha256": {
+          "H1": "ffdd40c12c427185da205ddb3b1e3f86b6d7dd277bd4259dc4a3862679ca640e",
+          "L1": "c1f38314765c8aca43ffe866500056493b2e027b494f811d124b9d979b84a0d8",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "9789095c3a09da6cf467166d6e04454c198c445e46fd59412c90797f6e86adbb",
+        "pe_sha256": "f08b5526ac7ec4b9b0dcda02c1307b72c2827dafa809ba458c05301cb6b7a33b",
+        "basis_meta_sha256": "f4838193a25e5b60ffb45e1b7a8d92eedfc48b2e0029a8b876793e3d4e3894d5",
+        "basis_npz_sha256": "e9a148b591305995b941207aa7943c0618c853529607623f5cbba84fa50bff9e",
+        "D_meta_sha256": "365de8a2bafe0771462b3ce88add74211a2c3f10f84a547b65358da523715563"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190519_153544",
+      "cohort": "search",
+      "reference_row": 1556,
+      "parameter_sha256": "f2d7310c1b49078b6781f8d50579ca7d10f810dbc3972795ee46cd06b11a8a9c",
+      "physical_conversion_sha256": "90e556292739d6a1740f3e84abbebc57a4a5fd72ede3890309dd6078a7899997",
+      "context": {
+        "event": "GW190519_153544",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          1713
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "XPHM_settings_sha256": "8fbbaa025ab711e3dfd9051c894d3af2d0cd84d9c804776768edfd64b493b5e0",
+        "EOB_settings_sha256": "8fbbaa025ab711e3dfd9051c894d3af2d0cd84d9c804776768edfd64b493b5e0",
+        "whitening_sha256": {
+          "H1": "d5afc9a20ea7ab6c82841612c0bd15d63feb10f12d7985388fcce22916fabe3e",
+          "L1": "de9c273417c91549fb45ac98d72f872cdbe9d19f9f1f7a15324b9685a9737cb5",
+          "V1": "6a6d9611d325a91b21a6500259b991a7c50eed1715f226f4018b188d4d18212d"
+        },
+        "mean_calibration_sha256": {
+          "H1": "7966fb1436500da95391fea0fec75bd7aab6f4e0e73dc6882278921fa11d0688",
+          "L1": "a6cf9668b9a7c742c9f7e8ab988b24ba98d676397cc5db6488e33514653dd94c",
+          "V1": "fecfb6b92388791b124721fe98a16cb295599776200ff2ad5e4f20bdb94f73cc"
+        },
+        "projection_phase_reference_sha256": "af80528f4b4522a9bf963951c0a67ff60aebda8b49c54ee33cdc5f41fc48782f",
+        "pe_sha256": "f91c002bf821b1614446628bd00b866c7b99f0a848043edf81114f57756e4315",
+        "basis_meta_sha256": "aa27d57c656a9d3b38b784d689a090af65f76168cf8f96ae313100a9c05470f6",
+        "basis_npz_sha256": "6db7987d3f0eb7735505e0044851a692d2a882992e194c5275daba9a6b183a7a",
+        "D_meta_sha256": "6411d5bfe30107da0b54eb83cf1e02a7e5fe412b0aa343c0e373f8ee1ebfae2e"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190521_074359",
+      "cohort": "search",
+      "reference_row": 64965,
+      "parameter_sha256": "8ff045e9018592ae4cc827e5a9be53c2371a4b1c03382f14582ed650e5a587b7",
+      "physical_conversion_sha256": "5b9e2e4d9ad276193f6a68106bffa857fa667c3c7b0c196ec46f038ccf613e6b",
+      "context": {
+        "event": "GW190521_074359",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          817
+        ],
+        "frequency_sha256": "5cbaabb67896a0cf34b10fd76ca9eac2d60028be8e88cae1cfe9a3c0f3eba9d5",
+        "XPHM_settings_sha256": "017689b0354bf41547fa1a5ea835dd4f3452580ed5a9ca95742d71a5bd57949d",
+        "EOB_settings_sha256": "017689b0354bf41547fa1a5ea835dd4f3452580ed5a9ca95742d71a5bd57949d",
+        "whitening_sha256": {
+          "H1": "5edc5072400ddfa4b142dd4428607abe4f4252e1cb7794638d0e99ca35b1edda",
+          "L1": "a9409da5031a7bf241b428786cf373f20ad29a62735d4f7a0aae25bde6a7001d"
+        },
+        "mean_calibration_sha256": {
+          "H1": "32d22c6a938460812dfb1339837025ea6209113742f699b39464657dffe72d70",
+          "L1": "d2947ba3049cdfaece3dfe37d8b0c8b2eaf84b082f0b7d29465f53cef872d4f7"
+        },
+        "projection_phase_reference_sha256": "a4eca4f627eaad89bb90ef6e88f8411f1ee782c98b7653cbbcf8232e8032068b",
+        "pe_sha256": "0d3abf0fd84ff73e1cd19592404750fb8924c826d5bbd078892d9a72a28f9585",
+        "basis_meta_sha256": "29fb877e74b3348afd26e3dcf3113bc0214902bf9f51ae8a7ba44a5246579454",
+        "basis_npz_sha256": "2a1759efe0065faab518d857b6507881a635e274720c50bb11f476c3073295ae",
+        "D_meta_sha256": "ec7f81f9d0ffc0736f3332de3164634abe76954e99e2aecaf5b494d4c3f3167d"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190630_185205",
+      "cohort": "search",
+      "reference_row": 21964,
+      "parameter_sha256": "470749a8fb78f75066325780231f7caf19172df347d03be7a8b675af6538e129",
+      "physical_conversion_sha256": "685ffb8753f84397201e71d0ae153a25db3cd78059a934d23d5169bed7e0a34b",
+      "context": {
+        "event": "GW190630_185205",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "L1": "3f3ebb61d6f6ac3d38f3f717c1fecb23d71f3ca958e1412190af243f7eb3d660",
+          "V1": "f3167e5ad9ee5aaf05e28fc136d16f94c56ab4a0aa3f3cad04674e8b075067c5"
+        },
+        "mean_calibration_sha256": {
+          "L1": "174da39cb0d1c5fa9135b5d2c1a47672a2cf4363e5e9dec0c110e65f1d1dbae7",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "8e4c52b30cb798d00fa546067e22765f050f4f77b7844fe55f85590b32735c53",
+        "pe_sha256": "a477dfc0237e83840dd663fd5e1805d378f4036a93ac8526379ce4dd1f66359a",
+        "basis_meta_sha256": "4ee3101b9bcb2568c8758675ab1fcb67ae1f7008d621557e4ac64a9f6ef4a7b1",
+        "basis_npz_sha256": "d506894d5167eac65fce8ef6ec4885cfc0f76a5657b0ce0f263435bad04352a9",
+        "D_meta_sha256": "6cec754d9d0f76582eef4efa4d437962a09330c8fa485ae835eaccdd84d87172"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190706_222641",
+      "cohort": "search",
+      "reference_row": 18851,
+      "parameter_sha256": "5116984bc3b91fd639f25398f1db6eef1a2a5c2c4012cb44954ce352890aef70",
+      "physical_conversion_sha256": "b4a2093aa7c68ab278645e274d5481e54e6b63dddbc9baa46f9f7d0af674ce1b",
+      "context": {
+        "event": "GW190706_222641",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "d50888ed7732904b0f872d402958b289afc29c9f95f8aa9edda966d77b1608bc",
+        "EOB_settings_sha256": "d50888ed7732904b0f872d402958b289afc29c9f95f8aa9edda966d77b1608bc",
+        "whitening_sha256": {
+          "H1": "a04790406cfc7a7bb9ec10de1a445c2a44449e0d5cd72bf08b147f91f857d4c8",
+          "L1": "7dc96bb57a3f8336d659016cf24873e2f44c58d3d4d02f5cbd90e1d896d2da51"
+        },
+        "mean_calibration_sha256": {
+          "H1": "6d0339c5724eb035ae7034ec94fe002404c3e9d552a472921ff8d28ff719d1ae",
+          "L1": "0eaf41f0f7bf2d468e1f5e0e199880a13e893279d91a3a1e777850c752c69b81"
+        },
+        "projection_phase_reference_sha256": "b9acec0bd8a6240c4ce636233afd1d6b47a70454b97d00f44b33200c7b5bd508",
+        "pe_sha256": "9d778656af805e7c58f385572c2d08397afbb1a429ac7477f44ba01ba6a77c74",
+        "basis_meta_sha256": "a5a593a1e9b274c6bb1af3d035ee10708e596734062dbfc560de18f59b1db3e2",
+        "basis_npz_sha256": "7cac937c23e3d4c827f2d1495e60bd7a821c76fc820250fa3a8f0bb77b78fbbc",
+        "D_meta_sha256": "608df206c1075e569299ea10dcb2a2b6e1ae472132d3c62138100aac6c71efce"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190708_232457",
+      "cohort": "search",
+      "reference_row": 42178,
+      "parameter_sha256": "88353d7ad6659a987666b1825a75b24df16c9bb7079780d9ca899e44a4d85f75",
+      "physical_conversion_sha256": "84f392f6dbacdf6d0d125909a79df0611007a17c453219cca0f79c3fcc1bc8b5",
+      "context": {
+        "event": "GW190708_232457",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          2,
+          14177
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "XPHM_settings_sha256": "9cd7efc3227091239f622f0aa99e6a29a7c88e7caf9392ea26516bbb3e11af36",
+        "EOB_settings_sha256": "9cd7efc3227091239f622f0aa99e6a29a7c88e7caf9392ea26516bbb3e11af36",
+        "whitening_sha256": {
+          "L1": "2f94a97389289b6deb8a453292a990cc243a7cb761f49434fd9fca51be6bff53",
+          "V1": "c2f5c66840414bd9a09881b8f266361093a750c72aaea56f1f89b6eaf32396fa"
+        },
+        "mean_calibration_sha256": {
+          "L1": "c2a2644733d7665df8b3c979f71810acee8483225c039979627b9cbf9726973b",
+          "V1": "34661838d92267c3fd1009ade79622b2e1f899a66a60a6557053150eab8dd118"
+        },
+        "projection_phase_reference_sha256": "7b131179658a91df03216f7a331659e7aa52f34cb6d3c1ae1f12eb4a6be55d07",
+        "pe_sha256": "02690ace2616a2802e71854cf3201e423f96d3b024f36fd674bf7e9dab8c79c8",
+        "basis_meta_sha256": "58a5378264355037e9399939073c7009e61bf8eb4fd3aff64328f1f0d9587114",
+        "basis_npz_sha256": "0076e6216bbd4f2e5fb119e7226d9aa48d778fda1b03a8abeb36c1e788b7f403",
+        "D_meta_sha256": "ec4cbbbbe94d180e82b258114f23b0e9f2a9061617d342cff14599a08d92ea25"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW190910_112807",
+      "cohort": "search",
+      "reference_row": 43676,
+      "parameter_sha256": "4bc6e81a436d31f6d65eb0c66ec3e2822cead04c061582ecd189e70fee72f1bc",
+      "physical_conversion_sha256": "be938ad7a0273d05d39b644fb81d0e5d917a385423c826412840ad7857e0ede9",
+      "context": {
+        "event": "GW190910_112807",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          2,
+          1713
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "XPHM_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "EOB_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "whitening_sha256": {
+          "L1": "40ac76513fd20dee4226e2d0f3adec5396d25f3081828e0ece9bae4948bb51ec",
+          "V1": "3df139ffd758a89121e4ba317dfa712a83954e68bac21a888625f777f3b48592"
+        },
+        "mean_calibration_sha256": {
+          "L1": "dcf71bb131a1dfce125bfd9e01c1fbf0bc7a7f01cd7f76d567053f15af9bae9c",
+          "V1": "fecfb6b92388791b124721fe98a16cb295599776200ff2ad5e4f20bdb94f73cc"
+        },
+        "projection_phase_reference_sha256": "d5974fb9d5124cb17d5189417e011b3bec6a79868fdbb5dd7cc1f0b14d685e36",
+        "pe_sha256": "a7f9f5a28baf738c999889515973a491a2e58cc8e2282c1028ed4ffff19363c3",
+        "basis_meta_sha256": "f3d5e8b317fe762894ee8c499f9e5a23cb92436d6529489726b80f98daad7e93",
+        "basis_npz_sha256": "08a6d771b91b5d97194d010c305c24787f1fa9cc3cfeec395634ba58eb99202e",
+        "D_meta_sha256": "42a3119cdd2feb37964c6f37ec9f093d9f188e3dac9bc05f1561bb3a7c6181e1"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW191109_010717",
+      "cohort": "search",
+      "reference_row": 27207,
+      "parameter_sha256": "2f53cdb2483c487676ac735a7002584d72da5f1a5922a370dd66ec6d64ad7117",
+      "physical_conversion_sha256": "d72bb658c82067c6e627488d81ec0064b027dd94d8fc55eb68444724c621f0e2",
+      "context": {
+        "event": "GW191109_010717",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          1713
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "XPHM_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "EOB_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "whitening_sha256": {
+          "H1": "af0501116ee8536437449fbddde2ae0dfde5555e2321aabbcae827dd4abe6bbe",
+          "L1": "4830b118eb240a05068e065f64244833fad6698cb72f1282b917aa0296855853"
+        },
+        "mean_calibration_sha256": {
+          "H1": "b0f7a7e4ef8d6a8af1e3bd40da9bc3515a4188d14408d51d8150e3fed61a2a0b",
+          "L1": "bdb317bcde0c05184a1648e7799a7511fb1f5c71c2cd8d695cb9231d750e0623"
+        },
+        "projection_phase_reference_sha256": "7efed8500ebbce1b9735815abff0a377135c968f4caf2f774607ec290062d7a0",
+        "pe_sha256": "adc018db59d6b7194356e0d238903c51444fd64340f9fd6b82e2e87fea00c4d4",
+        "basis_meta_sha256": "a70d7d883d6664514c7734afe04688e4adf6558dc41888fb695eb676d1cc9af8",
+        "basis_npz_sha256": "8019ea8520b60cbf3b42a4a69bd805d71b85e4a70d969bdf69f91fb99eb79414",
+        "D_meta_sha256": "30aa0efb8b2e41b361b89b7eb24f9f74e6cbf1dc6ea1f4ba357cd7472fbf2009"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW191129_134029",
+      "cohort": "search",
+      "reference_row": 13435,
+      "parameter_sha256": "6ba43b843e2e583332c079dce940e22f46c18de07667f60385f597cd035d2ee2",
+      "physical_conversion_sha256": "070e1a8aaad341a7f874066238ca6d20e9dfb40b42505648ed97aca75ae8df2e",
+      "context": {
+        "event": "GW191129_134029",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          32449
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "XPHM_settings_sha256": "2795e0587ed09c5bb231772738610f0c5b47f6d26a0fce9ebcb2ed64e69c1957",
+        "EOB_settings_sha256": "2795e0587ed09c5bb231772738610f0c5b47f6d26a0fce9ebcb2ed64e69c1957",
+        "whitening_sha256": {
+          "H1": "44503e9b8450653d8dad4829c31ea6abc99da28b9777cc32dabcf1144bbccf13",
+          "L1": "c435ada7b307bce6919a7b0db75333e1c608e2703adeac29e25ade01e1004ab0"
+        },
+        "mean_calibration_sha256": {
+          "H1": "3fedd6efbab7c4981116ee51b3011677d983e2d0cb4940d1bacadb7251baa86e",
+          "L1": "3197ffcd70d44f2f3d7327c450d71591742d783c6013a535517110523c53dbfd"
+        },
+        "projection_phase_reference_sha256": "1293af22f377d0f3b4b4d780bb7bbe61aec341ea90ff3088d71f20bc21ed71df",
+        "pe_sha256": "f2bb8a73b5bd30d0456f0a4405c5197b86fc830dcd8c1a2b0346fada249de235",
+        "basis_meta_sha256": "7387914cfa6d302e0f46d2b64e20491dcd216b7043e4a98670925bd6be859858",
+        "basis_npz_sha256": "836d346db16405aa5979b06d5094e2d05571a81fb8f5ee5ff1b1e96115f0fadb",
+        "D_meta_sha256": "ab4c8356e28c9eb8bcf79e3b0fd510e16936fddbb7039ab7376782549e566668"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW191216_213338",
+      "cohort": "search",
+      "reference_row": 24312,
+      "parameter_sha256": "d49734cacb7d957da375973c07380b68d2133d9ae219537ab18d1fa58948fc4d",
+      "physical_conversion_sha256": "944423269c8494717284ea5c407fd7c1e0ea574548e673d0e2d1cb946b7cdddc",
+      "context": {
+        "event": "GW191216_213338",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "V1"
+        ],
+        "shape": [
+          2,
+          32449
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "XPHM_settings_sha256": "2795e0587ed09c5bb231772738610f0c5b47f6d26a0fce9ebcb2ed64e69c1957",
+        "EOB_settings_sha256": "2795e0587ed09c5bb231772738610f0c5b47f6d26a0fce9ebcb2ed64e69c1957",
+        "whitening_sha256": {
+          "H1": "02ba3cec0b6cf49e227b4621d248a5669a837b38b526087350af450224bafe56",
+          "V1": "198300824763ac663b2c5b237a96abd564ca19d47fa4687557c3e14411b3dd5c"
+        },
+        "mean_calibration_sha256": {
+          "H1": "ff3cd44483c4cc0c8b1bbc149d002f5d642345839c3919d047cb18181df62f35",
+          "V1": "8d1ce4e87cf9115b6231bd379413d7a1d2c8bc179634129a4ce59c31ff1d5e31"
+        },
+        "projection_phase_reference_sha256": "5080682541676f611bf1ce9153ad9bae719e6dfafa630dec9bc4f46fbb7955d2",
+        "pe_sha256": "11af53699c37a61e09dae099a5a19327d183a0dd282c108118b96fd26f165532",
+        "basis_meta_sha256": "4c6203dfb743af4c854cff33f8642c52000aa68abfab6d64d0f1456f7e76d3b5",
+        "basis_npz_sha256": "5a0ae52418e0bb6754fa9f0a1b229b14a8f18568b0eb3f950effaaa2fad4c7e4",
+        "D_meta_sha256": "be84016473e7b717497a183e3a2bdb01be84717842f2aeebd0851e88babe2cfa"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW191222_033537",
+      "cohort": "search",
+      "reference_row": 5703,
+      "parameter_sha256": "d40bc2a9dd7fe4985581bcdbe03f97c25364c7f5ab49ed0d71295a9eaafc7199",
+      "physical_conversion_sha256": "a9c5d3dbb6e7dacd1847f50490d7c71d22cf809f775eb34916cfe22fa3ca846e",
+      "context": {
+        "event": "GW191222_033537",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "875bdcad0e3eca18d70125d8766cc23f0a61273767faa68de2bd742427294b50",
+        "EOB_settings_sha256": "875bdcad0e3eca18d70125d8766cc23f0a61273767faa68de2bd742427294b50",
+        "whitening_sha256": {
+          "H1": "024e3ac56677d019553bd633ed191c6cd59616cf534183686c4723728b30b5d9",
+          "L1": "ce1607526c7075a682a4bf850324dbbcf796b2ed21448cd05d3733566d042e07"
+        },
+        "mean_calibration_sha256": {
+          "H1": "206253405e7e7a68d8a7b504edefc943ee3d593a28aa94dc93da1dab0b9889c7",
+          "L1": "2d598c2f31a7ca1e551c318569fea35e7a5c679526cb66fc5867e291d60cf66c"
+        },
+        "projection_phase_reference_sha256": "15fa60516b5fafae408fcbd25deea87a9700878839f24eb58b4e8e9823ce15cb",
+        "pe_sha256": "8692fb06be955c2d6940aba406d9d497a7d3b096dd48569a7d4cca5afc0d9d30",
+        "basis_meta_sha256": "94449abd52aad0d34c537f43dea91780b525c5ebb06dd43721a6e46e880a5650",
+        "basis_npz_sha256": "354e34bc54380cfcf057268d02f61b5f5b8098ddaf8277c9ac05ca23ba40ccb5",
+        "D_meta_sha256": "e7a4ea6fbe23b825cc5270958f1fb2b7d70f5ce2bede57507b8233c989119b57"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW200112_155838",
+      "cohort": "search",
+      "reference_row": 2909,
+      "parameter_sha256": "9b7f6ce314677f1db036c32d0c8a1e4359aefbdb457f7569ad1f0173798b9b71",
+      "physical_conversion_sha256": "d94b050afe707f9406023225f4cb9ea89242fe22b1559734fa7221cc79bf3f80",
+      "context": {
+        "event": "GW200112_155838",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          2,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "L1": "ed0b25591737d59f9e308feb48cc8d563ec8cccbbbd32d8480341521d2025639",
+          "V1": "afc612244f72acc0f50f5c701db94a8a1e5033362f68ad66337a10c661da6255"
+        },
+        "mean_calibration_sha256": {
+          "L1": "04e7aa6427ddbbfd851d98b34ddea4d3cdf0c35deb5d987baf29ee559342d8e6",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "32c43957b48b0a871da39c6517a39e6675e11b28339836c7cea73227c9ef57a3",
+        "pe_sha256": "1f610396e7da42c99da87178259527b22a1a6df226eb49def8a05ddc28be037a",
+        "basis_meta_sha256": "b7ce4d61ed52035c643537123fc4baa8b4fe0437d98001a0a90468762cca3ca9",
+        "basis_npz_sha256": "a7f7e2c3b8fc26d6406b6eaa83b12da8f17ad8a3f6fd63416f31ef33d75e5bed",
+        "D_meta_sha256": "3cf9e7856bf884e591f77f2f6f0d7067d0e8351ec6acdd17e1bc19a35f4bdb15"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW200129_065458",
+      "cohort": "search",
+      "reference_row": 84850,
+      "parameter_sha256": "f16e06d0a6f0a1740321745f9ef197bf444793b4777ea4634d6d11b22cae9a21",
+      "physical_conversion_sha256": "ce32545b87d47b1a705fd380e8ee326026ef683f8431b3214147d1941d23168c",
+      "context": {
+        "event": "GW200129_065458",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "EOB_settings_sha256": "57a5ee991a5d93c5828796df096e90bacc8a44900488af42a6e7695e60e519ae",
+        "whitening_sha256": {
+          "H1": "659b917b63272fe46e6e76813e174eea61b6f4e25365711660658e4f2f47aa8f",
+          "L1": "eab98a4e40ecaeba9a9abcebf8380befedf10fff06583495c58d52c5b40c5673",
+          "V1": "fd813c72cacf949ebe775b101c4b9e34ec726e01c34c02ef7b1d41f2483bb013"
+        },
+        "mean_calibration_sha256": {
+          "H1": "7178ef373c48c6fd8625a6514cb24a301753117ec7ef11d397f24fa15afea856",
+          "L1": "6590a3238eec73400d7052167d7a34568b797bed8a54d937083fa5550c90048f",
+          "V1": "08aa46f4e8ea4227b9c7cb5b5b2cd156a6bb9ff6854f4ed540ab6e3513f91e6f"
+        },
+        "projection_phase_reference_sha256": "e7d132758b134da0824e68c886fc3fde7b3e617a6d0c3febd5433f1bb703b595",
+        "pe_sha256": "788d4958c95c9e233d51f1786d0afd0ff2227a4bcc5ff48d251e0b49f04acf35",
+        "basis_meta_sha256": "047ef55b07dc4df7b814037f2597e0c964e5a2e70755d1f4b6f832d1cfe4981f",
+        "basis_npz_sha256": "86fc068df2356e6e9ff6a5515a291bc5248319eebb3e72d9dbd80757f3d8eb4f",
+        "D_meta_sha256": "5864226c640d88e4f62668a2017aedc5c89c36fb743ded4b84dfbfa0292117b1"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW200224_222234",
+      "cohort": "search",
+      "reference_row": 51682,
+      "parameter_sha256": "ae21490cf9cb5dd3402a9ac83b3232454fc0ac0c67ce8846493f0bcdff9d47e4",
+      "physical_conversion_sha256": "586b06b86244e11e3bb59e5953fb5fff7b4a7133e8f8ba367cda9e7fa8e20aa0",
+      "context": {
+        "event": "GW200224_222234",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          1713
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "XPHM_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "EOB_settings_sha256": "7b873630845d3c0ef667e5b1bc00f18f061a7139d792df59a5400e750d38dd9e",
+        "whitening_sha256": {
+          "H1": "63cb681e104a36d08b0cd6f1b77ed794a0a34d084ad23c51a28a88bb2c325456",
+          "L1": "498f3639f131b99c3ec3c658e8a49be688b183a18be0c4efabe05badeff01bb3",
+          "V1": "790e742827e95603c7bcf7a788f1e0d86866c6fd1aa1cd936a085e14d0d7cf1f"
+        },
+        "mean_calibration_sha256": {
+          "H1": "fe39885c3c2971020a0d3de7266a142830ce65574261807ebae3b73f3dfa9cd4",
+          "L1": "5133e5e80f6e1e3ec8e204c086230ae7b01d42b967ba6a8828df7f81faa78936",
+          "V1": "fecfb6b92388791b124721fe98a16cb295599776200ff2ad5e4f20bdb94f73cc"
+        },
+        "projection_phase_reference_sha256": "af761758f16e32e6c10fbaa4eb58dd1932c269f4fd47f84dabb52f3ec4679950",
+        "pe_sha256": "57d119b2169df5d999e9077dac59575bd475e6bffc3f52e8dcdfeb76285d8e4d",
+        "basis_meta_sha256": "bc1a0a8f7792291161cc2382d6144b0425387caa9884bb146d0a558286546810",
+        "basis_npz_sha256": "0af7a3de331f3c09196366be3861eff18bceaea9c420a047b87d3049f159325e",
+        "D_meta_sha256": "a19f29415aebb97c190f712739253b4852936b9888555d676751b498d6cadf8f"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW200311_115853",
+      "cohort": "search",
+      "reference_row": 12370,
+      "parameter_sha256": "225e2a107b0d9200a996a99c4a0910fe249e6c5e4d1e6b2c89457cf7b7ed4474",
+      "physical_conversion_sha256": "584297d3ae887530a7d7e926b9cd211a576e4e7ec2ece4befa28d0325e5146da",
+      "context": {
+        "event": "GW200311_115853",
+        "label": "C01:IMRPhenomXPHM",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "shape": [
+          3,
+          3505
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "XPHM_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "EOB_settings_sha256": "61aa0216b2f782233160fda6ba0688f8f44f021d6ac1beea7c55b0bd48a7ee3f",
+        "whitening_sha256": {
+          "H1": "94fc07fc016dcbb59ac3c8cb4547cf21120b38613181ee9daf358d4261222e81",
+          "L1": "ea892752727c26b5485605a5a686567957d31effe10f5042f66d81f20356c8d9",
+          "V1": "8a887a56c31cd63a98c7cb7ab37b2822c75d5191c53ee6ecc66ca08cd650255b"
+        },
+        "mean_calibration_sha256": {
+          "H1": "a9b11a50769c08eb29c71267c85d8fe01d0e3e740795395bf34f757f59973998",
+          "L1": "69a45a22341c7cce4c9491fc5e4599ed74b5551a3d627e46a7241b734727ce73",
+          "V1": "dd0506c6706fa587f76691800d592c4b769b15a78f9f3a198aec33d3735a5659"
+        },
+        "projection_phase_reference_sha256": "8617c845f72569251c76f8acee576aa2d9fbac017918b9af3fd509524512ffa6",
+        "pe_sha256": "a424786afff812bc6a25940f4b0fcfb459f6e0be01c20634491416545da08f79",
+        "basis_meta_sha256": "10c4b3e8f191bba614e8333728113e43cdb69a1ada7867d99d5c1b609f849020",
+        "basis_npz_sha256": "503688b96a05bcc24ea04b365c5a0b7544e3a49745b615e4953bdf5ed52bcd87",
+        "D_meta_sha256": "efa3d5e5e4df93fd2284c2358e9621043684eca0d436a3897ef50b44c9bbf0dc"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230601_224134",
+      "cohort": "confirm",
+      "reference_row": 9113,
+      "parameter_sha256": "e00e37f1464ea628f3fb6e179df78ff929c6ebc02836fc523aed3667967d8444",
+      "physical_conversion_sha256": "d6246f4da6aaf0defbcab67aa6d493017095e5265f1a75299d0932ec327dc31e",
+      "context": {
+        "event": "GW230601_224134",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          1709
+        ],
+        "frequency_sha256": "a374e571a1c64408d2a13d42c4f754bf916a40d4a1d1986686230f1836e247fa",
+        "XPHM_settings_sha256": "1e3883e87ab0d61a964e0e4f03b18c83f97e9443d097ed0930487ddac34bf14e",
+        "EOB_settings_sha256": "f1b50c0848d0b19e36277bc95c4b054abc65f4d4d420399609556bdc9fed6211",
+        "whitening_sha256": {
+          "H1": "ee27ee8cd3b58dd0b1adf4627e539bf239106e4dece86ec1d26d5e5e0c34e053",
+          "L1": "884fd54ff4436fd5d61f6b8490957983e1f9018a9787621206814bdf01c1dd94"
+        },
+        "mean_calibration_sha256": {
+          "H1": "17d2537332815252d3424d320ede2ef1fd330994191b757f69cb85933419c855",
+          "L1": "ed8cc85fa4725a3376893969b93bed76c04fa33f2f90aeb2e6309d85bcea6ed1"
+        },
+        "projection_phase_reference_sha256": "23e1f7b755e95492bbf424630ce9cb8795df5ffb64e3bece5acc23de7a92d392",
+        "pe_sha256": "b3cfc92d73606f61bbed324a95ddad74e0cd5c70e605681301dee69e91cb9ce5",
+        "basis_meta_sha256": "7143338bd86de83c3d954475faf7351d9a2f83b6e346fa192703bd9d078e91bf",
+        "basis_npz_sha256": "98fb96a6249511991f425e17394add97eba22d7784abd79d1dcf18e4429ce8e4",
+        "D_meta_sha256": "08664eca31959b43091d39646830cc34d7164e0c9b9d1c58579c21ed28489c08"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230627_015337",
+      "cohort": "confirm",
+      "reference_row": 11346,
+      "parameter_sha256": "9bcdcab51a7975f92b39f50968fd299b3a2b9283606c6b31943f74974b319b26",
+      "physical_conversion_sha256": "ecc712fccf093d6e8c433dfcf0554d9db96d112176915073b1c1db00e5166d57",
+      "context": {
+        "event": "GW230627_015337",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          113409
+        ],
+        "frequency_sha256": "a097ad4da45b16077e7eaf8c26b2660663e53f5f496de3a7ce189014c696ebfa",
+        "XPHM_settings_sha256": "f3cc3876dd2f4790c3f5615fb8ef32b7f24166d369c8b44d24b76d59a9901314",
+        "EOB_settings_sha256": "1b425dfaa6486d31ff0cf079cdaa7590f9235b86dfa696da6d50d4f0a21ae2bb",
+        "whitening_sha256": {
+          "H1": "10987b3fbe366a4fea995bd48072ecd7e91b1d8b972723b76a9f93cfa585da5c",
+          "L1": "2bb3fc952841739c245bfcdfa20ded731d64ddcd286809b7642c1ad1886ddb30"
+        },
+        "mean_calibration_sha256": {
+          "H1": "9489b909e9f924c53bbe518b588bd22826cd825898dc48c1f4c6b5a61bbd6937",
+          "L1": "d9ae81415acb9dadf5032151bc40ce4da9d1f5727d290f7242571444991d35ed"
+        },
+        "projection_phase_reference_sha256": "9c3db4d210b0459dda1285ee9ebce3eb5428a1a3095f30af7d1f2f132f1d6bd8",
+        "pe_sha256": "2fc3f1c4d144bd6aa6ad8afa8eb075b8f28b80b862b73406fccd06ca68f13956",
+        "basis_meta_sha256": "2fe2bce86eb312bee60d9c4838fbdf70e95b0bfd8cfc5afb7dbea78eaef9ae0b",
+        "basis_npz_sha256": "542d0e530ac6b7cebb96e3b127c20a39eaacc65d247709db9ff51af9813a72db",
+        "D_meta_sha256": "1c32b5e72e5e884b304d2a25175aa29c209a0760caa0a11cedb97f9ce0372643"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230628_231200",
+      "cohort": "confirm",
+      "reference_row": 12875,
+      "parameter_sha256": "32e2d526c2894fc825e98c794183a7868bedc5101a0be085124a44e0b8574c8e",
+      "physical_conversion_sha256": "79fa66263ec9f8530247016bbce835918756eeda892da39bb54a17788c561917",
+      "context": {
+        "event": "GW230628_231200",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "8141272d28c9c7210201a9a874103e7fe1c1956978121ac627d9d77460bd629b",
+          "L1": "ad736c1e6e22d172bfc7b906cc9c63ba923b234ee9d05c3def6bfadc7eb04bfd"
+        },
+        "mean_calibration_sha256": {
+          "H1": "18e79172f054546f1781145d6a2d8af82eb991783cb5d0f8ca4f81a43bb0638c",
+          "L1": "3b45af7108e6d36eda35152492d68b829f6fd1bac38ac5863e38c9ddb9fefacc"
+        },
+        "projection_phase_reference_sha256": "6bbb527a84d974c82cd34a76a74d2430640a9efbc644640f87dc05af3b05f149",
+        "pe_sha256": "180189f779d65ce5c71dc6cd351c5d821ab1855568ac6d131c1b13e9d416aaec",
+        "basis_meta_sha256": "8399e8d68d166a3d9d455d42c47dc92dd740c8b17b7c276b4198bb02c3be75a2",
+        "basis_npz_sha256": "e828feefb33be695e78ccda6b82a465facf1fb297dca64a6591fca49d894ded2",
+        "D_meta_sha256": "968d5f1f53c71270abb26ee579e5384621eefdf96b86fcdc5f440b1e383dcbf9"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230731_215307",
+      "cohort": "confirm",
+      "reference_row": 5377,
+      "parameter_sha256": "b07f1015086cf04e98145866cb08528fd868812454339be87548bfe72e565743",
+      "physical_conversion_sha256": "32910f1a174c210f087bd823d873e8402c9d44f98931d692d559c324e902d6d0",
+      "context": {
+        "event": "GW230731_215307",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          56705
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "XPHM_settings_sha256": "e6c46d5d3863405b0b1aeff90d4c8f790fea5cef178e299ee063886024a971cc",
+        "EOB_settings_sha256": "ae8a6b5a9375c01da78ce5e19ecd4bf53381f1f9369193763c4c845b99515f9a",
+        "whitening_sha256": {
+          "H1": "4e559afa1a2fb2cc7f76ae0942cb5eae1586cc0e3e63a0b9f2845e6138726c1e",
+          "L1": "77cd364a20375fbcff870cecd3a3d6809e2bbd14d6c007a4b0292502c104d5e3"
+        },
+        "mean_calibration_sha256": {
+          "H1": "8dd65f1412bcb0c4075a356220ed4209e9b2fab8374899f9e1ce47fc1dfaa722",
+          "L1": "5f7211998ffc2a767a394e39d4f30eb366f6df797ce3c8af2fcc1ebaa9aa5900"
+        },
+        "projection_phase_reference_sha256": "0ea5706d833479e1714e47bebc26b486d61bd3e7a226ce6030bf4c28e747a535",
+        "pe_sha256": "d35fcb27ecd43e3fbffba7b1ac41d92783c70279ca36ff9d4fb8dcd37486eedd",
+        "basis_meta_sha256": "ace732fe2724abca8c9a5847f81813e9ddf0388e4913ca12797e6f1bdad2a574",
+        "basis_npz_sha256": "d7b2446a1d78fc534e2652e9ec7b365261de676c0b34b3b485ac1816fb8843f8",
+        "D_meta_sha256": "fe3fed4f46f0d0c2378bd680dcbf7d5ef61e65e3bef4846307d998dda404f8c7"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230811_032116",
+      "cohort": "confirm",
+      "reference_row": 6393,
+      "parameter_sha256": "f315cf7dc0832e6618443074c7fe70f011bc48a6126cf8a169ce54690821329d",
+      "physical_conversion_sha256": "d8eedd8fd146bdeb6bfd912aa877677c0f443f1f1140e7f181ddeb6904d64fce",
+      "context": {
+        "event": "GW230811_032116",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "76fa31a4137117329fd524b25a8be4b05b526fdc4530ba5dc3c40ee1c082b3cc",
+          "L1": "a93435d9ade1db89597b833f146724649733f6a7edb1f53207e914bc85a3f2b2"
+        },
+        "mean_calibration_sha256": {
+          "H1": "c804bd3fa10a88fa9291006ca7c588041476638c88cd6380caadd8c8f1c13607",
+          "L1": "70af733f63dbe7ed65004fce3ac0c47dbe98d317bf2263b980007ed5bda74c93"
+        },
+        "projection_phase_reference_sha256": "6797e8404b703205b6b04fab764133e0bb452b6f6e1ac069ea9ea631100c9c61",
+        "pe_sha256": "ecb3041178e898f1d941af5ba7a744a8b124796a98393f5d5cfa3e50445b195c",
+        "basis_meta_sha256": "463c4c79150dea315e0c93e1f017e5647e2f095c29321202ef15a06af031c6a0",
+        "basis_npz_sha256": "cd4944902c36a35f734a141f72a962b530d3732f9395752ea11546c03b17c0f2",
+        "D_meta_sha256": "89fee226e23e1a01221710a250296e0d8844a40988674d8da66928d5683b3005"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230914_111401",
+      "cohort": "confirm",
+      "reference_row": 5605,
+      "parameter_sha256": "3f51fac6880739abf4558ff62f7f8bbde420c971cd81151a58ecc6dcdf956b1e",
+      "physical_conversion_sha256": "00047d61a6a548f9d798dbd35ac7a7bb3945528e6188424085d51f9af9330f11",
+      "context": {
+        "event": "GW230914_111401",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "22fe8cb72cb2d720d70640e5d07aea923cac2999d2caef8d461366d26348b27a",
+          "L1": "e9ab0d4045fe45b84d7be3af550ffec15c1efa5b297c7eab78b493fdff084cab"
+        },
+        "mean_calibration_sha256": {
+          "H1": "c501ddf9b3e31253cbf8122eafba00e82abafdb6e7a81e4dfddc117cf3f6aef3",
+          "L1": "95d44e0e99a849f7610019015df1878c64e39abef362416774315209b401f01e"
+        },
+        "projection_phase_reference_sha256": "bb1eabb9d11eaed410769bd827c4a435df69245b4e447feb1abbec8d6608fa8d",
+        "pe_sha256": "3fdac185ea4fd0982003f5a10b6d93cf5d39051d58371174d7ac5ff48a7db11f",
+        "basis_meta_sha256": "2be86b30861fd78ee0744636301d116d5aa198f56475413804973e5a3e5bf0aa",
+        "basis_npz_sha256": "50facde13646c8ac3489d47700dae6d9beda6a65431e1ef70e7f905b536abedb",
+        "D_meta_sha256": "9b97900f1d21d9926f6cb9e56e41595d42baa944a7be59843c675e6ea1346669"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230919_215712",
+      "cohort": "confirm",
+      "reference_row": 15220,
+      "parameter_sha256": "70f87b2479342a791d8ff6294f2efc251bf1f9fa14656800d346936c6c5c83e4",
+      "physical_conversion_sha256": "b21599019feba62a0479d32b5d724802052bced80dde81a42d66c156d98a2c26",
+      "context": {
+        "event": "GW230919_215712",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "abca7521b9a3c244b659b6fb2b0bff3d71d250be6fdc755eda55edc52bbe04f5",
+        "EOB_settings_sha256": "d756c810699ad0826882a52e7bc0fd0c41eb604fe46e73b58265616bddb00331",
+        "whitening_sha256": {
+          "H1": "5ae606c57347c7376b41ee72575160f024f14783e1fa0e8f13f2be90cbbf07fe",
+          "L1": "dc1e25e207e98600f9675c4550f4f0243bfb59fc52aab8f2c02125d82a1d8ce6"
+        },
+        "mean_calibration_sha256": {
+          "H1": "72e5f16da4624eaf4c6a24adca3508032de1a829763a07b777dfe936f5f81c57",
+          "L1": "c10c97f1bb9d01894639a583454c9277b15afd9f30c2bd24186161dbdc08a1e7"
+        },
+        "projection_phase_reference_sha256": "3341eb6e589f411c7adfdbed1b5f653d10525d8952bca0f91dd566e907259db4",
+        "pe_sha256": "b07b0c9b21dcf1204a6cbfebbf67ebdf87ef880a3a9da13abc5b4ef28710f17e",
+        "basis_meta_sha256": "cc7ab19f9dd1a4e4e704b5d52dbf6d61956e469c0c9ae8742812076f0b9a8be4",
+        "basis_npz_sha256": "68e20436f62b75e7cdcdd536bbeb2554d0cb8b4160f0e56f90b0fd614eb15ade",
+        "D_meta_sha256": "52df17d64ae4c08620226d47a08da1954188dd89ef2fa5e1f48151bfff065335"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230922_020344",
+      "cohort": "confirm",
+      "reference_row": 4224,
+      "parameter_sha256": "5fb4ab28595f3a46f38159bc36c8e86d458df3092e4258a62de85674c8c2f2f1",
+      "physical_conversion_sha256": "3c1c54ac1d76d041cca762255e983b3246ee2a6082225a09be007a3c2662a58f",
+      "context": {
+        "event": "GW230922_020344",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "235a8e1d2bdab11c0c1ef5a1667d81a4e44e89f39711f4776139b12bc931465b",
+          "L1": "60d37b3a61ee34750bc1e7da7d4b7510bc1ac7decace490acdb5f0eb404438c2"
+        },
+        "mean_calibration_sha256": {
+          "H1": "4b58f1b310247a5c6b3ea3c073d52f404ed821be63313c5832e2e410ee71b86f",
+          "L1": "6b165efa8f6adb339868af6ccb993a7ca3f88c4973e0908b2f0f24751f1e6f5b"
+        },
+        "projection_phase_reference_sha256": "b8ac2c419c8aae9c2731783e29cc5b075a44c7451a5e19c210dc358e788abf73",
+        "pe_sha256": "b17f46cd333f3b0a3e47cbc9750895b6ca2d53085b814356c6dc8e7694dcae4a",
+        "basis_meta_sha256": "7b046cb1a44c248ff6532136938f804c95dc7ee59be5fd46f2525a2364aa506b",
+        "basis_npz_sha256": "3f25cec3e7604c48d749d560de6788ad3de37333de7f570de4f2e83aee7a90eb",
+        "D_meta_sha256": "a45f1bb295cda988b59c11b8354c47ab2b873a76e5f478bbfbf7b07934e2c0e1"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230922_040658",
+      "cohort": "confirm",
+      "reference_row": 8310,
+      "parameter_sha256": "b6dfa9b5ed853a24680454cfd35c370ddaddab9989575b6e734ce8ab71e1e533",
+      "physical_conversion_sha256": "cdc9ba7f53ce2a650fdd4899b93f9bd0a82811827c14a29642660ca3cc60cebd",
+      "context": {
+        "event": "GW230922_040658",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "eeaa4fdca42663360cc4d561264f35abfad909750bae3a7a3e1eb17a5d6b5197",
+        "EOB_settings_sha256": "9c44164be756d7ebb85cbb3aa2ff79968d17982c0f49f69e8ca34a9933cb5a3a",
+        "whitening_sha256": {
+          "H1": "60aa8e4c472e4044d30bad7a30d0a1614b7f648ccfa6c03a8ee7c20c3ea15b13",
+          "L1": "8bc85264a7c281310827ae7a62c00a5459ac161db5a9678a67f82990d5be230c"
+        },
+        "mean_calibration_sha256": {
+          "H1": "3b72144b47247eb467bad8bc541954fbb32a51d42ced61fb40e587f6a17dcf54",
+          "L1": "f708202d65c014701855f301716c5128e94e10dcd84abdc9db026fb72d514fd0"
+        },
+        "projection_phase_reference_sha256": "8ccd9f6c7efb57ec684af780c9a6b278d6193183821d91f79996da0f4a9f0019",
+        "pe_sha256": "f67b5370788dde60f9502514e270ed07c569d4fc0844c9df5e44cc47046a818c",
+        "basis_meta_sha256": "8da5fb2f3d25c671e582c9570d50a944031f2709e3a0aa51240ca603821f4825",
+        "basis_npz_sha256": "f7e5a32d3ed44db236607a6469af2245f20e53bddfb2a402296d4db4a35005d1",
+        "D_meta_sha256": "2e2c7841148627cf113dbe1a3a059cd60d029b7973661a4a873fdb825fb48b4d"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230924_124453",
+      "cohort": "confirm",
+      "reference_row": 14747,
+      "parameter_sha256": "9da21c3e2ea8f109ec3ec2c9c23a64c6f80e5b4fe3420042eba917f0079cb3a8",
+      "physical_conversion_sha256": "7a60010eb155f9fe5db868d324dd2e9f373a544d292d8233b885b4eacb541b8d",
+      "context": {
+        "event": "GW230924_124453",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "5e72ad7d71015bc1d65f28ab7d5d6fcb820417a302a6c08096271f797b62228a",
+          "L1": "ad899fb553c170478235dbd0851399fb053478206ef5c00a79e2362aaa8229ed"
+        },
+        "mean_calibration_sha256": {
+          "H1": "727502753994e2a820331f8e14997d9f7b4848b621a65fb1db52cf46ceb2a60a",
+          "L1": "d62368050b6636baaca8332d2a1b80f121d9891488efd1fd1b6bbe365a7900a9"
+        },
+        "projection_phase_reference_sha256": "0cd8d32654289399c37682bec500417221070c4281fc9893cae82baf2b9f3617",
+        "pe_sha256": "79945b8d0bf97c49914dc3e55a364a2716dfdfd0e6a5b6dff592ebc25c602f52",
+        "basis_meta_sha256": "1716c69f9282d0d71c996e40f1e1da8eb1b813b994c242301dac624a0b13970d",
+        "basis_npz_sha256": "328737b8c19ab0b13b11d7bd97224053d101087dc8c516d6a3c2159ff1853bef",
+        "D_meta_sha256": "9b03abb43be5bb10261eb46abc27d6aa429ecf5d17cd9f3785a1e8f4ebe6e175"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230927_043729",
+      "cohort": "confirm",
+      "reference_row": 4811,
+      "parameter_sha256": "4e15e49ad1a22979d08b0c3b20cc73fc84a40d3ab1ffbb47be26de1743b83c02",
+      "physical_conversion_sha256": "5928535074810f6fba42ea8204f36f2829229da312cd19f48e18b41e610ef0fc",
+      "context": {
+        "event": "GW230927_043729",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "1c4a797d017e68d859ded467486324cee1e8c99dc72235677d8f3556b7d3e908",
+          "L1": "0c5b6fbea500d071730b160aefee20de35f892396d47815fe3f313c9ca1b7cd6"
+        },
+        "mean_calibration_sha256": {
+          "H1": "6fa82f30c0905140ff0aabd9a97b8930d18bf5647e1ac0e84572d6b8c4a4fc2e",
+          "L1": "77624cd871d79c24a5dd6d840f08705e022ea396271540d1d892f2e6db3b2c33"
+        },
+        "projection_phase_reference_sha256": "4c42950182c83b266efad9919b1e1c1dd025610c7954d0650c0c4c231ca2f6ff",
+        "pe_sha256": "ac858b63cae70425c9f70e2cc748f9a210f64c0d36e0da6eca8e75fcb9c27848",
+        "basis_meta_sha256": "7d9861df7c5daec46b5034bd56d3d0d6b196875509c555412fd7024b70b9e827",
+        "basis_npz_sha256": "ad64a9123b3430903ce535ea16ca42445d46fde26cd9ae06f1330c85d679d208",
+        "D_meta_sha256": "68cef1dcfaaad3cf58d713f8feee940eb49cfca5ddb9c4a8f9139dcd3ab3c721"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW230927_153832",
+      "cohort": "confirm",
+      "reference_row": 16092,
+      "parameter_sha256": "4868286f806032d6ad3de34e36dca2e661a130e94c9cee46ae5dfc6139cf6d75",
+      "physical_conversion_sha256": "1c94defd4c6e530e687be12708acba9b47a9e0c23174eddf504e8c8305e3c440",
+      "context": {
+        "event": "GW230927_153832",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "abca7521b9a3c244b659b6fb2b0bff3d71d250be6fdc755eda55edc52bbe04f5",
+        "EOB_settings_sha256": "d756c810699ad0826882a52e7bc0fd0c41eb604fe46e73b58265616bddb00331",
+        "whitening_sha256": {
+          "H1": "d7971f4886add68125aa5abdf3be307c81da5bbe3f359c57e9eb886ca76adeef",
+          "L1": "32a99c9ce63cd25f5997328b92e6aa8bd4df817242df30779975f9bfbe246658"
+        },
+        "mean_calibration_sha256": {
+          "H1": "306f8af04378b757d2b48241223c7a0a86e18f2d0f588f22a285a896184a1e28",
+          "L1": "c19cbff48b03847ee6522bf4b67ce5a4a30feb4e4cf9dfd55dc0ecaa1f79bab1"
+        },
+        "projection_phase_reference_sha256": "ca021e788eca20094fca89aa8fe1ebf3e2f36054773520c55880059c2cfdf611",
+        "pe_sha256": "0136ef1b1061a60c21b8358dcf7cf40eb61ffd8bab012722fb4d5b54b2bb0c55",
+        "basis_meta_sha256": "ca9b2ba3857986f7f98e2d4b2b008f7c4f3cfe4bc506a620ff1ccfa99daeb1cd",
+        "basis_npz_sha256": "ee908325d9a670a8e7ed5b895bd0f92b4a219e96734544470c85664fd57c1d78",
+        "D_meta_sha256": "d325564467b0d0210c7ea2b2a44ae8528d4143e934c3326fa4df8ba88b2078f3"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231020_142947",
+      "cohort": "confirm",
+      "reference_row": 5626,
+      "parameter_sha256": "ff50ce7b21b867dbb9cf5cfaf3724bd7b50d0a836c4f6d4f4e1167f31c54cdff",
+      "physical_conversion_sha256": "7b308beecbca1c5bc9383b90eca797dc8a8887e1a994db28e281db20550d1aca",
+      "context": {
+        "event": "GW231020_142947",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          56705
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "XPHM_settings_sha256": "e6c46d5d3863405b0b1aeff90d4c8f790fea5cef178e299ee063886024a971cc",
+        "EOB_settings_sha256": "ae8a6b5a9375c01da78ce5e19ecd4bf53381f1f9369193763c4c845b99515f9a",
+        "whitening_sha256": {
+          "H1": "759cb5d6430e089371222748873d77e898f6fac3f09e22ca9c6020c3e8824efc",
+          "L1": "43060739585377bde606c0d25a01c3ba97fdee90fcdc3087aaa345d1a5f1bcd4"
+        },
+        "mean_calibration_sha256": {
+          "H1": "62da483f65345f85ff1f705765a9caa163ca81ee990ce45a03484eb3cf356c4e",
+          "L1": "898f25ea489fe6c9cd76a727122144ba47fdc8f089f5af6a77952c42a4157909"
+        },
+        "projection_phase_reference_sha256": "b02cd217616ed5fe7b4a93a64109d1642ad27a88276c2f84f2bb0f99960903e8",
+        "pe_sha256": "9112dbfb5cbcbfd7b59705cec4c4f413282c21de93366c575748612a723f987a",
+        "basis_meta_sha256": "e10fe682c956d7fc88bd6d06954d62cc48c4c0f3088610ba7abdb8116e1cf6f5",
+        "basis_npz_sha256": "aa1ddfa2082fc4b4795c53bf3bfe31c6607a8b4e7915ef2b3d8ffec4dfa34b0f",
+        "D_meta_sha256": "28bd1fd4b9ece02536c5d675e7c567a655a2303b0ded2fdc4e8b76e6e1199034"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231028_153006",
+      "cohort": "confirm",
+      "reference_row": 10524,
+      "parameter_sha256": "24210eb71d0dc022b8729e204c970f0c6366b696386534007308e881575cd1c0",
+      "physical_conversion_sha256": "3750c3669671bcc7058fe9980ca086f24b2d11655481f27d5e7840566df76ddd",
+      "context": {
+        "event": "GW231028_153006",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "544dd2564d6fb4934834ea6fb607fe99bd2bc2626f0f47dae1632edcff3f5000",
+        "EOB_settings_sha256": "677a887e1d71507aadd723a83350fed6096fd3d311a4c22a09033d611ae5c5ae",
+        "whitening_sha256": {
+          "H1": "d0da59e80f9e26f42ec1f59b9df1a7d2ccf72fa543852ca2d7d208c3106a6130",
+          "L1": "357d5ee824026647d0b9654438c730411be8fdd20b1f54d1dc641693cb8b7642"
+        },
+        "mean_calibration_sha256": {
+          "H1": "c7919d5cba880395ffde3b1c9152ac92ca803962f4c1409f6c87e131aaddcbc9",
+          "L1": "bf229c3e79563ff0eb5722727e09a1b93cb19996d543ad76912fc508784c2876"
+        },
+        "projection_phase_reference_sha256": "188bc4000404a3d7339c2a9e3951d43ce8ad112aa25daf557bb04780b39297b5",
+        "pe_sha256": "24e95c071812664788d2498b5b2530afd776a1ead57dbfeed4a474eff610151d",
+        "basis_meta_sha256": "759a49f3bf1c652b37cce7027b50013b57f86559911d6f73898f387efd17f87f",
+        "basis_npz_sha256": "ab872f9fa74b8006a4796b11c02de3ac5a7019de2207d43b7e6c33070c48aceb",
+        "D_meta_sha256": "fbd0246dd187ade87d77915b0d5d11255e39cb473be2221dee45c1a7e03495b9"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231102_071736",
+      "cohort": "confirm",
+      "reference_row": 4120,
+      "parameter_sha256": "eff38b3c23341a9d694f80290051d4d13cb9a0888032f09249646fa126137ac1",
+      "physical_conversion_sha256": "60946be65f457e44c4b8b0f295069b91ca99e77e7c6f17c62a663af57902fdb7",
+      "context": {
+        "event": "GW231102_071736",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          1712
+        ],
+        "frequency_sha256": "f7f583d7c1ca77f705b31a76016ce3f175bae94f0a159131779c4d232f303b92",
+        "XPHM_settings_sha256": "9a4791943bc378974db186fb9ffd7849d268a314264150d2e5b6a5f9606127da",
+        "EOB_settings_sha256": "1a080811481a5e9a3c133ae0dd47fc5b9aac60cd3b28ed4b19759ba9e547df74",
+        "whitening_sha256": {
+          "H1": "6b01b4227309912b4e217a5255dc202dfe2a59887e4474b8141001cf7b2b56d7",
+          "L1": "c6e73af789bb44b365b83e6bc95f34ecc3de772b95d637dcb9c3d5f52c05b8bf"
+        },
+        "mean_calibration_sha256": {
+          "H1": "55b2865d6976e70fb650fe4d431289677b0119d50dae682a95c6e9e2a8d7934a",
+          "L1": "e73626417c25d16063cd4ab032980e5ed0f13dee5d1b3b71ba142f36acab6812"
+        },
+        "projection_phase_reference_sha256": "a928d7683bc1dfa9322d448c5e6c0890e400d014b224afbe412ecdfab74455d6",
+        "pe_sha256": "589b76f406e2c48fb34dc0226f0ba2f367327c4ed4cf4895aa0e47702fc78e99",
+        "basis_meta_sha256": "dc2c6139e07632eb5e41bfb640de0349a9d6ffe975b66b7d622929679ada930f",
+        "basis_npz_sha256": "8cf8d54685f65b242b9198cd41ea9a68147e4c92be442fe273f57174e3ae1865",
+        "D_meta_sha256": "14c121bac5c9655c26cca5c87c838ce6c2cde6abb00832fc54afd3dad7a9f898"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231108_125142",
+      "cohort": "confirm",
+      "reference_row": 13477,
+      "parameter_sha256": "4c4b708b2ad52e18696e7d01e85b224b7276d915cbea5d58aca0bf35f89e3e82",
+      "physical_conversion_sha256": "53df98eefe0e0862bff885672bbdbbbc5337050552f274eca4be4219919ca063",
+      "context": {
+        "event": "GW231108_125142",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          7009
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "XPHM_settings_sha256": "abca7521b9a3c244b659b6fb2b0bff3d71d250be6fdc755eda55edc52bbe04f5",
+        "EOB_settings_sha256": "d756c810699ad0826882a52e7bc0fd0c41eb604fe46e73b58265616bddb00331",
+        "whitening_sha256": {
+          "H1": "3aacceafce92f53c1a8c610717e63e440c3d00c3314779cbda160d3762d5723d",
+          "L1": "e554cd9fe0580a738cde8e29da277367109b3c12e528385455f14ffc07b9bec3"
+        },
+        "mean_calibration_sha256": {
+          "H1": "cfdd84e918eb03c317a1cfa8707a3e973f60ff418ea25dcd2bf3265e73c3af2d",
+          "L1": "9841538861cfda492f43de478d589ac7bb5b665a8fdb51aa42ada1f0cdfcbdf1"
+        },
+        "projection_phase_reference_sha256": "43fa7ebdb9a0ae7806c590b47c7a07fcbd19e2747deea34fb67a9b0f831f63de",
+        "pe_sha256": "1f4e9b752ff5bda91dd66e6909cc0bf6979916c5c6c6df565b4a4f9a385510dc",
+        "basis_meta_sha256": "ee1842ec597f46be6c9fe85ad8422613069d2e20b7c30640f95cdad5cd42d708",
+        "basis_npz_sha256": "c92a4c0c480c2ed29ab020a84f3dce66668dc425141c4644844787659198abd4",
+        "D_meta_sha256": "fe63f3842135679615ba6f1fecf4e5ed402d5b61c7ee639ee95dc63e5504e1df"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231206_233134",
+      "cohort": "confirm",
+      "reference_row": 8800,
+      "parameter_sha256": "0cec14108597d51d643084f3955bc55a06eacd7946cace0c3321da97e77a8255",
+      "physical_conversion_sha256": "a5e225e55fec42b9165dcc95da2da633910bd34a06f639679583d5bcd4cd0204",
+      "context": {
+        "event": "GW231206_233134",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3345
+        ],
+        "frequency_sha256": "f516ea6ae301e11d53cd212dc8465cf5b1a55d766ab6ddcbc5b50ed09d7d050b",
+        "XPHM_settings_sha256": "f2976c9d58445ae217a1c913761f2a086a8f5f861b83b13970c40440e727a668",
+        "EOB_settings_sha256": "f079ad7d97b437c0b7410a078a25669756ad39b6adc21cd7c541aadd043131c9",
+        "whitening_sha256": {
+          "H1": "6f42058ebe019981acbd74fa5896c9e39cedb321771ded05c61921ea83f3a9d0",
+          "L1": "c5312c9204f3084ddbbfe0b29cbcd4a99b9d53bd89e7b9438403bd313d8dc64d"
+        },
+        "mean_calibration_sha256": {
+          "H1": "352f1bbd6e23dee0a214f380f1b994b1d5cf7bed9fc9c08331fb57e61d0cd587",
+          "L1": "0739d3538f65c0e25fa76cb0e9382baf1cb407eefe63c86653ef6e85cd009bd6"
+        },
+        "projection_phase_reference_sha256": "28a26ae2a74673475341cfcf77501c529c8d7df10eee3706340986017d355087",
+        "pe_sha256": "a23fa9fbb6caa69849e6ed1968f37ce96f7598edd830ccb650c8efcace11cc8b",
+        "basis_meta_sha256": "b8d0a9def160e563c9eea5fa3e6ecdd2def6528f5635120ad39c0e663841557e",
+        "basis_npz_sha256": "304f756ffd616b7ab74831d75c7af275600d2e8a4a83575a0596667b65cb871b",
+        "D_meta_sha256": "092825268818c06773f813fd1b0be632460ab50044d8b3255baa9035c20efb92"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231206_233901",
+      "cohort": "confirm",
+      "reference_row": 9948,
+      "parameter_sha256": "8fbd42ce7cafe546675b79a760e7f69e568b0e719c53f4c0b7c6c12b017e3724",
+      "physical_conversion_sha256": "838c8a269447d5108f83f1fde2cfea45776e378f30d2ba99919b286ef0c80146",
+      "context": {
+        "event": "GW231206_233901",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          3425
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "XPHM_settings_sha256": "ed059aff205cf21cb4821e81e721e06974503f0a6992d7315771fe8a1c83b10f",
+        "EOB_settings_sha256": "e9f839a44d8536eef327a284bae87182fa4e08ba4e218e8705822787d9dd37b0",
+        "whitening_sha256": {
+          "H1": "c7f37cb8d5de169bfd820715c36c4c3ae430cddbcddacf542fb235591ab17c91",
+          "L1": "1cdbefecea97277f503afafa17ad665968b38520a130cb0021fb87c9e6fa50ca"
+        },
+        "mean_calibration_sha256": {
+          "H1": "3a291da5b028a70548ac2463a0705cec1eef3383d7f5e219ae46a61a9e98c5ac",
+          "L1": "467e7267fe75eb5c729c6b1a9e39592a7a6fcabb18f44145c9adc928a3072f86"
+        },
+        "projection_phase_reference_sha256": "862b61e99f4b0d8db12a175d0f7d40da71f209bfccb9e1e86065ed43274c7687",
+        "pe_sha256": "ca144927366031effda10f813d79cb6ed71a10cfd0fb598835daa8cbf022aa1e",
+        "basis_meta_sha256": "8ac98c28a763c2cae5c672d17e4c8b7914d77c2bb82242332a6410644ab78c6a",
+        "basis_npz_sha256": "bbe3b89f9f8c277ef17d1c59bc0c06c2558fabf1fea7f87e8e1286f878a9a8d1",
+        "D_meta_sha256": "884691267f019731ce4ef5b1e608c7b4e8101141169161a52d06c2381345be42"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231224_024321",
+      "cohort": "confirm",
+      "reference_row": 14548,
+      "parameter_sha256": "5448e70b1bfcf026ac31be81857e2bec58ed069a5af9406f4e20058406acb95f",
+      "physical_conversion_sha256": "1f7eaa34e5539d931e5b5fe77ff9ba82d1be5a8b3e0e576d7cf9f80b4f8ad801",
+      "context": {
+        "event": "GW231224_024321",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          56705
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "XPHM_settings_sha256": "e6c46d5d3863405b0b1aeff90d4c8f790fea5cef178e299ee063886024a971cc",
+        "EOB_settings_sha256": "ae8a6b5a9375c01da78ce5e19ecd4bf53381f1f9369193763c4c845b99515f9a",
+        "whitening_sha256": {
+          "H1": "7e1448a77bddeecd8259056f677f48fb3cb6045d80b0217a02ebe7e92ac9f99b",
+          "L1": "41eef2caa056f2ceabee59ff10a7b6c15641aca36bcc8775caf004b5487553d3"
+        },
+        "mean_calibration_sha256": {
+          "H1": "1c02be51ead00e6de22354b97f25df8b20a416516384c4315aa9376d69f59f3c",
+          "L1": "c4c5773310e683657b644793a6c8aad00d2c375acafa3b8e023290209be28fcc"
+        },
+        "projection_phase_reference_sha256": "c5f6642f25ab076c16c536233666976ad65b431a39a06868a2247a62828c9c59",
+        "pe_sha256": "8897477797dee47aede25466b5bb43f135e6efa51543cd6914f5c0b46902a779",
+        "basis_meta_sha256": "0802a0d88c17c179c00b26095c08e0522df8a5d63521daaf1a95ca12e378c128",
+        "basis_npz_sha256": "107830f83dab630da3d403aadae219b4554eba2b8b8cd5374dc72a12e0d62546",
+        "D_meta_sha256": "759b0c5f8d03780777b0d5c1a2fddf8be6f09f1bd9b7bb8280912787105ce1c2"
+      },
+      "archived_reference_matches": 0
+    },
+    {
+      "event": "GW231226_101520",
+      "cohort": "confirm",
+      "reference_row": 15249,
+      "parameter_sha256": "c35941ebc477d35dee8a12b1af32e1c39cbcd8a938a66c4422bf7f2fe79a74d6",
+      "physical_conversion_sha256": "4ca35ae753e53ffd5dc6e3db6d3cf6c9d3a5a49395b3acba6bf2bf9c5157d2bd",
+      "context": {
+        "event": "GW231226_101520",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "EOB_label": "C00:SEOBNRv5PHM",
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "shape": [
+          2,
+          1713
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "XPHM_settings_sha256": "4031a6003a0bf0623bbc42bce5476942a2ae1e2ab20b9e0059c789c74cc1ca2a",
+        "EOB_settings_sha256": "9a258ebfdf2806c0cc547ab69cb176ecd57fc4665093d790be07734242427846",
+        "whitening_sha256": {
+          "H1": "abe9f3a438993333191af8afd19d21ab43b3b1b82924ef9e3559a7865ecba789",
+          "L1": "ed379c8459ee0f3d2f3af3490f0a2b575c2b0eed08791608724c0487ed7f0dc4"
+        },
+        "mean_calibration_sha256": {
+          "H1": "0febc873f86e2bdf4dc294bd3ac522e23ec04951a70cd9b44529559b36e9518e",
+          "L1": "89e3b310c2b1a7433a2d1f858496cf0888e6b4ae7e3b8ec07e3a020652108a19"
+        },
+        "projection_phase_reference_sha256": "2516d1bb020736ddd12bf804b5ff175f8f86980615a7d0bef0d9366071b73e87",
+        "pe_sha256": "611cb4c64129a3048382f1afc862b521968d533247c7fe7a2c813aaa8f6087c2",
+        "basis_meta_sha256": "9311f6456bbe4059a1d299682fce21d01393710fae36096f5617c2d72762991c",
+        "basis_npz_sha256": "6a634a452e05c659076e5b1751bde4808a99ab4f43ba866769fa680e441fe2bd",
+        "D_meta_sha256": "9fefd98d8e437b582186e44dbcd5edd3f9801cfce3a5b65ec1905cffa1ab70d1"
+      },
+      "archived_reference_matches": 0
+    }
+  ],
+  "planned_pairs": 44,
+  "historical_pool_records_checked": 3520,
+  "additional_reference_archives": [],
+  "certified_archived_pairs": 0,
+  "conditional_W0G_route_approved": true,
+  "waveform_jobs_dispatched": 0,
+  "active_seconds": 128.52044190100003,
+  "o4c_access": false,
+  "strain_access": false,
+  "qualification_authorized": false
+}

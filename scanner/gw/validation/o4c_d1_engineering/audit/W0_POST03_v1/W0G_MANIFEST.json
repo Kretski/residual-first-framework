@@ -1,0 +1,3024 @@
+{
+  "status": "W0G_PAIRS_SEALED_REVIEW_REQUIRED",
+  "lineage": {
+    "freeze_commit": "5563ccf210eafe8c5e480dd3f226dc52092a742d",
+    "freeze_hashes": {
+      "code/w0_post03_v1.py": "ae25e8fa652b67a22111911b43065b20b343d9bb55decb838f262e65f6538ce0",
+      "W0_WAVEFORM_DISCRIMINATION_PROTOCOL_v0.2_DRAFT.md": "c417e0146a341c4f34f9a98f63440716e6f462692685497edb700cfecb82c8e3",
+      "W0_POST03_IMPLEMENTATION_v1.0.md": "2ceb230a74f406c4d41c77df0cf1470fababdf4f029a0812d44f0eca22b60906",
+      "W0_POST03_CONFIG_v1.json": "431cccd4000215384008008c1a852653a7e1723a095a184f075c9c2a3fecd06d",
+      "W0_POST03_FREEZE_v1.sha256": "c8a355cbc07f57aeb082d2ef175a8645e9d4d6ccc1b436773fe3a3ddcfe4f3ea"
+    },
+    "config": {
+      "version": "1.0",
+      "diagnostic": 3,
+      "historical_events": 44,
+      "cohorts": {
+        "search": 24,
+        "confirm": 20
+      },
+      "reference": "first_argmax_historical_XPHM_log_likelihood",
+      "reference_only": true,
+      "additional_reference_archives": [],
+      "generation_route": "full_fixed_reference_roster_if_incomplete_archive",
+      "logical_jobs_max": 88,
+      "internal_model_calls_max": 176,
+      "families": {
+        "XPHM": "IMRPhenomXPHM",
+        "EOB": "SEOBNRv5PHM"
+      },
+      "factors": [
+        1,
+        2,
+        4
+      ],
+      "generation_and_inventory_seconds": 21600.0,
+      "generation_job_seconds": 180.0,
+      "projection_seconds": 7200.0,
+      "projection_event_seconds": 120.0,
+      "td_max_samples": 16777216,
+      "reference_relative_L2_max": 1e-06,
+      "historical_A_sigma_relative_max": 0.0001,
+      "GLS_relative_tolerance": 1e-08,
+      "QR_orthogonality_relative_max": 1e-08,
+      "event_low_strict": 0.3,
+      "event_large_inclusive": 1.0,
+      "catalog_large_inclusive": 1.0,
+      "low_counts": {
+        "search": 22,
+        "confirm": 18
+      },
+      "large_counts": {
+        "search": 12,
+        "confirm": 10
+      },
+      "phase_max_rad": 0.1,
+      "time_boundary_inclusive_s": 0.09995000000000001,
+      "minimum_C_free_GiB": 8,
+      "minimum_D_free_GiB": 3,
+      "minimum_tmp_free_GiB": 2,
+      "minimum_WSL_MemAvailable_KiB": 524288,
+      "worker_tree_rss_fraction": 0.8,
+      "separate_generation_and_projection_cli_authorizations": true,
+      "strain_access": false,
+      "o4c_access": false,
+      "noise_simulations": false,
+      "qualification_authorized": false,
+      "repeat_attempts": false
+    },
+    "generation_manifest_sha256": "a8cc78dbfb1b6161b4685bdf33414dfd1c8a0bba17724c6e63383c900bfdb647",
+    "pilot_report_sha256": "72ee156f1096a96670ea80045c1a87286ab03b8cd19868b1a1812cf6902cff45",
+    "post02_sha256": "8d93efd342769384f9666675596638ec5c95f5ab09e36520c172c882e95aedb6",
+    "parent_state_sha256": "1231f7c2677afe54fbb960bc1810c075740908d0ded7ad2b83621b261b988d06",
+    "historical_geometry": {
+      "GW150914": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW150914_095045_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "7e80af10053f18a6443606b6b69cc4dabe23ca29b5727b2d2ea4a624adb8b8b2",
+        "basis_meta_sha256": "5b59c7adae44e875391b5e38f85bfff0821b7ef9deba2429f29b14ea18736f20",
+        "basis_npz_sha256": "057e549bc040f8645c05e08ff44b7673d2ebc709f76eb2be8e58bda53da67845",
+        "D_meta_sha256": "25000f94b8e16bf34f7eca351dae109452eacf9b6d8160398d7e07d990c8eeb7"
+      },
+      "GW170104": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170104_101158_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "e2f373c5c5a12f07bcfdbce2a6d456f2f1135c95c70119831d89517a8b231caa",
+        "basis_meta_sha256": "40be9f571e7189b791106f179b1cd3d05ed429e5dddd8b43a66c1b718cab1149",
+        "basis_npz_sha256": "a1273cef2ca6687eb515766696e7b0f9b409214b333e95f91c6aafd9a4aafe11",
+        "D_meta_sha256": "08426f072963249f135ff0db017908d4937180e4d9d3adc2ac69735e80c38af8"
+      },
+      "GW170809": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170809_082821_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "21360573943d718ad3c112772f08a2f77714c2f6edf5a5cad42e18252c031862",
+        "basis_meta_sha256": "20216901d5a3898070938d0b4263a6803330e1b065f9ae55f1c8ea4215b54d65",
+        "basis_npz_sha256": "9ab5f15a098985dead36a7034269fbcb8cc086e802d3b170b58c755694a3a254",
+        "D_meta_sha256": "5864c1f5a6f4b052adc787df5b6b7d4a761b1c64a72301fc07aaa42e9c209dab"
+      },
+      "GW170814": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170814_103043_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "9cab3c79c3307da567e9a82a291f0a4713aa50ce8b7bd6bda82035a72e8428df",
+        "basis_meta_sha256": "3e9d88b9757ac549f736056e0064f8f61aa1ad847abece0351103f2be02edaff",
+        "basis_npz_sha256": "e75c0b50e5a4accd8a79e6bea951de544ecf1dd9ffd6a04a2c8c9b374677b4fc",
+        "D_meta_sha256": "c655a0613875fcf4c90ff6ab544127ac3713031f194d0a4d170d030e544076b8"
+      },
+      "GW170818": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170818_022509_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "b21b9baaee89cd6d2278738c5dbb2cae1986ef6f32a5e9afc20e615c944695cc",
+        "basis_meta_sha256": "93e4a71575bc8562aeadbc6a3651d229fec753a7579adf2ca49591616255e8f7",
+        "basis_npz_sha256": "a67db04a17d18abc6ef06fa7b56cf3fea58e05606fbd1fe85417f001000de3b0",
+        "D_meta_sha256": "60c6a48147c07beab1b3b4a79033173b3fe25c0b955c4453706bb62e7097af68"
+      },
+      "GW170823": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW170823_131358_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "c04b3e8fb837b8085d61eb3962b241f21f0a5376d5ccf2b3d56bdb7f96ff037e",
+        "basis_meta_sha256": "1b7235574471cad5a8d4d25ba83711591cbe7c69bd6c0cf0258bc63e155a6c21",
+        "basis_npz_sha256": "2d47a47c4d25e78b2ce1d9f161e2e2562f124a020bb2c80bff48fab75dc4908a",
+        "D_meta_sha256": "e3a6416abc183a9eda81b872ae3bf2a121dd7d2ce68c1239ca11a2eaec75f632"
+      },
+      "GW190408_181802": {
+        "shape": [
+          3,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190408_181802_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "333e4f08c1b98a23d6d20c05fce9d628a0f8223b8a620ff78f29608a4f9485b9",
+        "basis_meta_sha256": "199e3745b1cd780627de7a4c3d15fb8b8b9c0a6f96efb3b8eac815f0ed571db5",
+        "basis_npz_sha256": "b4547616a9ec38bb552c89d5d460809de415a51fdd7931244436fc6ca04a9240",
+        "D_meta_sha256": "706d6dfe78fe3dc9393b0aee047cedc51d0e5a4a9257b0f2821e48b1914ddec8"
+      },
+      "GW190412": {
+        "shape": [
+          3,
+          14177
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "6c980d16f307ec13a4c653d0c11c754c8de5ee4d51bf6bca2d12503ddfdbb667",
+        "basis_meta_sha256": "f112f307473f3ff45c0ee5b9bdd8a8bed6bc94d8a78bda32e49ba754ee39c6f6",
+        "basis_npz_sha256": "6e6e7bd24e03a3edc65d78e361b27ac7ba608dd38276f4a13059c601d5540209",
+        "D_meta_sha256": "f7e0036182c1e2fadb1448298a2ccc67c1da2407d5cbef2b55e89d8fe748cadf"
+      },
+      "GW190503_185404": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190503_185404_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "d16c87c7f10c5db5f41d810767dc6f1f9cd5977d8aab59cc4f2b37be289744e5",
+        "basis_meta_sha256": "69cb755517372f806b369ea386507efa42dc85d58bf74b093c6d81537bca165e",
+        "basis_npz_sha256": "81287e6498c689f9347f6f5a7eb79ff6c4decad246e8f8441049ae8a8896abe9",
+        "D_meta_sha256": "79fb8c243407f32a6156c43e32b6bb6f3c88af66f4ddb880a2875ccd98efa219"
+      },
+      "GW190513_205428": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190513_205428_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f08b5526ac7ec4b9b0dcda02c1307b72c2827dafa809ba458c05301cb6b7a33b",
+        "basis_meta_sha256": "f4838193a25e5b60ffb45e1b7a8d92eedfc48b2e0029a8b876793e3d4e3894d5",
+        "basis_npz_sha256": "e9a148b591305995b941207aa7943c0618c853529607623f5cbba84fa50bff9e",
+        "D_meta_sha256": "365de8a2bafe0771462b3ce88add74211a2c3f10f84a547b65358da523715563"
+      },
+      "GW190519_153544": {
+        "shape": [
+          3,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190519_153544_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f91c002bf821b1614446628bd00b866c7b99f0a848043edf81114f57756e4315",
+        "basis_meta_sha256": "aa27d57c656a9d3b38b784d689a090af65f76168cf8f96ae313100a9c05470f6",
+        "basis_npz_sha256": "6db7987d3f0eb7735505e0044851a692d2a882992e194c5275daba9a6b183a7a",
+        "D_meta_sha256": "6411d5bfe30107da0b54eb83cf1e02a7e5fe412b0aa343c0e373f8ee1ebfae2e"
+      },
+      "GW190521_074359": {
+        "shape": [
+          2,
+          817
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "5cbaabb67896a0cf34b10fd76ca9eac2d60028be8e88cae1cfe9a3c0f3eba9d5",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190521_074359_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "0d3abf0fd84ff73e1cd19592404750fb8924c826d5bbd078892d9a72a28f9585",
+        "basis_meta_sha256": "29fb877e74b3348afd26e3dcf3113bc0214902bf9f51ae8a7ba44a5246579454",
+        "basis_npz_sha256": "2a1759efe0065faab518d857b6507881a635e274720c50bb11f476c3073295ae",
+        "D_meta_sha256": "ec7f81f9d0ffc0736f3332de3164634abe76954e99e2aecaf5b494d4c3f3167d"
+      },
+      "GW190630_185205": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190630_185205_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a477dfc0237e83840dd663fd5e1805d378f4036a93ac8526379ce4dd1f66359a",
+        "basis_meta_sha256": "4ee3101b9bcb2568c8758675ab1fcb67ae1f7008d621557e4ac64a9f6ef4a7b1",
+        "basis_npz_sha256": "d506894d5167eac65fce8ef6ec4885cfc0f76a5657b0ce0f263435bad04352a9",
+        "D_meta_sha256": "6cec754d9d0f76582eef4efa4d437962a09330c8fa485ae835eaccdd84d87172"
+      },
+      "GW190706_222641": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190706_222641_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "9d778656af805e7c58f385572c2d08397afbb1a429ac7477f44ba01ba6a77c74",
+        "basis_meta_sha256": "a5a593a1e9b274c6bb1af3d035ee10708e596734062dbfc560de18f59b1db3e2",
+        "basis_npz_sha256": "7cac937c23e3d4c827f2d1495e60bd7a821c76fc820250fa3a8f0bb77b78fbbc",
+        "D_meta_sha256": "608df206c1075e569299ea10dcb2a2b6e1ae472132d3c62138100aac6c71efce"
+      },
+      "GW190708_232457": {
+        "shape": [
+          2,
+          14177
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "594ff2799d83728d90057d1de2ffd2713c1185b1470648f8aaf6caf0ae8a3d5d",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190708_232457_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "02690ace2616a2802e71854cf3201e423f96d3b024f36fd674bf7e9dab8c79c8",
+        "basis_meta_sha256": "58a5378264355037e9399939073c7009e61bf8eb4fd3aff64328f1f0d9587114",
+        "basis_npz_sha256": "0076e6216bbd4f2e5fb119e7226d9aa48d778fda1b03a8abeb36c1e788b7f403",
+        "D_meta_sha256": "ec4cbbbbe94d180e82b258114f23b0e9f2a9061617d342cff14599a08d92ea25"
+      },
+      "GW190910_112807": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC2p1-v2-GW190910_112807_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a7f9f5a28baf738c999889515973a491a2e58cc8e2282c1028ed4ffff19363c3",
+        "basis_meta_sha256": "f3d5e8b317fe762894ee8c499f9e5a23cb92436d6529489726b80f98daad7e93",
+        "basis_npz_sha256": "08a6d771b91b5d97194d010c305c24787f1fa9cc3cfeec395634ba58eb99202e",
+        "D_meta_sha256": "42a3119cdd2feb37964c6f37ec9f093d9f188e3dac9bc05f1561bb3a7c6181e1"
+      },
+      "GW191109_010717": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191109_010717_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "adc018db59d6b7194356e0d238903c51444fd64340f9fd6b82e2e87fea00c4d4",
+        "basis_meta_sha256": "a70d7d883d6664514c7734afe04688e4adf6558dc41888fb695eb676d1cc9af8",
+        "basis_npz_sha256": "8019ea8520b60cbf3b42a4a69bd805d71b85e4a70d969bdf69f91fb99eb79414",
+        "D_meta_sha256": "30aa0efb8b2e41b361b89b7eb24f9f74e6cbf1dc6ea1f4ba357cd7472fbf2009"
+      },
+      "GW191129_134029": {
+        "shape": [
+          2,
+          32449
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191129_134029_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "f2bb8a73b5bd30d0456f0a4405c5197b86fc830dcd8c1a2b0346fada249de235",
+        "basis_meta_sha256": "7387914cfa6d302e0f46d2b64e20491dcd216b7043e4a98670925bd6be859858",
+        "basis_npz_sha256": "836d346db16405aa5979b06d5094e2d05571a81fb8f5ee5ff1b1e96115f0fadb",
+        "D_meta_sha256": "ab4c8356e28c9eb8bcf79e3b0fd510e16936fddbb7039ab7376782549e566668"
+      },
+      "GW191216_213338": {
+        "shape": [
+          2,
+          32449
+        ],
+        "ifos": [
+          "H1",
+          "V1"
+        ],
+        "frequency_sha256": "cbc3627d7cab1975bd450683e58be50614f95f8b84afe193a01f7608ceedaa97",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191216_213338_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "11af53699c37a61e09dae099a5a19327d183a0dd282c108118b96fd26f165532",
+        "basis_meta_sha256": "4c6203dfb743af4c854cff33f8642c52000aa68abfab6d64d0f1456f7e76d3b5",
+        "basis_npz_sha256": "5a0ae52418e0bb6754fa9f0a1b229b14a8f18568b0eb3f950effaaa2fad4c7e4",
+        "D_meta_sha256": "be84016473e7b717497a183e3a2bdb01be84717842f2aeebd0851e88babe2cfa"
+      },
+      "GW191222_033537": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW191222_033537_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "8692fb06be955c2d6940aba406d9d497a7d3b096dd48569a7d4cca5afc0d9d30",
+        "basis_meta_sha256": "94449abd52aad0d34c537f43dea91780b525c5ebb06dd43721a6e46e880a5650",
+        "basis_npz_sha256": "354e34bc54380cfcf057268d02f61b5f5b8098ddaf8277c9ac05ca23ba40ccb5",
+        "D_meta_sha256": "e7a4ea6fbe23b825cc5270958f1fb2b7d70f5ce2bede57507b8233c989119b57"
+      },
+      "GW200112_155838": {
+        "shape": [
+          2,
+          3505
+        ],
+        "ifos": [
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200112_155838_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "1f610396e7da42c99da87178259527b22a1a6df226eb49def8a05ddc28be037a",
+        "basis_meta_sha256": "b7ce4d61ed52035c643537123fc4baa8b4fe0437d98001a0a90468762cca3ca9",
+        "basis_npz_sha256": "a7f7e2c3b8fc26d6406b6eaa83b12da8f17ad8a3f6fd63416f31ef33d75e5bed",
+        "D_meta_sha256": "3cf9e7856bf884e591f77f2f6f0d7067d0e8351ec6acdd17e1bc19a35f4bdb15"
+      },
+      "GW200129_065458": {
+        "shape": [
+          3,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200129_065458_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "788d4958c95c9e233d51f1786d0afd0ff2227a4bcc5ff48d251e0b49f04acf35",
+        "basis_meta_sha256": "047ef55b07dc4df7b814037f2597e0c964e5a2e70755d1f4b6f832d1cfe4981f",
+        "basis_npz_sha256": "86fc068df2356e6e9ff6a5515a291bc5248319eebb3e72d9dbd80757f3d8eb4f",
+        "D_meta_sha256": "5864226c640d88e4f62668a2017aedc5c89c36fb743ded4b84dfbfa0292117b1"
+      },
+      "GW200224_222234": {
+        "shape": [
+          3,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200224_222234_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "57d119b2169df5d999e9077dac59575bd475e6bffc3f52e8dcdfeb76285d8e4d",
+        "basis_meta_sha256": "bc1a0a8f7792291161cc2382d6144b0425387caa9884bb146d0a558286546810",
+        "basis_npz_sha256": "0af7a3de331f3c09196366be3861eff18bceaea9c420a047b87d3049f159325e",
+        "D_meta_sha256": "a19f29415aebb97c190f712739253b4852936b9888555d676751b498d6cadf8f"
+      },
+      "GW200311_115853": {
+        "shape": [
+          3,
+          3505
+        ],
+        "ifos": [
+          "H1",
+          "L1",
+          "V1"
+        ],
+        "frequency_sha256": "2c9a3994c3621e05714d131aff63ffa040a9b3f9bde5e7e2b44c1c7b7d6792d9",
+        "cohort": "search",
+        "label": "C01:IMRPhenomXPHM",
+        "pe_file": "IGWN-GWTC3p0-v3-GW200311_115853_PEDataRelease_mixed_cosmo.h5",
+        "pe_sha256": "a424786afff812bc6a25940f4b0fcfb459f6e0be01c20634491416545da08f79",
+        "basis_meta_sha256": "10c4b3e8f191bba614e8333728113e43cdb69a1ada7867d99d5c1b609f849020",
+        "basis_npz_sha256": "503688b96a05bcc24ea04b365c5a0b7544e3a49745b615e4953bdf5ed52bcd87",
+        "D_meta_sha256": "efa3d5e5e4df93fd2284c2358e9621043684eca0d436a3897ef50b44c9bbf0dc"
+      },
+      "GW230601_224134": {
+        "shape": [
+          2,
+          1709
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "a374e571a1c64408d2a13d42c4f754bf916a40d4a1d1986686230f1836e247fa",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230601_224134-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b3cfc92d73606f61bbed324a95ddad74e0cd5c70e605681301dee69e91cb9ce5",
+        "basis_meta_sha256": "7143338bd86de83c3d954475faf7351d9a2f83b6e346fa192703bd9d078e91bf",
+        "basis_npz_sha256": "98fb96a6249511991f425e17394add97eba22d7784abd79d1dcf18e4429ce8e4",
+        "D_meta_sha256": "08664eca31959b43091d39646830cc34d7164e0c9b9d1c58579c21ed28489c08"
+      },
+      "GW230627_015337": {
+        "shape": [
+          2,
+          113409
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "a097ad4da45b16077e7eaf8c26b2660663e53f5f496de3a7ce189014c696ebfa",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230627_015337-combined_PEDataRelease.hdf5",
+        "pe_sha256": "2fc3f1c4d144bd6aa6ad8afa8eb075b8f28b80b862b73406fccd06ca68f13956",
+        "basis_meta_sha256": "2fe2bce86eb312bee60d9c4838fbdf70e95b0bfd8cfc5afb7dbea78eaef9ae0b",
+        "basis_npz_sha256": "542d0e530ac6b7cebb96e3b127c20a39eaacc65d247709db9ff51af9813a72db",
+        "D_meta_sha256": "1c32b5e72e5e884b304d2a25175aa29c209a0760caa0a11cedb97f9ce0372643"
+      },
+      "GW230628_231200": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230628_231200-combined_PEDataRelease.hdf5",
+        "pe_sha256": "180189f779d65ce5c71dc6cd351c5d821ab1855568ac6d131c1b13e9d416aaec",
+        "basis_meta_sha256": "8399e8d68d166a3d9d455d42c47dc92dd740c8b17b7c276b4198bb02c3be75a2",
+        "basis_npz_sha256": "e828feefb33be695e78ccda6b82a465facf1fb297dca64a6591fca49d894ded2",
+        "D_meta_sha256": "968d5f1f53c71270abb26ee579e5384621eefdf96b86fcdc5f440b1e383dcbf9"
+      },
+      "GW230731_215307": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230731_215307-combined_PEDataRelease.hdf5",
+        "pe_sha256": "d35fcb27ecd43e3fbffba7b1ac41d92783c70279ca36ff9d4fb8dcd37486eedd",
+        "basis_meta_sha256": "ace732fe2724abca8c9a5847f81813e9ddf0388e4913ca12797e6f1bdad2a574",
+        "basis_npz_sha256": "d7b2446a1d78fc534e2652e9ec7b365261de676c0b34b3b485ac1816fb8843f8",
+        "D_meta_sha256": "fe3fed4f46f0d0c2378bd680dcbf7d5ef61e65e3bef4846307d998dda404f8c7"
+      },
+      "GW230811_032116": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230811_032116-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ecb3041178e898f1d941af5ba7a744a8b124796a98393f5d5cfa3e50445b195c",
+        "basis_meta_sha256": "463c4c79150dea315e0c93e1f017e5647e2f095c29321202ef15a06af031c6a0",
+        "basis_npz_sha256": "cd4944902c36a35f734a141f72a962b530d3732f9395752ea11546c03b17c0f2",
+        "D_meta_sha256": "89fee226e23e1a01221710a250296e0d8844a40988674d8da66928d5683b3005"
+      },
+      "GW230914_111401": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230914_111401-combined_PEDataRelease.hdf5",
+        "pe_sha256": "3fdac185ea4fd0982003f5a10b6d93cf5d39051d58371174d7ac5ff48a7db11f",
+        "basis_meta_sha256": "2be86b30861fd78ee0744636301d116d5aa198f56475413804973e5a3e5bf0aa",
+        "basis_npz_sha256": "50facde13646c8ac3489d47700dae6d9beda6a65431e1ef70e7f905b536abedb",
+        "D_meta_sha256": "9b97900f1d21d9926f6cb9e56e41595d42baa944a7be59843c675e6ea1346669"
+      },
+      "GW230919_215712": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230919_215712-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b07b0c9b21dcf1204a6cbfebbf67ebdf87ef880a3a9da13abc5b4ef28710f17e",
+        "basis_meta_sha256": "cc7ab19f9dd1a4e4e704b5d52dbf6d61956e469c0c9ae8742812076f0b9a8be4",
+        "basis_npz_sha256": "68e20436f62b75e7cdcdd536bbeb2554d0cb8b4160f0e56f90b0fd614eb15ade",
+        "D_meta_sha256": "52df17d64ae4c08620226d47a08da1954188dd89ef2fa5e1f48151bfff065335"
+      },
+      "GW230922_020344": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230922_020344-combined_PEDataRelease.hdf5",
+        "pe_sha256": "b17f46cd333f3b0a3e47cbc9750895b6ca2d53085b814356c6dc8e7694dcae4a",
+        "basis_meta_sha256": "7b046cb1a44c248ff6532136938f804c95dc7ee59be5fd46f2525a2364aa506b",
+        "basis_npz_sha256": "3f25cec3e7604c48d749d560de6788ad3de37333de7f570de4f2e83aee7a90eb",
+        "D_meta_sha256": "a45f1bb295cda988b59c11b8354c47ab2b873a76e5f478bbfbf7b07934e2c0e1"
+      },
+      "GW230922_040658": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230922_040658-combined_PEDataRelease.hdf5",
+        "pe_sha256": "f67b5370788dde60f9502514e270ed07c569d4fc0844c9df5e44cc47046a818c",
+        "basis_meta_sha256": "8da5fb2f3d25c671e582c9570d50a944031f2709e3a0aa51240ca603821f4825",
+        "basis_npz_sha256": "f7e5a32d3ed44db236607a6469af2245f20e53bddfb2a402296d4db4a35005d1",
+        "D_meta_sha256": "2e2c7841148627cf113dbe1a3a059cd60d029b7973661a4a873fdb825fb48b4d"
+      },
+      "GW230924_124453": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230924_124453-combined_PEDataRelease.hdf5",
+        "pe_sha256": "79945b8d0bf97c49914dc3e55a364a2716dfdfd0e6a5b6dff592ebc25c602f52",
+        "basis_meta_sha256": "1716c69f9282d0d71c996e40f1e1da8eb1b813b994c242301dac624a0b13970d",
+        "basis_npz_sha256": "328737b8c19ab0b13b11d7bd97224053d101087dc8c516d6a3c2159ff1853bef",
+        "D_meta_sha256": "9b03abb43be5bb10261eb46abc27d6aa429ecf5d17cd9f3785a1e8f4ebe6e175"
+      },
+      "GW230927_043729": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230927_043729-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ac858b63cae70425c9f70e2cc748f9a210f64c0d36e0da6eca8e75fcb9c27848",
+        "basis_meta_sha256": "7d9861df7c5daec46b5034bd56d3d0d6b196875509c555412fd7024b70b9e827",
+        "basis_npz_sha256": "ad64a9123b3430903ce535ea16ca42445d46fde26cd9ae06f1330c85d679d208",
+        "D_meta_sha256": "68cef1dcfaaad3cf58d713f8feee940eb49cfca5ddb9c4a8f9139dcd3ab3c721"
+      },
+      "GW230927_153832": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW230927_153832-combined_PEDataRelease.hdf5",
+        "pe_sha256": "0136ef1b1061a60c21b8358dcf7cf40eb61ffd8bab012722fb4d5b54b2bb0c55",
+        "basis_meta_sha256": "ca9b2ba3857986f7f98e2d4b2b008f7c4f3cfe4bc506a620ff1ccfa99daeb1cd",
+        "basis_npz_sha256": "ee908325d9a670a8e7ed5b895bd0f92b4a219e96734544470c85664fd57c1d78",
+        "D_meta_sha256": "d325564467b0d0210c7ea2b2a44ae8528d4143e934c3326fa4df8ba88b2078f3"
+      },
+      "GW231020_142947": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231020_142947-combined_PEDataRelease.hdf5",
+        "pe_sha256": "9112dbfb5cbcbfd7b59705cec4c4f413282c21de93366c575748612a723f987a",
+        "basis_meta_sha256": "e10fe682c956d7fc88bd6d06954d62cc48c4c0f3088610ba7abdb8116e1cf6f5",
+        "basis_npz_sha256": "aa1ddfa2082fc4b4795c53bf3bfe31c6607a8b4e7915ef2b3d8ffec4dfa34b0f",
+        "D_meta_sha256": "28bd1fd4b9ece02536c5d675e7c567a655a2303b0ded2fdc4e8b76e6e1199034"
+      },
+      "GW231028_153006": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231028_153006-combined_PEDataRelease.hdf5",
+        "pe_sha256": "24e95c071812664788d2498b5b2530afd776a1ead57dbfeed4a474eff610151d",
+        "basis_meta_sha256": "759a49f3bf1c652b37cce7027b50013b57f86559911d6f73898f387efd17f87f",
+        "basis_npz_sha256": "ab872f9fa74b8006a4796b11c02de3ac5a7019de2207d43b7e6c33070c48aceb",
+        "D_meta_sha256": "fbd0246dd187ade87d77915b0d5d11255e39cb473be2221dee45c1a7e03495b9"
+      },
+      "GW231102_071736": {
+        "shape": [
+          2,
+          1712
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "f7f583d7c1ca77f705b31a76016ce3f175bae94f0a159131779c4d232f303b92",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231102_071736-combined_PEDataRelease.hdf5",
+        "pe_sha256": "589b76f406e2c48fb34dc0226f0ba2f367327c4ed4cf4895aa0e47702fc78e99",
+        "basis_meta_sha256": "dc2c6139e07632eb5e41bfb640de0349a9d6ffe975b66b7d622929679ada930f",
+        "basis_npz_sha256": "8cf8d54685f65b242b9198cd41ea9a68147e4c92be442fe273f57174e3ae1865",
+        "D_meta_sha256": "14c121bac5c9655c26cca5c87c838ce6c2cde6abb00832fc54afd3dad7a9f898"
+      },
+      "GW231108_125142": {
+        "shape": [
+          2,
+          7009
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "d1f7bba307db05758013a09b005cea8f955202723b8333aacc85dd1c4d4f5bc0",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231108_125142-combined_PEDataRelease.hdf5",
+        "pe_sha256": "1f4e9b752ff5bda91dd66e6909cc0bf6979916c5c6c6df565b4a4f9a385510dc",
+        "basis_meta_sha256": "ee1842ec597f46be6c9fe85ad8422613069d2e20b7c30640f95cdad5cd42d708",
+        "basis_npz_sha256": "c92a4c0c480c2ed29ab020a84f3dce66668dc425141c4644844787659198abd4",
+        "D_meta_sha256": "fe63f3842135679615ba6f1fecf4e5ed402d5b61c7ee639ee95dc63e5504e1df"
+      },
+      "GW231206_233134": {
+        "shape": [
+          2,
+          3345
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "f516ea6ae301e11d53cd212dc8465cf5b1a55d766ab6ddcbc5b50ed09d7d050b",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231206_233134-combined_PEDataRelease.hdf5",
+        "pe_sha256": "a23fa9fbb6caa69849e6ed1968f37ce96f7598edd830ccb650c8efcace11cc8b",
+        "basis_meta_sha256": "b8d0a9def160e563c9eea5fa3e6ecdd2def6528f5635120ad39c0e663841557e",
+        "basis_npz_sha256": "304f756ffd616b7ab74831d75c7af275600d2e8a4a83575a0596667b65cb871b",
+        "D_meta_sha256": "092825268818c06773f813fd1b0be632460ab50044d8b3255baa9035c20efb92"
+      },
+      "GW231206_233901": {
+        "shape": [
+          2,
+          3425
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "0569738577f19085385036d48a0443811f646f858bfabf4efaf20d36c2e2aeb7",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231206_233901-combined_PEDataRelease.hdf5",
+        "pe_sha256": "ca144927366031effda10f813d79cb6ed71a10cfd0fb598835daa8cbf022aa1e",
+        "basis_meta_sha256": "8ac98c28a763c2cae5c672d17e4c8b7914d77c2bb82242332a6410644ab78c6a",
+        "basis_npz_sha256": "bbe3b89f9f8c277ef17d1c59bc0c06c2558fabf1fea7f87e8e1286f878a9a8d1",
+        "D_meta_sha256": "884691267f019731ce4ef5b1e608c7b4e8101141169161a52d06c2381345be42"
+      },
+      "GW231224_024321": {
+        "shape": [
+          2,
+          56705
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "b4bd0bb3d122cdba04d6d3cbf25dda53d955cf86abcd237f809752425ae579cb",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231224_024321-combined_PEDataRelease.hdf5",
+        "pe_sha256": "8897477797dee47aede25466b5bb43f135e6efa51543cd6914f5c0b46902a779",
+        "basis_meta_sha256": "0802a0d88c17c179c00b26095c08e0522df8a5d63521daaf1a95ca12e378c128",
+        "basis_npz_sha256": "107830f83dab630da3d403aadae219b4554eba2b8b8cd5374dc72a12e0d62546",
+        "D_meta_sha256": "759b0c5f8d03780777b0d5c1a2fddf8be6f09f1bd9b7bb8280912787105ce1c2"
+      },
+      "GW231226_101520": {
+        "shape": [
+          2,
+          1713
+        ],
+        "ifos": [
+          "H1",
+          "L1"
+        ],
+        "frequency_sha256": "76e0c37e5bf0853ce94bd8a751d6fde9abc2cd3c5f0b8cfef9f101ce96602051",
+        "cohort": "confirm",
+        "label": "C00:IMRPhenomXPHM-SpinTaylor",
+        "pe_file": "IGWN-GWTC4p0-38214bd95_724-GW231226_101520-combined_PEDataRelease.hdf5",
+        "pe_sha256": "611cb4c64129a3048382f1afc862b521968d533247c7fe7a2c813aaa8f6087c2",
+        "basis_meta_sha256": "9311f6456bbe4059a1d299682fce21d01393710fae36096f5617c2d72762991c",
+        "basis_npz_sha256": "6a634a452e05c659076e5b1751bde4808a99ab4f43ba866769fa680e441fe2bd",
+        "D_meta_sha256": "9fefd98d8e437b582186e44dbcd5edd3f9801cfce3a5b65ec1905cffa1ab70d1"
+      }
+    },
+    "historical_source": {
+      "tag": "v3.0-stopped-0-edge",
+      "commit": "a6486bd4fc2047224cf193773a021ee8cb005ba1",
+      "source_normalized_sha256": {
+        "module1_run.py": "b19052151187634c7ae676c70036cc9ee56cb2013b1b6ae3fa06976999983ba5",
+        "module1_event.py": "37fafe2dcdebe7581508032d27338376ad8fd8d8f8d9e16f462a1c516cae8177",
+        "module1_catalog.py": "c6fd6f550b18319d13deeff3e15b3d2c403c0198c050b1de9c30c1174092de5f",
+        "module1_offsource.py": "4a42e246af8edbddf8e90cd1368c92af438ba7566835c8dbc8e6378f737cebae",
+        "module1_calibration.py": "04e640d6b5eca76d5ec4d741f9f7b8bb4d3a2854e81fd5e5de735e1eb2ca7e28",
+        "module1_cosmo.py": "6faaf55a0860f4dc73ef0a0a2970579d1d5c904fcd4e5401de374d6f4ca17dad",
+        "f3_derivatives.py": "52e36491c92669ca738eebe6e455b8ce5cadfbca3994367a4dc49fc215ecfd07",
+        "residual_check.py": "dcf311c02a71ab4e7ab966210a95bf762ea5435425eaa759c39dca21a8753f7e",
+        "module2_run.py": "d4ccf7b478d88fbe0d0179cc4a350893d4ddc1ab02cca50dcb395d45a1a0739d",
+        "module3_run.py": "0b125d9eea5271f2731d2dfc40c698c02bb4d356b9d5bfb95914ca9cee003735",
+        "supplement_onsource.py": "350e6e8051fe805e241d1f2d9901f98ca8663d74d6fbd6e900e58278d5417e14",
+        "supplement_validation.py": "3c5fc0df510debb7f790ab71be8cca840b165fbf9afb18a192d7de6db13a7050"
+      },
+      "cohorts": {
+        "search": {
+          "events": [
+            "GW150914",
+            "GW170104",
+            "GW170809",
+            "GW170814",
+            "GW170818",
+            "GW170823",
+            "GW190408_181802",
+            "GW190412",
+            "GW190503_185404",
+            "GW190513_205428",
+            "GW190519_153544",
+            "GW190521_074359",
+            "GW190630_185205",
+            "GW190706_222641",
+            "GW190708_232457",
+            "GW190910_112807",
+            "GW191109_010717",
+            "GW191129_134029",
+            "GW191216_213338",
+            "GW191222_033537",
+            "GW200112_155838",
+            "GW200129_065458",
+            "GW200224_222234",
+            "GW200311_115853"
+          ],
+          "git_bytes_sha256": "0b692ad299bb367288beeff3a1177fd03db7c1e6ff0a51b34d29c4fa5a702921",
+          "local_bytes_sha256": "0b692ad299bb367288beeff3a1177fd03db7c1e6ff0a51b34d29c4fa5a702921",
+          "ordered_membership_equal": true
+        },
+        "confirm": {
+          "events": [
+            "GW230601_224134",
+            "GW230627_015337",
+            "GW230628_231200",
+            "GW230731_215307",
+            "GW230811_032116",
+            "GW230914_111401",
+            "GW230919_215712",
+            "GW230922_020344",
+            "GW230922_040658",
+            "GW230924_124453",
+            "GW230927_043729",
+            "GW230927_153832",
+            "GW231020_142947",
+            "GW231028_153006",
+            "GW231102_071736",
+            "GW231108_125142",
+            "GW231206_233134",
+            "GW231206_233901",
+            "GW231224_024321",
+            "GW231226_101520"
+          ],
+          "git_bytes_sha256": "561ef135fd2859a1419920282890872037293d86f31d0579a2e78793353432be",
+          "local_bytes_sha256": "561ef135fd2859a1419920282890872037293d86f31d0579a2e78793353432be",
+          "ordered_membership_equal": true
+        }
+      }
+    },
+    "versions": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "h5py": "3.16.0",
+      "lal": "7.7.1",
+      "lalsimulation": "6.2.1",
+      "bilby": "2.8.2",
+      "pyseobnr": "0.3.7",
+      "pyseobnr.GenerateWaveform": "imported",
+      "python": "3.11.16"
+    },
+    "grid": {
+      "search": {
+        "events": [
+          "GW150914",
+          "GW170104",
+          "GW170809",
+          "GW170814",
+          "GW170818",
+          "GW170823",
+          "GW190408_181802",
+          "GW190412",
+          "GW190503_185404",
+          "GW190513_205428",
+          "GW190519_153544",
+          "GW190521_074359",
+          "GW190630_185205",
+          "GW190706_222641",
+          "GW190708_232457",
+          "GW190910_112807",
+          "GW191109_010717",
+          "GW191129_134029",
+          "GW191216_213338",
+          "GW191222_033537",
+          "GW200112_155838",
+          "GW200129_065458",
+          "GW200224_222234",
+          "GW200311_115853"
+        ],
+        "s_min": 6.507978133763922e-11,
+        "grid_sha256": "f9a3f8edcad2dbad3d59f0585cf2e3450c5fe5a5e73054f227e11629a3b40792"
+      },
+      "confirm": {
+        "events": [
+          "GW230601_224134",
+          "GW230627_015337",
+          "GW230628_231200",
+          "GW230731_215307",
+          "GW230811_032116",
+          "GW230914_111401",
+          "GW230919_215712",
+          "GW230922_020344",
+          "GW230922_040658",
+          "GW230924_124453",
+          "GW230927_043729",
+          "GW230927_153832",
+          "GW231020_142947",
+          "GW231028_153006",
+          "GW231102_071736",
+          "GW231108_125142",
+          "GW231206_233134",
+          "GW231206_233901",
+          "GW231224_024321",
+          "GW231226_101520"
+        ],
+        "s_min": 2.3373615185674025e-11,
+        "grid_sha256": "08fb970c3b3a9d5128100e2566a4f99546cd741238f421462bff9a9bcb6255cf"
+      }
+    },
+    "patched_source_sha256": "5e09ca66ccfa291af72452e31368cdff830109c2f38d865b843eb2af07f91986",
+    "plan_sha256": "4f95a4dc23600a70472b59e0cdb4ee749bbf3ee4c475ad7483fc150d877f7ec0",
+    "payload_bytes": 17035392,
+    "historical_roots": [
+      "/home/lenovo/gw",
+      "/home/lenovo/gwdata/pe"
+    ]
+  },
+  "roster_sha256": "6df8c46aea1133c5ed212fd312eff026d2b30b8dd0df4bdc2dafca6396679893",
+  "pairs": [
+    {
+      "event": "GW150914",
+      "cohort": "search",
+      "parameter_sha256": "c46a950b8ead1b14d24b0a0a2b4031e88af207c3a69d003348b5e99d224b353d",
+      "jobs": {
+        "XPHM": {
+          "event": "GW150914",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "c46a950b8ead1b14d24b0a0a2b4031e88af207c3a69d003348b5e99d224b353d",
+          "context_sha256": "77884ffb785b6ffb15234b0669e4832592cc1a5dc031136a5290a99fa7f01ba8",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 125252,
+          "seconds": 2.9002293100000003,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.4694386911981664e-08,
+          "array": "jobs/GW150914/XPHM/array.npy",
+          "file_sha256": "4f7f1e641ec395d4e4151140d2d2cbd9ee0214f5580d08aa18fb643ffc3217a3",
+          "array_sha256": "d4ad10b8d7d8475fd6943478ca7c4a8e525ee8f6d01fd27e30053595bee65b08",
+          "receipt": "jobs/GW150914/XPHM/RESULT.json",
+          "receipt_sha256": "b3abad2c4e900f80e72618c1e5f10f1e7bf9fc27c612a5de6dd90802d26adec3"
+        },
+        "EOB": {
+          "event": "GW150914",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "c46a950b8ead1b14d24b0a0a2b4031e88af207c3a69d003348b5e99d224b353d",
+          "context_sha256": "77884ffb785b6ffb15234b0669e4832592cc1a5dc031136a5290a99fa7f01ba8",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378568,
+          "seconds": 11.006685643999994,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW150914/EOB/array.npy",
+          "file_sha256": "52f9e120a14d790a8bb06895169f445868cc0fa5ba04f269e92dba1f30041cfb",
+          "array_sha256": "9763da648b05c9ce17f68ae9add79c0c003593e158c3d1db721bb34164236504",
+          "receipt": "jobs/GW150914/EOB/RESULT.json",
+          "receipt_sha256": "bcf89e814d8a15ab406330ece31b05d1b2a7b771c4c399fb25be238147555687"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW170104",
+      "cohort": "search",
+      "parameter_sha256": "c40c463c3b67a2bb2e29add5d224ded7cff83319f911d0ba6d558359f4c9769e",
+      "jobs": {
+        "XPHM": {
+          "event": "GW170104",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "c40c463c3b67a2bb2e29add5d224ded7cff83319f911d0ba6d558359f4c9769e",
+          "context_sha256": "589b0dcb8ac9183e726ea34f86d40524f573dd94aa1b8abad2206affb5cb145e",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131416,
+          "seconds": 2.295317113000003,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.595894137952091e-08,
+          "array": "jobs/GW170104/XPHM/array.npy",
+          "file_sha256": "61ac0b4727d559078f7fab4ecfb1e566bb656154caa1af2a02f0e69f9ee155f2",
+          "array_sha256": "87657b58b61e5afeb85479aff7bca5cdd13601df57ac34a73034315a093c1dfc",
+          "receipt": "jobs/GW170104/XPHM/RESULT.json",
+          "receipt_sha256": "196cf3dd08f94751441a20a8b1382532c11a82ae64e790463a3d82a619ae2394"
+        },
+        "EOB": {
+          "event": "GW170104",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "c40c463c3b67a2bb2e29add5d224ded7cff83319f911d0ba6d558359f4c9769e",
+          "context_sha256": "589b0dcb8ac9183e726ea34f86d40524f573dd94aa1b8abad2206affb5cb145e",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379964,
+          "seconds": 9.791810479999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW170104/EOB/array.npy",
+          "file_sha256": "f7ff479dbd614b285b7c7d52d1cbf7adbf1f2e6b3a98613cd49f061bf5507b3c",
+          "array_sha256": "294d39dfacae106ac7aaaf71c112367e2b114949d97bb07dc99d2a021e039374",
+          "receipt": "jobs/GW170104/EOB/RESULT.json",
+          "receipt_sha256": "4692c747bd03557fff0866ee9b5360809fea1837246b72c68a4fbae5d91e2919"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW170809",
+      "cohort": "search",
+      "parameter_sha256": "29653b37f986e2279cd11ad92eaaa51e3841cc630b95e47971bb9ac2fcdc6b63",
+      "jobs": {
+        "XPHM": {
+          "event": "GW170809",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "29653b37f986e2279cd11ad92eaaa51e3841cc630b95e47971bb9ac2fcdc6b63",
+          "context_sha256": "254278d212c2cdc0ffd8118685afe86bc33c611a0336ac2fa90ace6d289729af",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131544,
+          "seconds": 2.297832201999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5445402066011474e-08,
+          "array": "jobs/GW170809/XPHM/array.npy",
+          "file_sha256": "cf219ae4893862fdcd4186bec94ff641591b61fbcdb26fb99da30172417b983c",
+          "array_sha256": "d17efd2639cb13cffd797e49efedb311efa2ace961c02105b4e9dd383ccb2867",
+          "receipt": "jobs/GW170809/XPHM/RESULT.json",
+          "receipt_sha256": "c1079bad5094443876509c6be3c9e79d90d78b67e818ea683f3d07d0601407c4"
+        },
+        "EOB": {
+          "event": "GW170809",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "29653b37f986e2279cd11ad92eaaa51e3841cc630b95e47971bb9ac2fcdc6b63",
+          "context_sha256": "254278d212c2cdc0ffd8118685afe86bc33c611a0336ac2fa90ace6d289729af",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379100,
+          "seconds": 10.00465783,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW170809/EOB/array.npy",
+          "file_sha256": "a5c50d78b3d37c11b3cf42b3271185fa1ae72ad3407de756c417e0fec9df8f97",
+          "array_sha256": "e8a1ed3c83f9877494ef8e3bc1dbd3c399498f1a86819f45517aa9c3cfb6f819",
+          "receipt": "jobs/GW170809/EOB/RESULT.json",
+          "receipt_sha256": "b29ae96931506d36d4968483d06974df36dad2374dcaf2f2e82329780b551467"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW170814",
+      "cohort": "search",
+      "parameter_sha256": "25b11bf1a82ded30a261458360c481792aebd2a150448b1c91620ccfffde325f",
+      "jobs": {
+        "XPHM": {
+          "event": "GW170814",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "25b11bf1a82ded30a261458360c481792aebd2a150448b1c91620ccfffde325f",
+          "context_sha256": "c7fbe9dfdb07b582e7ac57cf758ed28cbe340edf97b0286276bbbf3b675e9e01",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 130868,
+          "seconds": 2.2844747520000084,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6336669050543866e-08,
+          "array": "jobs/GW170814/XPHM/array.npy",
+          "file_sha256": "a8bcceecc25453102d5b118f175ebaa98c9a1fa671d3ed0e57fe23d3cee7c26a",
+          "array_sha256": "bfd63de3b76d0469647a290d79b131bfadf41cd1f60201ea263e887687884592",
+          "receipt": "jobs/GW170814/XPHM/RESULT.json",
+          "receipt_sha256": "4c5f9ee1b899286d195f8b8afe5f16d025b7224ff0cb5732cadf03495f5e067c"
+        },
+        "EOB": {
+          "event": "GW170814",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "25b11bf1a82ded30a261458360c481792aebd2a150448b1c91620ccfffde325f",
+          "context_sha256": "c7fbe9dfdb07b582e7ac57cf758ed28cbe340edf97b0286276bbbf3b675e9e01",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379552,
+          "seconds": 9.801744192000001,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW170814/EOB/array.npy",
+          "file_sha256": "913cfd99db43770b90ed5a31a036892d60c4a7439a6235a53a8bc25c048e8812",
+          "array_sha256": "26dce2c91712c8045f90742b01576df1e9b0c45647759b56958fd374dd98b4e5",
+          "receipt": "jobs/GW170814/EOB/RESULT.json",
+          "receipt_sha256": "e6bfd56678b31b28058cf5522ba2eeaf8b300fe228f8d2cfe967b8cbc8db61ff"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW170818",
+      "cohort": "search",
+      "parameter_sha256": "68eb0f5a049ba7466b78a888ad0d3780895c376091972cc678d0230d845dceb4",
+      "jobs": {
+        "XPHM": {
+          "event": "GW170818",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "68eb0f5a049ba7466b78a888ad0d3780895c376091972cc678d0230d845dceb4",
+          "context_sha256": "1beb462362e546b76c12d07500a9b178a3a3588e24371faa7e5f2e866d02672c",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116480,
+          "seconds": 2.2871355110000025,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.620585982754142e-08,
+          "array": "jobs/GW170818/XPHM/array.npy",
+          "file_sha256": "38f83607bd86bb52c0551daa524871cc1bdc0b5a9265d59db70d175789ecd4ec",
+          "array_sha256": "09410496cbe0ea048b3008a2cb7b3cb08eecf6d50887d8f9cc9991a79d852686",
+          "receipt": "jobs/GW170818/XPHM/RESULT.json",
+          "receipt_sha256": "26c4a092f922e8e009415b4281e69128e8f844c8524ed8d08b490cd5dd678b88"
+        },
+        "EOB": {
+          "event": "GW170818",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "68eb0f5a049ba7466b78a888ad0d3780895c376091972cc678d0230d845dceb4",
+          "context_sha256": "1beb462362e546b76c12d07500a9b178a3a3588e24371faa7e5f2e866d02672c",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378188,
+          "seconds": 9.991006233000007,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW170818/EOB/array.npy",
+          "file_sha256": "a4b930c2cb4440488c95d779abe6ada525512a9cb826982c00c7e8184ec66237",
+          "array_sha256": "82afdf68bc006c1a643f2b7e082e8bc909782b19252c15de1d4353633c98b3d0",
+          "receipt": "jobs/GW170818/EOB/RESULT.json",
+          "receipt_sha256": "8afea0b0a41b3686369dc138db5544a1ee8443efdd83089f1cf3056b4098da7e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW170823",
+      "cohort": "search",
+      "parameter_sha256": "0c4df57ed863f5897365c45d2ca514535307ee46202500a55e93edbfbb199fb5",
+      "jobs": {
+        "XPHM": {
+          "event": "GW170823",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "0c4df57ed863f5897365c45d2ca514535307ee46202500a55e93edbfbb199fb5",
+          "context_sha256": "f4858588a5585fa3440751c7d3a91768398a2183d035ebbd2e21bed4201a22b8",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131524,
+          "seconds": 2.2937155449999977,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6371677961085665e-08,
+          "array": "jobs/GW170823/XPHM/array.npy",
+          "file_sha256": "198a2f37f5c84d9d307fe2fa77017fc85aa10baf4667ea45644be5ce9e592cdf",
+          "array_sha256": "a03495e460f9921663eba0ff5d13f5a75b1a0bf3b2ef0d27fb06a3d586355364",
+          "receipt": "jobs/GW170823/XPHM/RESULT.json",
+          "receipt_sha256": "754ddf71886146d36f323b6f32b669d2b43303c6b51bc81451d4356fc28660e9"
+        },
+        "EOB": {
+          "event": "GW170823",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "0c4df57ed863f5897365c45d2ca514535307ee46202500a55e93edbfbb199fb5",
+          "context_sha256": "f4858588a5585fa3440751c7d3a91768398a2183d035ebbd2e21bed4201a22b8",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374364,
+          "seconds": 9.389577799999998,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW170823/EOB/array.npy",
+          "file_sha256": "be99b9fa0b52b816be141e33cb856351468dd399185ffec8cb3f2323ed464b80",
+          "array_sha256": "24b881841082de650a8a2f0979a1ddb0855077b9df11ccabeb417ee5c3185983",
+          "receipt": "jobs/GW170823/EOB/RESULT.json",
+          "receipt_sha256": "ab3a05dd69379570f87a318d08a24efa7c30a0dbf53c856bf296542c63c9cf7d"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190408_181802",
+      "cohort": "search",
+      "parameter_sha256": "0fa9c788294fe4b350b21a1689ae00119192653e6f01ec471da8ee80aed0c117",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190408_181802",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "0fa9c788294fe4b350b21a1689ae00119192653e6f01ec471da8ee80aed0c117",
+          "context_sha256": "43734552e5a9e076a064f0a59bb685648e0e66ccc7f4bf1c0e08b4564e832a32",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 124416,
+          "seconds": 2.3079999429999987,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5721641559220636e-08,
+          "array": "jobs/GW190408_181802/XPHM/array.npy",
+          "file_sha256": "e332013118e0f5d7ed43b0483739e104b14d6aacbbc530171185f5420c188d22",
+          "array_sha256": "7ce7404d2881ae6f672f45eb1f816b7b69f0f2056bc80f8e13709ff071fbcaad",
+          "receipt": "jobs/GW190408_181802/XPHM/RESULT.json",
+          "receipt_sha256": "01a48d645abc46b93c17001d8c18047e7df4be7032f191d272954a04b2eb938b"
+        },
+        "EOB": {
+          "event": "GW190408_181802",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "0fa9c788294fe4b350b21a1689ae00119192653e6f01ec471da8ee80aed0c117",
+          "context_sha256": "43734552e5a9e076a064f0a59bb685648e0e66ccc7f4bf1c0e08b4564e832a32",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 380016,
+          "seconds": 11.004524225000011,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190408_181802/EOB/array.npy",
+          "file_sha256": "9004e9b4b4c4fc29a636e019db901075ef4d93d43bf3e2dc8583c0ae8875a06c",
+          "array_sha256": "49c0d3cf4b7d2826a394b1b0817ce056a756e9ade3ad092de4595ff0d7092b2c",
+          "receipt": "jobs/GW190408_181802/EOB/RESULT.json",
+          "receipt_sha256": "51f7881112cb0a24e93e6b878db6ce50548a96ca7fb100bdecdfc023d32f325d"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190412",
+      "cohort": "search",
+      "parameter_sha256": "6a809d611fdc96b66f416236a4caff9000d6e8760497344af3c44dacc625fe6f",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190412",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "6a809d611fdc96b66f416236a4caff9000d6e8760497344af3c44dacc625fe6f",
+          "context_sha256": "4ab628cc360b22ea209fede0fec3b9bcf7623140e5f48f7389d3014b82ce917b",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 132168,
+          "seconds": 2.296110758999987,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.589646580943753e-08,
+          "array": "jobs/GW190412/XPHM/array.npy",
+          "file_sha256": "2e83c506d88ab55ee3cbf3e511c6fcb5754b438d2f360eecf995875f2154c191",
+          "array_sha256": "75f3f11450828a80890f5412a2c4a4dabf8e6229f447e25ef09b5ef42282a092",
+          "receipt": "jobs/GW190412/XPHM/RESULT.json",
+          "receipt_sha256": "03b6f2f75bf3c3498db7ba25f2b10cb61b138d1331450f4f63f66a997563455b"
+        },
+        "EOB": {
+          "event": "GW190412",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "6a809d611fdc96b66f416236a4caff9000d6e8760497344af3c44dacc625fe6f",
+          "context_sha256": "4ab628cc360b22ea209fede0fec3b9bcf7623140e5f48f7389d3014b82ce917b",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 389668,
+          "seconds": 10.397944276999993,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190412/EOB/array.npy",
+          "file_sha256": "cdbbff7dac46a5ffec8b4c4394afcee7712c7d9fd8282a8e1b77ab5fa1da6ecc",
+          "array_sha256": "a87362ca72a15a6eb531d03cd87d7cf3e675610019012b7b3f441f19c9cea2c8",
+          "receipt": "jobs/GW190412/EOB/RESULT.json",
+          "receipt_sha256": "b8854807406cd6b5e882e15b74790329da005db09ab22c05c74053dae9240278"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190503_185404",
+      "cohort": "search",
+      "parameter_sha256": "8fa7d9beeeba7c07ebf28d3a3e5653c237a6815072cc782af5b2ad2d2c18767d",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190503_185404",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "8fa7d9beeeba7c07ebf28d3a3e5653c237a6815072cc782af5b2ad2d2c18767d",
+          "context_sha256": "0a6a9b96a04dbc9f3df4ba514e44608c664c07e0c43f1b2b9af268591efbdfad",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116700,
+          "seconds": 2.2853135729999963,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.4910949884736555e-08,
+          "array": "jobs/GW190503_185404/XPHM/array.npy",
+          "file_sha256": "5a9d25a82e4a7832bee899a3ef0b1e1158b609d0e67bb4644ee85c14a2e1d5e5",
+          "array_sha256": "0f456cbce44d72edf4f06e72bc7a196fae2e7a83bf995437ba50de761f9388ba",
+          "receipt": "jobs/GW190503_185404/XPHM/RESULT.json",
+          "receipt_sha256": "fee62d24e43db4c564ec747a425766a8fa46b0e72d2bef70ed4cf0283059df31"
+        },
+        "EOB": {
+          "event": "GW190503_185404",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "8fa7d9beeeba7c07ebf28d3a3e5653c237a6815072cc782af5b2ad2d2c18767d",
+          "context_sha256": "0a6a9b96a04dbc9f3df4ba514e44608c664c07e0c43f1b2b9af268591efbdfad",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 375284,
+          "seconds": 9.981091472999992,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190503_185404/EOB/array.npy",
+          "file_sha256": "ce4fad7cbf71b90e9d8b747f6b57349382ccb6958bc26dffc57fac14b48a51f8",
+          "array_sha256": "ff49079e56bd59bfbbc3f6de9afa7c7962f4978ec3726a796001c77a6d57aeaa",
+          "receipt": "jobs/GW190503_185404/EOB/RESULT.json",
+          "receipt_sha256": "d6d9354aa16b529538aa583660f19d80e8f8a8ec2af292014f503717ee41e77c"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190513_205428",
+      "cohort": "search",
+      "parameter_sha256": "81ea477667c34ee1b451dbbc6104547568e62602d68aaed2636c93ebbf6ef4c9",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190513_205428",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "81ea477667c34ee1b451dbbc6104547568e62602d68aaed2636c93ebbf6ef4c9",
+          "context_sha256": "f2120a90e59bb27934ae509a22e9850ec8074ae1d1e5fb6aea72de7d2d17e612",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116968,
+          "seconds": 2.3300370540000017,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.606662962204562e-08,
+          "array": "jobs/GW190513_205428/XPHM/array.npy",
+          "file_sha256": "34bd8922c8969b17d6b9727944aab06b04baec645e76aebcea8cb0ddcd27cf0d",
+          "array_sha256": "54af53dfedb859040b02a0fc6791cd4f1a9518dc35314452cfd2ab1864959cdc",
+          "receipt": "jobs/GW190513_205428/XPHM/RESULT.json",
+          "receipt_sha256": "bdf31c2f28049f609f438f95263df801323792249aaedece0e851a3f18197195"
+        },
+        "EOB": {
+          "event": "GW190513_205428",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "81ea477667c34ee1b451dbbc6104547568e62602d68aaed2636c93ebbf6ef4c9",
+          "context_sha256": "f2120a90e59bb27934ae509a22e9850ec8074ae1d1e5fb6aea72de7d2d17e612",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378792,
+          "seconds": 9.987274079000002,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190513_205428/EOB/array.npy",
+          "file_sha256": "e62415f30e4a68b6780eef15b09a48fd022d2e4c01b7bebe5bbbead9d29f9d7c",
+          "array_sha256": "9aa08d66bf9ac3f4de58b8a6773c0376a9aa6b3c5198bf2f5846a4e85d84915e",
+          "receipt": "jobs/GW190513_205428/EOB/RESULT.json",
+          "receipt_sha256": "2cf77af8ab9c090b8b30ba85aa4705d169646c1d0c6db4299c6398739b8b4f4e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190519_153544",
+      "cohort": "search",
+      "parameter_sha256": "f2d7310c1b49078b6781f8d50579ca7d10f810dbc3972795ee46cd06b11a8a9c",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190519_153544",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "f2d7310c1b49078b6781f8d50579ca7d10f810dbc3972795ee46cd06b11a8a9c",
+          "context_sha256": "ec3f238aca244547c0a1c284068a1099a26be310ac9b41d030f0b25302fa107f",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 130792,
+          "seconds": 2.289787168999993,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.506340562401099e-08,
+          "array": "jobs/GW190519_153544/XPHM/array.npy",
+          "file_sha256": "cf934afaae333f59c9d0ba0f4a3ea071e55bee32353c9a991cc8ddc07e44a3e6",
+          "array_sha256": "101b43df9c7462d57971893aa8d9267b37fcecee6283b64889290d3767578404",
+          "receipt": "jobs/GW190519_153544/XPHM/RESULT.json",
+          "receipt_sha256": "ba127a43e6757329f4a554c91cf9951cf6c9c8c494d1a8321c42778130a1afff"
+        },
+        "EOB": {
+          "event": "GW190519_153544",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "f2d7310c1b49078b6781f8d50579ca7d10f810dbc3972795ee46cd06b11a8a9c",
+          "context_sha256": "ec3f238aca244547c0a1c284068a1099a26be310ac9b41d030f0b25302fa107f",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 375384,
+          "seconds": 9.790459690999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190519_153544/EOB/array.npy",
+          "file_sha256": "416120cb33621f101e95a3d55e15ccfec6df0e88e9873d98c94db98e3da3bdc3",
+          "array_sha256": "276529985bc23adf6157620e381f2eb3883b8ff80aa4e2f75a53a8362a7ae940",
+          "receipt": "jobs/GW190519_153544/EOB/RESULT.json",
+          "receipt_sha256": "1e4865a8fa95880374c73115bc34802e66286e43ebac3a67011089347972bc98"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190521_074359",
+      "cohort": "search",
+      "parameter_sha256": "8ff045e9018592ae4cc827e5a9be53c2371a4b1c03382f14582ed650e5a587b7",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190521_074359",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "8ff045e9018592ae4cc827e5a9be53c2371a4b1c03382f14582ed650e5a587b7",
+          "context_sha256": "897f885f4c2cee5c5db9e35d5f41fd501e8f5139b10d5256a6488cfdc01348e0",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116548,
+          "seconds": 2.2999344809999798,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.658700652515376e-08,
+          "array": "jobs/GW190521_074359/XPHM/array.npy",
+          "file_sha256": "aeec53fc0fbbd3c00c2257e7ccf1ae4e824385e1de83510159f0bad5261a2beb",
+          "array_sha256": "fedd7743019f0b013a5769f28ae41aa9b5e7a658400b96c6e8b3aeef3a5043e9",
+          "receipt": "jobs/GW190521_074359/XPHM/RESULT.json",
+          "receipt_sha256": "6bccffc9cbf56904cbc81f37fe6c73c849f37fb8b37b2046f6fbe6791b4fd149"
+        },
+        "EOB": {
+          "event": "GW190521_074359",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "8ff045e9018592ae4cc827e5a9be53c2371a4b1c03382f14582ed650e5a587b7",
+          "context_sha256": "897f885f4c2cee5c5db9e35d5f41fd501e8f5139b10d5256a6488cfdc01348e0",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 373648,
+          "seconds": 9.58057896599999,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190521_074359/EOB/array.npy",
+          "file_sha256": "851812279305670e9a936b8e00e59f36104c8911018b238bb66921ac0df12bc2",
+          "array_sha256": "33f9faa5dd01db8b2e863be895fabb7c72bdd5c20a969328a339416193ce6f80",
+          "receipt": "jobs/GW190521_074359/EOB/RESULT.json",
+          "receipt_sha256": "5a9ac55581183c261c1b74738790470d30c09eb43f7440536c73ed4b23c7e394"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190630_185205",
+      "cohort": "search",
+      "parameter_sha256": "470749a8fb78f75066325780231f7caf19172df347d03be7a8b675af6538e129",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190630_185205",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "470749a8fb78f75066325780231f7caf19172df347d03be7a8b675af6538e129",
+          "context_sha256": "5ce5ff147ac9b583ed2896f5750731508f22fcffe5e97b64b314a63215d7690e",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131684,
+          "seconds": 2.2940675659999954,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6999319798051743e-08,
+          "array": "jobs/GW190630_185205/XPHM/array.npy",
+          "file_sha256": "ea9e34a4b00b58719b93c72e2328019ccc984bfef08c418af29bff0e8d7e8af5",
+          "array_sha256": "b4612fe4aba006fb922567611f564bdc2b8312bd53324672b661a6c4c2ca2ae9",
+          "receipt": "jobs/GW190630_185205/XPHM/RESULT.json",
+          "receipt_sha256": "d38d8458751d5a08196f9837b181d2cef785044c2bbf728aeff95f0ce13477b9"
+        },
+        "EOB": {
+          "event": "GW190630_185205",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "470749a8fb78f75066325780231f7caf19172df347d03be7a8b675af6538e129",
+          "context_sha256": "5ce5ff147ac9b583ed2896f5750731508f22fcffe5e97b64b314a63215d7690e",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379164,
+          "seconds": 9.584290111000001,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190630_185205/EOB/array.npy",
+          "file_sha256": "c66fd183037f34996bf4229419034e66612c49ef9790bf34a9907995a6051ba3",
+          "array_sha256": "09818ce2069f3d756354c551ab348d24a0c3d17aab2c222e860a733dd5384566",
+          "receipt": "jobs/GW190630_185205/EOB/RESULT.json",
+          "receipt_sha256": "018b1b01a730f5f2bfe9eb47f95b1ee2b0644d715bd87ab6c57b09c757aed95f"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190706_222641",
+      "cohort": "search",
+      "parameter_sha256": "5116984bc3b91fd639f25398f1db6eef1a2a5c2c4012cb44954ce352890aef70",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190706_222641",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "5116984bc3b91fd639f25398f1db6eef1a2a5c2c4012cb44954ce352890aef70",
+          "context_sha256": "87e54462e4d24f008355fb285e5ac4c5fd91096a7c0484e5fcd9062690253090",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131416,
+          "seconds": 2.284587185999982,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.650621183887292e-08,
+          "array": "jobs/GW190706_222641/XPHM/array.npy",
+          "file_sha256": "38349a3ebd037cccee61d8110df6465060284610c78d6a942dc70569c812f8e0",
+          "array_sha256": "61d006040177e197dcca5e4f20a0cb5c25ba4dee093b3de7e2dd8bb991e8470b",
+          "receipt": "jobs/GW190706_222641/XPHM/RESULT.json",
+          "receipt_sha256": "8482964ea4acfd5d0f7a1e9b234f374d5f9e3394e44fa47b4c65dcebf1707dab"
+        },
+        "EOB": {
+          "event": "GW190706_222641",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "5116984bc3b91fd639f25398f1db6eef1a2a5c2c4012cb44954ce352890aef70",
+          "context_sha256": "87e54462e4d24f008355fb285e5ac4c5fd91096a7c0484e5fcd9062690253090",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 376820,
+          "seconds": 9.178276501,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190706_222641/EOB/array.npy",
+          "file_sha256": "489dc80103398e49ca8cd681b38355909af4fbd948d08ca78188e63a64adccb1",
+          "array_sha256": "16f7a43c735c30d2ee093879a780dfd47ee030091004673a7c4b92036811031b",
+          "receipt": "jobs/GW190706_222641/EOB/RESULT.json",
+          "receipt_sha256": "b88b66c71606c8105e737f44d139db0dd57f6d186b2d45d782df2deeb20e2c9e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190708_232457",
+      "cohort": "search",
+      "parameter_sha256": "88353d7ad6659a987666b1825a75b24df16c9bb7079780d9ca899e44a4d85f75",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190708_232457",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "88353d7ad6659a987666b1825a75b24df16c9bb7079780d9ca899e44a4d85f75",
+          "context_sha256": "11fcd0329e0fc12df4183249e5d08e1fd3fc578222addca77625130f710d9d50",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 132332,
+          "seconds": 2.2905444030000126,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.481768570661392e-08,
+          "array": "jobs/GW190708_232457/XPHM/array.npy",
+          "file_sha256": "36dfdc607e01b2042e63904b9b55b7b188e24c799c5925233ad235b6a5c7cbd7",
+          "array_sha256": "908f863e06deee80bdd5bb6052ad1655da0f5133853a55a8a38892485596cae7",
+          "receipt": "jobs/GW190708_232457/XPHM/RESULT.json",
+          "receipt_sha256": "dfd2584dc0c3169b7e42162883059433e98759f0aef6a84aebad8c145a68051e"
+        },
+        "EOB": {
+          "event": "GW190708_232457",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "88353d7ad6659a987666b1825a75b24df16c9bb7079780d9ca899e44a4d85f75",
+          "context_sha256": "11fcd0329e0fc12df4183249e5d08e1fd3fc578222addca77625130f710d9d50",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 389664,
+          "seconds": 9.593540546999975,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190708_232457/EOB/array.npy",
+          "file_sha256": "4e6555700264aea829db04aa4b7623898c7bf6629eadc34193dab40498b2c1cd",
+          "array_sha256": "e05039fe4ec10d60098a2db802d84082532e73773a480695ec06ed47a410d63f",
+          "receipt": "jobs/GW190708_232457/EOB/RESULT.json",
+          "receipt_sha256": "af099d0e0d3adcb21d4e70861eae89a0398e2b754abadc75f0bf3d158ee94fda"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW190910_112807",
+      "cohort": "search",
+      "parameter_sha256": "4bc6e81a436d31f6d65eb0c66ec3e2822cead04c061582ecd189e70fee72f1bc",
+      "jobs": {
+        "XPHM": {
+          "event": "GW190910_112807",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "4bc6e81a436d31f6d65eb0c66ec3e2822cead04c061582ecd189e70fee72f1bc",
+          "context_sha256": "078433449ede01fa7dfd60c4cbe84a5cd385b0c2c1d5ad9f2819ea2d5b846eb7",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131184,
+          "seconds": 2.2821267610000007,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.581382981945485e-08,
+          "array": "jobs/GW190910_112807/XPHM/array.npy",
+          "file_sha256": "4ec271b57d4759c97cc26472b52af1e31c86de0affae5980bfc0c603c80402a2",
+          "array_sha256": "6fdcbe587f93d88aeb4bed31b64d95d51aa4f6b34cc986993ce86104316c1092",
+          "receipt": "jobs/GW190910_112807/XPHM/RESULT.json",
+          "receipt_sha256": "ac74c198e94e7c673d847ebb058c88f99a072e252b4d8d1cb239ce2027d0584f"
+        },
+        "EOB": {
+          "event": "GW190910_112807",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "4bc6e81a436d31f6d65eb0c66ec3e2822cead04c061582ecd189e70fee72f1bc",
+          "context_sha256": "078433449ede01fa7dfd60c4cbe84a5cd385b0c2c1d5ad9f2819ea2d5b846eb7",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374100,
+          "seconds": 9.379337728999985,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW190910_112807/EOB/array.npy",
+          "file_sha256": "f058e7ff91a4e28ae3a680e31f720acb2f5f2ea14b2a2119fc2d89f08a5eef38",
+          "array_sha256": "5fdcba402ebac29683e49d01323725be3cb8f778189c241e352a9d7ce0f9f9b6",
+          "receipt": "jobs/GW190910_112807/EOB/RESULT.json",
+          "receipt_sha256": "2bd2f737ba93dbf0b3a56f8da83c528b7cc232e9cc33726d4d3722d06f873cd3"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW191109_010717",
+      "cohort": "search",
+      "parameter_sha256": "2f53cdb2483c487676ac735a7002584d72da5f1a5922a370dd66ec6d64ad7117",
+      "jobs": {
+        "XPHM": {
+          "event": "GW191109_010717",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "2f53cdb2483c487676ac735a7002584d72da5f1a5922a370dd66ec6d64ad7117",
+          "context_sha256": "48ef5e634813062ec336c161d236dd1db569ec37fc67feff07086f83b55be716",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 115952,
+          "seconds": 2.2896940589999986,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.697534176677567e-08,
+          "array": "jobs/GW191109_010717/XPHM/array.npy",
+          "file_sha256": "cdf666e89844f8d2eb8f8302f1b541089a2ea2a1d41a738676f043ae81626a80",
+          "array_sha256": "ddb5d7ec34f06e8e8d954a1ebdfa8b60a7266d952447a2a6c689e809fa566452",
+          "receipt": "jobs/GW191109_010717/XPHM/RESULT.json",
+          "receipt_sha256": "1675b5a6da80e24d705a58faccd6c1e01c0a92a382bb1dbe064588f0e59f7c92"
+        },
+        "EOB": {
+          "event": "GW191109_010717",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "2f53cdb2483c487676ac735a7002584d72da5f1a5922a370dd66ec6d64ad7117",
+          "context_sha256": "48ef5e634813062ec336c161d236dd1db569ec37fc67feff07086f83b55be716",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374500,
+          "seconds": 8.978745081,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW191109_010717/EOB/array.npy",
+          "file_sha256": "080f657542999866c123732e32432c48caf16afad0929ebdcaebfd2a6d564a4b",
+          "array_sha256": "43a73e63e2a87852f2beb44835eb1b52843ebd9153ae28d960dadb43ca34047b",
+          "receipt": "jobs/GW191109_010717/EOB/RESULT.json",
+          "receipt_sha256": "57bc49a899bfe7af4f4dc05dea676ce8ecb8517141c8fdc35ea84d5832e51793"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW191129_134029",
+      "cohort": "search",
+      "parameter_sha256": "6ba43b843e2e583332c079dce940e22f46c18de07667f60385f597cd035d2ee2",
+      "jobs": {
+        "XPHM": {
+          "event": "GW191129_134029",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "6ba43b843e2e583332c079dce940e22f46c18de07667f60385f597cd035d2ee2",
+          "context_sha256": "2e1e46d731a475a30b43622b898d66a9501b3e8ad8ef03cce9de889f70bc7c3e",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116328,
+          "seconds": 2.303309301000013,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5923685028644775e-08,
+          "array": "jobs/GW191129_134029/XPHM/array.npy",
+          "file_sha256": "4a4884954488588824fd7879cbf35814ad10abdf76806a7d4038fc7542c207a9",
+          "array_sha256": "a73a864c5d6ae15a2f21a87479540e9499504608c5ace69875c7c3f24808463e",
+          "receipt": "jobs/GW191129_134029/XPHM/RESULT.json",
+          "receipt_sha256": "450dc1e918b04abb9d07eb8621a37b1e5bc49ac7160fb68ee317d9f3efa6d2bd"
+        },
+        "EOB": {
+          "event": "GW191129_134029",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "6ba43b843e2e583332c079dce940e22f46c18de07667f60385f597cd035d2ee2",
+          "context_sha256": "2e1e46d731a475a30b43622b898d66a9501b3e8ad8ef03cce9de889f70bc7c3e",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 409236,
+          "seconds": 9.606406709999987,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW191129_134029/EOB/array.npy",
+          "file_sha256": "1cb28666dfcb18bf7ee724bd035b432ed446674fb844b6ff4ede398162f3ed90",
+          "array_sha256": "2013da5f68873afb1f377582d0222f73097437c36ef87b48e550b504d18c3c26",
+          "receipt": "jobs/GW191129_134029/EOB/RESULT.json",
+          "receipt_sha256": "05c5a240f4bf0be2b312cf1ab268932d53fdba828cfd5320a565fc4e8b1720dc"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW191216_213338",
+      "cohort": "search",
+      "parameter_sha256": "d49734cacb7d957da375973c07380b68d2133d9ae219537ab18d1fa58948fc4d",
+      "jobs": {
+        "XPHM": {
+          "event": "GW191216_213338",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "d49734cacb7d957da375973c07380b68d2133d9ae219537ab18d1fa58948fc4d",
+          "context_sha256": "6a2244732a227489b00b2ce071ad51c63a35084739d38bc1ab007c50a8f4a204",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 126684,
+          "seconds": 2.0947241729999746,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5671396888775984e-08,
+          "array": "jobs/GW191216_213338/XPHM/array.npy",
+          "file_sha256": "cfe2f805210a46632d701438b61ce7e29f6ba148a6dbcd114bf21a79c896952d",
+          "array_sha256": "0b9d680c2323505b7be3dae1f636b619945ed9f0138b30d0516edb82b3f350b4",
+          "receipt": "jobs/GW191216_213338/XPHM/RESULT.json",
+          "receipt_sha256": "2b0f8257c41d34970f2db89dabfe656d737799a2d2b6892f7be36d11903f1a95"
+        },
+        "EOB": {
+          "event": "GW191216_213338",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "d49734cacb7d957da375973c07380b68d2133d9ae219537ab18d1fa58948fc4d",
+          "context_sha256": "6a2244732a227489b00b2ce071ad51c63a35084739d38bc1ab007c50a8f4a204",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 407260,
+          "seconds": 9.59057679700004,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW191216_213338/EOB/array.npy",
+          "file_sha256": "609e5934e563ef33457bbc3c2bfe52678726391c02d0f3b1b03fdb8b5e42d04c",
+          "array_sha256": "d90c39712aee8c2c308160aaf5fe43549ad85916c710ff2550a1d6c420ebd780",
+          "receipt": "jobs/GW191216_213338/EOB/RESULT.json",
+          "receipt_sha256": "30859ffd65c068ef3eb7d96cff139863882c8c4f8d5454a254c95b2ab3bef96d"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW191222_033537",
+      "cohort": "search",
+      "parameter_sha256": "d40bc2a9dd7fe4985581bcdbe03f97c25364c7f5ab49ed0d71295a9eaafc7199",
+      "jobs": {
+        "XPHM": {
+          "event": "GW191222_033537",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "d40bc2a9dd7fe4985581bcdbe03f97c25364c7f5ab49ed0d71295a9eaafc7199",
+          "context_sha256": "ed63adcb10c2b2244376880dbe5392809a8c6fc803b4de32a32601d5e1abbf37",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 116864,
+          "seconds": 2.084972712000024,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.748980249380739e-08,
+          "array": "jobs/GW191222_033537/XPHM/array.npy",
+          "file_sha256": "d5d885a830fb37f2e849ffbe0f996cc0067f1d34c29fb99d86206377de84fc13",
+          "array_sha256": "ca7bd4a0586669481007a0886d79a5076c13a9c2ecc7db4525f530a35cb40331",
+          "receipt": "jobs/GW191222_033537/XPHM/RESULT.json",
+          "receipt_sha256": "8e08ba9c6643fe8d80af88962962325180fe5eadcd4667b5412dabda487bbb84"
+        },
+        "EOB": {
+          "event": "GW191222_033537",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "d40bc2a9dd7fe4985581bcdbe03f97c25364c7f5ab49ed0d71295a9eaafc7199",
+          "context_sha256": "ed63adcb10c2b2244376880dbe5392809a8c6fc803b4de32a32601d5e1abbf37",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374016,
+          "seconds": 9.181061370999998,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW191222_033537/EOB/array.npy",
+          "file_sha256": "78752a500a02f2ed9a108cd3d43d8927a914086bae2cdba351e5b000d9e3a8bd",
+          "array_sha256": "e6e36e846809eaf4ad7a20d2bb432426539a6892b31829e11add4fc17804ded9",
+          "receipt": "jobs/GW191222_033537/EOB/RESULT.json",
+          "receipt_sha256": "3d6ef62ef8674aff1200458788eaa331176f0013b26c4d1812060398d4455209"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW200112_155838",
+      "cohort": "search",
+      "parameter_sha256": "9b7f6ce314677f1db036c32d0c8a1e4359aefbdb457f7569ad1f0173798b9b71",
+      "jobs": {
+        "XPHM": {
+          "event": "GW200112_155838",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "9b7f6ce314677f1db036c32d0c8a1e4359aefbdb457f7569ad1f0173798b9b71",
+          "context_sha256": "0106cedc002d7f3532505e250029b79495cfbffc3fc211d159dee6d8e75fd24c",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131456,
+          "seconds": 2.287438162000001,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.620434164015937e-08,
+          "array": "jobs/GW200112_155838/XPHM/array.npy",
+          "file_sha256": "37338a6f257f8a10c2d1a975f802c48672256e8559e674bd2ca91cca4ba386f3",
+          "array_sha256": "3ce633285a3612bbf76b25851601be2d3f71733f8d88c57f10001125b4b51089",
+          "receipt": "jobs/GW200112_155838/XPHM/RESULT.json",
+          "receipt_sha256": "589a1dca7e0c539a28acbf86d59c9454db56b42d58ef3307b5fb24785eccc9ae"
+        },
+        "EOB": {
+          "event": "GW200112_155838",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "9b7f6ce314677f1db036c32d0c8a1e4359aefbdb457f7569ad1f0173798b9b71",
+          "context_sha256": "0106cedc002d7f3532505e250029b79495cfbffc3fc211d159dee6d8e75fd24c",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378680,
+          "seconds": 9.572481941000035,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW200112_155838/EOB/array.npy",
+          "file_sha256": "c357dcaf2f4f95753a5ea394fcd01bf841db2e949d8fc399c19044e90edeb3d8",
+          "array_sha256": "c6335478fa02618c76ae54987876a12f19afcfca7fcd4c6d3b849ad63f1ea13a",
+          "receipt": "jobs/GW200112_155838/EOB/RESULT.json",
+          "receipt_sha256": "66abc5cadaa465ec3c5c67f22a27a07665a27fc83608b183a8b421d9b191527e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW200129_065458",
+      "cohort": "search",
+      "parameter_sha256": "f16e06d0a6f0a1740321745f9ef197bf444793b4777ea4634d6d11b22cae9a21",
+      "jobs": {
+        "XPHM": {
+          "event": "GW200129_065458",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "f16e06d0a6f0a1740321745f9ef197bf444793b4777ea4634d6d11b22cae9a21",
+          "context_sha256": "f7c39d965096d34127792f15c512a42cae219743bfe9af7b026e0090e06895b6",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 115932,
+          "seconds": 2.301132972000005,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.553232936923215e-08,
+          "array": "jobs/GW200129_065458/XPHM/array.npy",
+          "file_sha256": "83e62c701722b2b0f4970518c72cec4841fd605422d3367dbe971f06152fb1dd",
+          "array_sha256": "45656fc7cb1d0fcae797189e5bb32c06660d41409a3c2dc1f9ace1cc0b6a95f4",
+          "receipt": "jobs/GW200129_065458/XPHM/RESULT.json",
+          "receipt_sha256": "1901db84af38e3287e485c2efd59a44e8c04df671b25ed2ba83290b22e007bff"
+        },
+        "EOB": {
+          "event": "GW200129_065458",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "f16e06d0a6f0a1740321745f9ef197bf444793b4777ea4634d6d11b22cae9a21",
+          "context_sha256": "f7c39d965096d34127792f15c512a42cae219743bfe9af7b026e0090e06895b6",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379388,
+          "seconds": 9.785643082999968,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW200129_065458/EOB/array.npy",
+          "file_sha256": "c12c2c3a123a6dfaf3ab96fe68cae35a07fc4a9cf18e49401d1865bccb92c769",
+          "array_sha256": "eb25b65292be15e4fdd9a519f57f94305115b60d67bce483ed44af5e5eaac1f1",
+          "receipt": "jobs/GW200129_065458/EOB/RESULT.json",
+          "receipt_sha256": "774982c15c767df7277b9ce4420217919848be9fdd7995d3f8624caee2038831"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW200224_222234",
+      "cohort": "search",
+      "parameter_sha256": "ae21490cf9cb5dd3402a9ac83b3232454fc0ac0c67ce8846493f0bcdff9d47e4",
+      "jobs": {
+        "XPHM": {
+          "event": "GW200224_222234",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "ae21490cf9cb5dd3402a9ac83b3232454fc0ac0c67ce8846493f0bcdff9d47e4",
+          "context_sha256": "d90898a5c9d20f262d532a237a5fd2436321bf99cd743d4c1673fde82f288fe7",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131324,
+          "seconds": 2.2872267260000285,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6062196904779794e-08,
+          "array": "jobs/GW200224_222234/XPHM/array.npy",
+          "file_sha256": "ea146a79de43775c73979b4e392d0fa4ec52138bb6566265c75693cf1bc797fb",
+          "array_sha256": "61046e52612ac5bafe475923764ed0233b4d5513d806e04e6bbff1f6c91d2238",
+          "receipt": "jobs/GW200224_222234/XPHM/RESULT.json",
+          "receipt_sha256": "06d507df8737ab91fe8ed25cf5092c90c907ca0f7d752055fb90e66d62b3c30c"
+        },
+        "EOB": {
+          "event": "GW200224_222234",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "ae21490cf9cb5dd3402a9ac83b3232454fc0ac0c67ce8846493f0bcdff9d47e4",
+          "context_sha256": "d90898a5c9d20f262d532a237a5fd2436321bf99cd743d4c1673fde82f288fe7",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374504,
+          "seconds": 9.181971586000031,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW200224_222234/EOB/array.npy",
+          "file_sha256": "662b46b5da9f9eb53c8103a975d6177a515899e485ad62ed3b1d8724ba3b1180",
+          "array_sha256": "195797581129661cc17188d1414e72b04c91446a474d03c31aa0dd2b9849e92a",
+          "receipt": "jobs/GW200224_222234/EOB/RESULT.json",
+          "receipt_sha256": "01296fd232d46c1595bb5a95fa7c710449b78640fa5d067353176170ab0621f9"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW200311_115853",
+      "cohort": "search",
+      "parameter_sha256": "225e2a107b0d9200a996a99c4a0910fe249e6c5e4d1e6b2c89457cf7b7ed4474",
+      "jobs": {
+        "XPHM": {
+          "event": "GW200311_115853",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "225e2a107b0d9200a996a99c4a0910fe249e6c5e4d1e6b2c89457cf7b7ed4474",
+          "context_sha256": "ddbc336ed0f9350af29027bcd5a6f5a7be24decc961fed20accc15def708464c",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131924,
+          "seconds": 2.2903077789999884,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.663484790067561e-08,
+          "array": "jobs/GW200311_115853/XPHM/array.npy",
+          "file_sha256": "4492baa7f4bac0ce7673f100999c46d7ab93b36d56ad696d365b8da3fea7b271",
+          "array_sha256": "acc2e9b4f71bc877112ae63093e5b85d1ef66d57454ef37c0cb17cfd57aa9444",
+          "receipt": "jobs/GW200311_115853/XPHM/RESULT.json",
+          "receipt_sha256": "92fde966e26e3b3a7dff13fd0f3a6176fa72954f6f09e7925d1c8c606befa46b"
+        },
+        "EOB": {
+          "event": "GW200311_115853",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "225e2a107b0d9200a996a99c4a0910fe249e6c5e4d1e6b2c89457cf7b7ed4474",
+          "context_sha256": "ddbc336ed0f9350af29027bcd5a6f5a7be24decc961fed20accc15def708464c",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378984,
+          "seconds": 10.194277104000037,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW200311_115853/EOB/array.npy",
+          "file_sha256": "278922e90597fd9bf2299e2ca3dc1a8c729a21d3914c503ac00575cacaedd0d3",
+          "array_sha256": "5d77e69b572d59ec03f7159e32f43d0a9649aedd1ff606120c1ae35416df34c6",
+          "receipt": "jobs/GW200311_115853/EOB/RESULT.json",
+          "receipt_sha256": "1959c82f8c137742983787c8684a0562dc0bf9328031615a5405a2fa532c0fce"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230601_224134",
+      "cohort": "confirm",
+      "parameter_sha256": "e00e37f1464ea628f3fb6e179df78ff929c6ebc02836fc523aed3667967d8444",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230601_224134",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "e00e37f1464ea628f3fb6e179df78ff929c6ebc02836fc523aed3667967d8444",
+          "context_sha256": "c09f53575d1b96b833e58479b6294469b70be99893e2b543eef0bf74c76d5d3c",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 127360,
+          "seconds": 2.5050491549999947,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.695258640898335e-08,
+          "array": "jobs/GW230601_224134/XPHM/array.npy",
+          "file_sha256": "ddf42e79b9875c40322f2e836daa9734510d1265e2bb1dc6ce196a5fef0401f0",
+          "array_sha256": "2f2262dd3937fbb028002c1aef6dca8a57ba0bfb958dd1a257bca139ceb1ac8a",
+          "receipt": "jobs/GW230601_224134/XPHM/RESULT.json",
+          "receipt_sha256": "37aafbe2d51af956f9dc1b6722a457de3837356e1815867df5a49b6140cd0480"
+        },
+        "EOB": {
+          "event": "GW230601_224134",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "e00e37f1464ea628f3fb6e179df78ff929c6ebc02836fc523aed3667967d8444",
+          "context_sha256": "c09f53575d1b96b833e58479b6294469b70be99893e2b543eef0bf74c76d5d3c",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 375288,
+          "seconds": 9.59405768800002,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230601_224134/EOB/array.npy",
+          "file_sha256": "148a881bdd45053ff27c879025ccfcb35651812bfe04ad93562802a4a1484bb9",
+          "array_sha256": "b9782bac29bc7ffe877683002b48c0633e3e8489c1f68a816d8c2727746f4f2a",
+          "receipt": "jobs/GW230601_224134/EOB/RESULT.json",
+          "receipt_sha256": "0f2e1f2f82592f4e8ac125ced253ee0ef69d2020c4073eed414fba3f03204ba1"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230627_015337",
+      "cohort": "confirm",
+      "parameter_sha256": "9bcdcab51a7975f92b39f50968fd299b3a2b9283606c6b31943f74974b319b26",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230627_015337",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "9bcdcab51a7975f92b39f50968fd299b3a2b9283606c6b31943f74974b319b26",
+          "context_sha256": "231901c10dc600bfc09d0e371b24f0464489c5ab9a460dbbfacd9818eac4dd5f",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 162828,
+          "seconds": 3.545782538000026,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5674588222888926e-08,
+          "array": "jobs/GW230627_015337/XPHM/array.npy",
+          "file_sha256": "f3ea68a9cd9afcdc026194c574b281beca72151bc7dafe6c3b9b1b7c19287d6a",
+          "array_sha256": "334b5ce16defbba037bf6ee031ec241d905b28579c2a1e15795c61c62ff41af8",
+          "receipt": "jobs/GW230627_015337/XPHM/RESULT.json",
+          "receipt_sha256": "01709628a9576b521dc13a8697503f07200c8a133eaae4d273d5c94350df0561"
+        },
+        "EOB": {
+          "event": "GW230627_015337",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "9bcdcab51a7975f92b39f50968fd299b3a2b9283606c6b31943f74974b319b26",
+          "context_sha256": "231901c10dc600bfc09d0e371b24f0464489c5ab9a460dbbfacd9818eac4dd5f",
+          "retry_factors": [
+            1,
+            2
+          ],
+          "worker_peak_RSS_sampled_KiB": 662544,
+          "seconds": 15.92655608800004,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230627_015337/EOB/array.npy",
+          "file_sha256": "a92b0645cc5e88de6cde232813b4f3cdc4be748050a76356cdb9aabe69b1acc2",
+          "array_sha256": "f7e18be23768c3d63840826ebbd298353d37423fcde48fe23505b0c550a95456",
+          "receipt": "jobs/GW230627_015337/EOB/RESULT.json",
+          "receipt_sha256": "6adc4c95f1432d4d8d67cf6632b3e2534c3c8dd1f85606d8e01fa21b15c88532"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230628_231200",
+      "cohort": "confirm",
+      "parameter_sha256": "32e2d526c2894fc825e98c794183a7868bedc5101a0be085124a44e0b8574c8e",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230628_231200",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "32e2d526c2894fc825e98c794183a7868bedc5101a0be085124a44e0b8574c8e",
+          "context_sha256": "724b8d6c2b805a3c273cafa27f36694b93484316ab1501d28e3917b1b16ad885",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131328,
+          "seconds": 2.708605757999976,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5380070289629786e-08,
+          "array": "jobs/GW230628_231200/XPHM/array.npy",
+          "file_sha256": "75405317b34d0fe679350d13dd2c6be166492881456dd07938a7647615c4d1b2",
+          "array_sha256": "54b34d9cff90a718c279c4ed9f880622a6bc5dfe4fe53f4da8c3d97011ca65a1",
+          "receipt": "jobs/GW230628_231200/XPHM/RESULT.json",
+          "receipt_sha256": "791f1ecf54439cb4641358b207b9ce617fbdfafc369712c3fdab90462a44b28d"
+        },
+        "EOB": {
+          "event": "GW230628_231200",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "32e2d526c2894fc825e98c794183a7868bedc5101a0be085124a44e0b8574c8e",
+          "context_sha256": "724b8d6c2b805a3c273cafa27f36694b93484316ab1501d28e3917b1b16ad885",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378764,
+          "seconds": 11.019976240999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230628_231200/EOB/array.npy",
+          "file_sha256": "2976ec6ae1581cdf65507b61175654ec9a7ce481daabe791fd57c83f602fe2d8",
+          "array_sha256": "c21d56dafa14e6bbd231c47a2eb4684f47409ae5b09997b6d874f381b03dd253",
+          "receipt": "jobs/GW230628_231200/EOB/RESULT.json",
+          "receipt_sha256": "95e815f2bdde8087df5dd974c1e392680bb2d93ea582b83e7089dffb26a06d36"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230731_215307",
+      "cohort": "confirm",
+      "parameter_sha256": "b07f1015086cf04e98145866cb08528fd868812454339be87548bfe72e565743",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230731_215307",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "b07f1015086cf04e98145866cb08528fd868812454339be87548bfe72e565743",
+          "context_sha256": "938719256f59bf83ee1c24b3f4df7cc53fdd4a3b484bcffdab9a6cb7f360990a",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 146100,
+          "seconds": 2.5105624329999614,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.541600873122628e-08,
+          "array": "jobs/GW230731_215307/XPHM/array.npy",
+          "file_sha256": "61b318c269239a4d84a23c2e07e8611aefc170bd0d6d06e66b0abea0954921e0",
+          "array_sha256": "46c547bc0cebb130ef8eca11f412da4b1729e851169953ff0345e05ed52c0d28",
+          "receipt": "jobs/GW230731_215307/XPHM/RESULT.json",
+          "receipt_sha256": "3b523db610331b2ad2e4e44949af87a29471bc7460f448e8dbb321794fec751f"
+        },
+        "EOB": {
+          "event": "GW230731_215307",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "b07f1015086cf04e98145866cb08528fd868812454339be87548bfe72e565743",
+          "context_sha256": "938719256f59bf83ee1c24b3f4df7cc53fdd4a3b484bcffdab9a6cb7f360990a",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 453264,
+          "seconds": 12.647029325000005,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230731_215307/EOB/array.npy",
+          "file_sha256": "184aad52ba59727972bbea358303cb3ce98d049ab2a672789e632eb42649974b",
+          "array_sha256": "bb84a372f4b1f7a1e619044b886966093d4334f67ce9550d821c953c659c9ebb",
+          "receipt": "jobs/GW230731_215307/EOB/RESULT.json",
+          "receipt_sha256": "a2846df56d85fd5d99e7e847332c7c1f2a5c4b639a92204d4d4f67e4636e2388"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230811_032116",
+      "cohort": "confirm",
+      "parameter_sha256": "f315cf7dc0832e6618443074c7fe70f011bc48a6126cf8a169ce54690821329d",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230811_032116",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "f315cf7dc0832e6618443074c7fe70f011bc48a6126cf8a169ce54690821329d",
+          "context_sha256": "8041c556fff538737f55855f6c95aec4f21cbfd51ca8e70cbcc86ac94e93a1fd",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131584,
+          "seconds": 2.490111162000005,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.478137976669654e-08,
+          "array": "jobs/GW230811_032116/XPHM/array.npy",
+          "file_sha256": "de4ff9fed1798be3f0b12be26ce3e09a3255658530470332b13fd356ce478df8",
+          "array_sha256": "0287eba96bad841936031abf2967e3cd21625c086f6b7bf53f8f6da3d53ccb98",
+          "receipt": "jobs/GW230811_032116/XPHM/RESULT.json",
+          "receipt_sha256": "dae1eef1bc394bcf1eb7eb09df001d4f32ae828a0fa0f78748b098b3dcca0156"
+        },
+        "EOB": {
+          "event": "GW230811_032116",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "f315cf7dc0832e6618443074c7fe70f011bc48a6126cf8a169ce54690821329d",
+          "context_sha256": "8041c556fff538737f55855f6c95aec4f21cbfd51ca8e70cbcc86ac94e93a1fd",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379976,
+          "seconds": 11.402464914000007,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230811_032116/EOB/array.npy",
+          "file_sha256": "e7316daee3dea0352a795181798b180c1dcb220e4b27c2d3b0b787ce78c407a0",
+          "array_sha256": "61be21938ee23045e5fa4154320fba355ef832dcd20c6d455ba9fd44079aa1b0",
+          "receipt": "jobs/GW230811_032116/EOB/RESULT.json",
+          "receipt_sha256": "5ff22426acf348ebf8ecd92c1416afb3a56cb3600263f6af488878f9ac915b69"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230914_111401",
+      "cohort": "confirm",
+      "parameter_sha256": "3f51fac6880739abf4558ff62f7f8bbde420c971cd81151a58ecc6dcdf956b1e",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230914_111401",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "3f51fac6880739abf4558ff62f7f8bbde420c971cd81151a58ecc6dcdf956b1e",
+          "context_sha256": "b9ea307427f16335a4ef1022cd3189369e2e2a6c7ca36e9d2f51834f092871e8",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131840,
+          "seconds": 3.1004749630000106,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.4787708481148e-08,
+          "array": "jobs/GW230914_111401/XPHM/array.npy",
+          "file_sha256": "02050539e2a150a637b5e90995037f829af8eb891e3ec25914838aa740b11850",
+          "array_sha256": "0fac7fc2ffc684347a4f6f2ac6a0b131c77b74fab3653450e7a38fe1c1c0a4b2",
+          "receipt": "jobs/GW230914_111401/XPHM/RESULT.json",
+          "receipt_sha256": "ae0e09468bee6aad68e0a21a319921cc06ffc968d72e3e4b08f872803aed11d8"
+        },
+        "EOB": {
+          "event": "GW230914_111401",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "3f51fac6880739abf4558ff62f7f8bbde420c971cd81151a58ecc6dcdf956b1e",
+          "context_sha256": "b9ea307427f16335a4ef1022cd3189369e2e2a6c7ca36e9d2f51834f092871e8",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374848,
+          "seconds": 10.590967035999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230914_111401/EOB/array.npy",
+          "file_sha256": "128c9cf0178ae31f2d6b7211d12ed35d612a458be246c1096b8240faeef124dd",
+          "array_sha256": "ab6be684d8732f800df38b98c5e6e3f5d7503aa4f57b2105ae4815f2f8257e61",
+          "receipt": "jobs/GW230914_111401/EOB/RESULT.json",
+          "receipt_sha256": "24e7a14cfda43ad16fde741228028bfb7c901ee90238043871e164bc910c242b"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230919_215712",
+      "cohort": "confirm",
+      "parameter_sha256": "70f87b2479342a791d8ff6294f2efc251bf1f9fa14656800d346936c6c5c83e4",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230919_215712",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "70f87b2479342a791d8ff6294f2efc251bf1f9fa14656800d346936c6c5c83e4",
+          "context_sha256": "6edd2540dc6421e4b5395b40a11f5033fa92bbd45c20951d7903ab96b3396eff",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 132992,
+          "seconds": 2.295586700000001,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.658582453526923e-08,
+          "array": "jobs/GW230919_215712/XPHM/array.npy",
+          "file_sha256": "0c49f55e33f36485fc6121222be98bf493100199a96de6e35198f1fed033638f",
+          "array_sha256": "dd1a352cd9d69af3bd338956495bb7fa84b0897b6d1c00104579934dc60961fb",
+          "receipt": "jobs/GW230919_215712/XPHM/RESULT.json",
+          "receipt_sha256": "1c073377bd478ce93efc3d812647476d7f5f2aa3389fec4eb12d806a33dafad7"
+        },
+        "EOB": {
+          "event": "GW230919_215712",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "70f87b2479342a791d8ff6294f2efc251bf1f9fa14656800d346936c6c5c83e4",
+          "context_sha256": "6edd2540dc6421e4b5395b40a11f5033fa92bbd45c20951d7903ab96b3396eff",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 384148,
+          "seconds": 11.206327826999996,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230919_215712/EOB/array.npy",
+          "file_sha256": "0dcf84d0a3db54b194df04852039b41818b9f63119a49b8beb738c64eee9416d",
+          "array_sha256": "2d0917dd5130bfbddd37737847a0b5dc0260d2db5efc5681f41af75e2f27a81e",
+          "receipt": "jobs/GW230919_215712/EOB/RESULT.json",
+          "receipt_sha256": "58dc201dc496ccb837acaefc2332962e40423f01a74bbc179b08c0c59574c205"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230922_020344",
+      "cohort": "confirm",
+      "parameter_sha256": "5fb4ab28595f3a46f38159bc36c8e86d458df3092e4258a62de85674c8c2f2f1",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230922_020344",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "5fb4ab28595f3a46f38159bc36c8e86d458df3092e4258a62de85674c8c2f2f1",
+          "context_sha256": "225c29de9938a0b76d4ecc120a608ff53f6ea5088a54e8fa3ef4ddc59bcea81a",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131968,
+          "seconds": 2.499455482999963,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.587480724130307e-08,
+          "array": "jobs/GW230922_020344/XPHM/array.npy",
+          "file_sha256": "9cdf739e860c860c5b3fff1e546e79f9e468a4bf61dbfb65f7a09cbfdc5ee0df",
+          "array_sha256": "01b3ec915b46282164b6e841d92f953b7f24c21f169d8a90b8be8f10e7c276de",
+          "receipt": "jobs/GW230922_020344/XPHM/RESULT.json",
+          "receipt_sha256": "c7daecf5ea4f65c827c269d7da145e9b60929f360847ce0e7b53c88ea7bec6db"
+        },
+        "EOB": {
+          "event": "GW230922_020344",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "5fb4ab28595f3a46f38159bc36c8e86d458df3092e4258a62de85674c8c2f2f1",
+          "context_sha256": "225c29de9938a0b76d4ecc120a608ff53f6ea5088a54e8fa3ef4ddc59bcea81a",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378860,
+          "seconds": 11.602260126000033,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230922_020344/EOB/array.npy",
+          "file_sha256": "97a23aec43278724538c6291d8bc5489df2d67d6e801f72745e11a71a76ef6c9",
+          "array_sha256": "2b8a5b8636e56e36202fc9ca157cb4175651eb666e139e655bdec7117fba3115",
+          "receipt": "jobs/GW230922_020344/EOB/RESULT.json",
+          "receipt_sha256": "224fc43964d35e3d1f12e6801d6493d42a53c5a31e775707064c54d3f610e480"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230922_040658",
+      "cohort": "confirm",
+      "parameter_sha256": "b6dfa9b5ed853a24680454cfd35c370ddaddab9989575b6e734ce8ab71e1e533",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230922_040658",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "b6dfa9b5ed853a24680454cfd35c370ddaddab9989575b6e734ce8ab71e1e533",
+          "context_sha256": "94b11d980bb461c328e96f1575b8674a8b628472cee3848e3e5379a92a858b7b",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131840,
+          "seconds": 2.2917913470000144,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.5784265434741804e-08,
+          "array": "jobs/GW230922_040658/XPHM/array.npy",
+          "file_sha256": "60ba52439a895b65ef006aac5a08a121b6027384d1c4f1f481365dc44859c6a6",
+          "array_sha256": "a8efc5b999359ac38a16e4bf9fdd80ddf00d6fcea455922f901e9c5ad6f21d09",
+          "receipt": "jobs/GW230922_040658/XPHM/RESULT.json",
+          "receipt_sha256": "580408e6ce79457e28fe5c2cda15dc338785a1958f567a590f55a201c0742670"
+        },
+        "EOB": {
+          "event": "GW230922_040658",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "b6dfa9b5ed853a24680454cfd35c370ddaddab9989575b6e734ce8ab71e1e533",
+          "context_sha256": "94b11d980bb461c328e96f1575b8674a8b628472cee3848e3e5379a92a858b7b",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 376508,
+          "seconds": 10.590029255000047,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230922_040658/EOB/array.npy",
+          "file_sha256": "c499610e42401ebe830dad72b5668bcb76afc1012dee69ded8b9b018112a3f12",
+          "array_sha256": "df2758aa0360a7dbd31eca4ffb11e9e903276ff3d70afeca5c9de65765207fa6",
+          "receipt": "jobs/GW230922_040658/EOB/RESULT.json",
+          "receipt_sha256": "2555d797f5d61c9bf12b26e7ee44ef815c3241d4c7e46f98b3cc5115b47aafbf"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230924_124453",
+      "cohort": "confirm",
+      "parameter_sha256": "9da21c3e2ea8f109ec3ec2c9c23a64c6f80e5b4fe3420042eba917f0079cb3a8",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230924_124453",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "9da21c3e2ea8f109ec3ec2c9c23a64c6f80e5b4fe3420042eba917f0079cb3a8",
+          "context_sha256": "981bbe70f5f893e03ccf3365196b8b25973ae5983ab8e076025a74eec95b1abf",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 132452,
+          "seconds": 2.4887727010000162,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6144556771752306e-08,
+          "array": "jobs/GW230924_124453/XPHM/array.npy",
+          "file_sha256": "c33bea84f94eba4bcf01f2650978dc8dcc2bdcc9486ac0ad9d4d4ad19d06538a",
+          "array_sha256": "01977d949e973def1efdda9b1dc7bc44c7f6b6330949b424016b4e105fca7c30",
+          "receipt": "jobs/GW230924_124453/XPHM/RESULT.json",
+          "receipt_sha256": "5a8317c153130e5b04632700953b191de5f457159e20408ad74a619bec468bc8"
+        },
+        "EOB": {
+          "event": "GW230924_124453",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "9da21c3e2ea8f109ec3ec2c9c23a64c6f80e5b4fe3420042eba917f0079cb3a8",
+          "context_sha256": "981bbe70f5f893e03ccf3365196b8b25973ae5983ab8e076025a74eec95b1abf",
+          "retry_factors": [
+            1,
+            2
+          ],
+          "worker_peak_RSS_sampled_KiB": 382252,
+          "seconds": 11.831070182999952,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230924_124453/EOB/array.npy",
+          "file_sha256": "990d1f2a24c1e39a0cb5dc5533584c1e0787828c88ccdd72c826e5ec09bdcfd7",
+          "array_sha256": "6230fcad78fca51a81765afb1961836bbc790599843fb2028681c94a13524753",
+          "receipt": "jobs/GW230924_124453/EOB/RESULT.json",
+          "receipt_sha256": "02a762f8f476292238df1abdf4f6302770123848d54645a9437615b3f10e8407"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230927_043729",
+      "cohort": "confirm",
+      "parameter_sha256": "4e15e49ad1a22979d08b0c3b20cc73fc84a40d3ab1ffbb47be26de1743b83c02",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230927_043729",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "4e15e49ad1a22979d08b0c3b20cc73fc84a40d3ab1ffbb47be26de1743b83c02",
+          "context_sha256": "ade78e1401cab4fccfee7098803c5a4113bbab23f22caa27fc98cba25157e330",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131968,
+          "seconds": 2.698984687999996,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.6444580640265155e-08,
+          "array": "jobs/GW230927_043729/XPHM/array.npy",
+          "file_sha256": "983a5523fb4885beab734fb05ea38919a192cab87d2eafe17ced5a0dc96d4fa3",
+          "array_sha256": "84095f91a3e93070368bf486c6708652dd3afa0dd58f3ec0e656d9d86eb34344",
+          "receipt": "jobs/GW230927_043729/XPHM/RESULT.json",
+          "receipt_sha256": "5716863794ddfb9771813c745075f6370abdd09ef240a32afc49c94842b48d5b"
+        },
+        "EOB": {
+          "event": "GW230927_043729",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "4e15e49ad1a22979d08b0c3b20cc73fc84a40d3ab1ffbb47be26de1743b83c02",
+          "context_sha256": "ade78e1401cab4fccfee7098803c5a4113bbab23f22caa27fc98cba25157e330",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378908,
+          "seconds": 11.612926004999963,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230927_043729/EOB/array.npy",
+          "file_sha256": "24eb1df5fb9265848a96b18b3dca8bf4170892d5d4fe3abd5876251e51f7d864",
+          "array_sha256": "7af0e836d619f13bc837fb504abc2461779b65b9d3ef1cb743cf459c6dd42586",
+          "receipt": "jobs/GW230927_043729/EOB/RESULT.json",
+          "receipt_sha256": "e885d85dc6ee6b3f4c7f7083cd4e5cee5c0e39006eba86a777bbe4aba1507848"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW230927_153832",
+      "cohort": "confirm",
+      "parameter_sha256": "4868286f806032d6ad3de34e36dca2e661a130e94c9cee46ae5dfc6139cf6d75",
+      "jobs": {
+        "XPHM": {
+          "event": "GW230927_153832",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "4868286f806032d6ad3de34e36dca2e661a130e94c9cee46ae5dfc6139cf6d75",
+          "context_sha256": "2f2841dd8c28b0ad33e18ed63643363bbeff49be22e1133fa7b72b3c9155b601",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 125824,
+          "seconds": 2.693463429000076,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.573271397397612e-08,
+          "array": "jobs/GW230927_153832/XPHM/array.npy",
+          "file_sha256": "5d8e80cde1008c3f7454b8c5276bca18f08a4176efad5b489d8bc230f8ad9511",
+          "array_sha256": "8d1b8ccd28665402cb932e7e47c116de60169ee5bc23ea713cc63b802f0f49a8",
+          "receipt": "jobs/GW230927_153832/XPHM/RESULT.json",
+          "receipt_sha256": "dd2a4a0a71ffea48fdbd1b2ad87fca3fad685e13de21591ba08eda64228d0bac"
+        },
+        "EOB": {
+          "event": "GW230927_153832",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "4868286f806032d6ad3de34e36dca2e661a130e94c9cee46ae5dfc6139cf6d75",
+          "context_sha256": "2f2841dd8c28b0ad33e18ed63643363bbeff49be22e1133fa7b72b3c9155b601",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 387700,
+          "seconds": 11.613909852000006,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW230927_153832/EOB/array.npy",
+          "file_sha256": "91765d6e3aaba53051637ab6c2c5ffd15880a1c0b53b1510fd9d6074d529a656",
+          "array_sha256": "6d3b36edac7533fe8c6e24d7822ca81474909b00f1644ab34b47865521386c94",
+          "receipt": "jobs/GW230927_153832/EOB/RESULT.json",
+          "receipt_sha256": "29de673d7116a2799e94570a5d35d4b1ef30cc996c9ccec6c424ebdec02443ab"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231020_142947",
+      "cohort": "confirm",
+      "parameter_sha256": "ff50ce7b21b867dbb9cf5cfaf3724bd7b50d0a836c4f6d4f4e1167f31c54cdff",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231020_142947",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "ff50ce7b21b867dbb9cf5cfaf3724bd7b50d0a836c4f6d4f4e1167f31c54cdff",
+          "context_sha256": "150749729f7b9078597dbef16232d07023fec17ff22d60ad56f0c1bcc50c4c1f",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 142576,
+          "seconds": 3.119274001000008,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.589228456076748e-08,
+          "array": "jobs/GW231020_142947/XPHM/array.npy",
+          "file_sha256": "a7ca1d400db51e0b3c5de3ac479b9e65b279f279abcc45532fee80e0078246ce",
+          "array_sha256": "4252191ee0b1c115b532dde7f490609f7e6a5f67a4c480ee696e29c894e82ead",
+          "receipt": "jobs/GW231020_142947/XPHM/RESULT.json",
+          "receipt_sha256": "051c3f355c852864045918036a5371d0f570968e99ecaf833015c0858c94c43f"
+        },
+        "EOB": {
+          "event": "GW231020_142947",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "ff50ce7b21b867dbb9cf5cfaf3724bd7b50d0a836c4f6d4f4e1167f31c54cdff",
+          "context_sha256": "150749729f7b9078597dbef16232d07023fec17ff22d60ad56f0c1bcc50c4c1f",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 448500,
+          "seconds": 12.433142139999973,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231020_142947/EOB/array.npy",
+          "file_sha256": "e4a13d5bbfaa59f8d322b84416982ebdf62bef3ec15cac47edad044da451d600",
+          "array_sha256": "29f8fc42445b13724a3998b77b43fff854212597fe4ee8aa90dc8e78da2e342e",
+          "receipt": "jobs/GW231020_142947/EOB/RESULT.json",
+          "receipt_sha256": "b48e1f75b69571005130d11a28161b39ba6d7f868aa90dcf12a4a22741361d39"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231028_153006",
+      "cohort": "confirm",
+      "parameter_sha256": "24210eb71d0dc022b8729e204c970f0c6366b696386534007308e881575cd1c0",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231028_153006",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "24210eb71d0dc022b8729e204c970f0c6366b696386534007308e881575cd1c0",
+          "context_sha256": "95c200f1ea4dffcf7dfd0f7da17521a4e56eb3150da2d6149028a686828f4e5b",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131680,
+          "seconds": 3.537228931999948,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.45378374698365e-08,
+          "array": "jobs/GW231028_153006/XPHM/array.npy",
+          "file_sha256": "25735b61d4a5fc46076d020061f7256a23fe9d075cac709c495c6c3642f88679",
+          "array_sha256": "6b89cae45b4af0c61d9efe40f789d8ace1ebc8e0f1f17adba6aa14ac35692fb4",
+          "receipt": "jobs/GW231028_153006/XPHM/RESULT.json",
+          "receipt_sha256": "45dd812a9d7dad1911c40029f0a10ee865688b153c618db75e19002625dc7315"
+        },
+        "EOB": {
+          "event": "GW231028_153006",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "24210eb71d0dc022b8729e204c970f0c6366b696386534007308e881575cd1c0",
+          "context_sha256": "95c200f1ea4dffcf7dfd0f7da17521a4e56eb3150da2d6149028a686828f4e5b",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 375768,
+          "seconds": 11.855336529000056,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231028_153006/EOB/array.npy",
+          "file_sha256": "9f5c38121da4440f470b25f474479be8dd1028917df7616793d70f0b8ef1710e",
+          "array_sha256": "1f0a8e18186fc7ccad0b7657873eec85fdadd5a51fe087379c1f34dc8bd236ec",
+          "receipt": "jobs/GW231028_153006/EOB/RESULT.json",
+          "receipt_sha256": "62ea349c1b0a12369e5cd74ef3be33c994c005d89bc53922c1246f961275e28e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231102_071736",
+      "cohort": "confirm",
+      "parameter_sha256": "eff38b3c23341a9d694f80290051d4d13cb9a0888032f09249646fa126137ac1",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231102_071736",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "eff38b3c23341a9d694f80290051d4d13cb9a0888032f09249646fa126137ac1",
+          "context_sha256": "b2e53e85d8024ca455e0c3419abdd226bb3a1cd5cc79dfc1016b53fa514b6cae",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 127616,
+          "seconds": 2.9190362729999606,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.7495818578784146e-08,
+          "array": "jobs/GW231102_071736/XPHM/array.npy",
+          "file_sha256": "41bbeb37f823738168d4c287a76110d75d41ce94847942e104d07f510ea3d139",
+          "array_sha256": "bb587f986ec3305ca4b0c3cfc40c74fe510e0311aaf28467df8abe160952bad1",
+          "receipt": "jobs/GW231102_071736/XPHM/RESULT.json",
+          "receipt_sha256": "106df1ce7fbeb6ed30a9a71f6706cf37761d867c382116faa5aa7e2d97448f43"
+        },
+        "EOB": {
+          "event": "GW231102_071736",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "eff38b3c23341a9d694f80290051d4d13cb9a0888032f09249646fa126137ac1",
+          "context_sha256": "b2e53e85d8024ca455e0c3419abdd226bb3a1cd5cc79dfc1016b53fa514b6cae",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374452,
+          "seconds": 12.033150600999988,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231102_071736/EOB/array.npy",
+          "file_sha256": "1226abc4a98f3bb9494e251f374047299b39a93063b10c82f50018aa521b2d41",
+          "array_sha256": "4cd9ca435378fb17fa513631a81f8b95e14578d708c8ef49517e315d0112c5cb",
+          "receipt": "jobs/GW231102_071736/EOB/RESULT.json",
+          "receipt_sha256": "7f39ebbce2ebfa290cb991e9bfc6d40fbddb358be79404bf6b0fdb13d1680e9e"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231108_125142",
+      "cohort": "confirm",
+      "parameter_sha256": "4c4b708b2ad52e18696e7d01e85b224b7276d915cbea5d58aca0bf35f89e3e82",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231108_125142",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "4c4b708b2ad52e18696e7d01e85b224b7276d915cbea5d58aca0bf35f89e3e82",
+          "context_sha256": "4f6547f73c0268870a752a4c6b18a36089b09bf99f46a2d2905deec9679dc327",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 133248,
+          "seconds": 2.495971012000041,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.628896041212895e-08,
+          "array": "jobs/GW231108_125142/XPHM/array.npy",
+          "file_sha256": "63eefff7cbf9cf0095e638641cf4561635c207bdbe8478979297d69ae2695f6d",
+          "array_sha256": "ff8eed365c04e2fc25cadc193131ddf1a76c699b294839feba3c6f7c3815f95b",
+          "receipt": "jobs/GW231108_125142/XPHM/RESULT.json",
+          "receipt_sha256": "94e21f9eb0fd9a14af3e511e54894a908f752c55c0e1fa247d1d68f070abd4c7"
+        },
+        "EOB": {
+          "event": "GW231108_125142",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "4c4b708b2ad52e18696e7d01e85b224b7276d915cbea5d58aca0bf35f89e3e82",
+          "context_sha256": "4f6547f73c0268870a752a4c6b18a36089b09bf99f46a2d2905deec9679dc327",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 385136,
+          "seconds": 12.44471423199991,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231108_125142/EOB/array.npy",
+          "file_sha256": "9fa905e93acea216760defddb60eb38cb35ffb869c9afc1b6c6c268000946888",
+          "array_sha256": "283f21fed76698d58517d4c9110b556629b0a0243207a6743f1ca5498d828167",
+          "receipt": "jobs/GW231108_125142/EOB/RESULT.json",
+          "receipt_sha256": "fbe1fb6e43924fb7376d264491c4dce0894cd64cb83a16a0264bb2ffbbaa1740"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231206_233134",
+      "cohort": "confirm",
+      "parameter_sha256": "0cec14108597d51d643084f3955bc55a06eacd7946cace0c3321da97e77a8255",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231206_233134",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "0cec14108597d51d643084f3955bc55a06eacd7946cace0c3321da97e77a8255",
+          "context_sha256": "edd53df85e0cb065371f3e9563a48294ed47377252d1a393fd5bc694c06d0a48",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 115912,
+          "seconds": 2.707561577999968,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.549784994086705e-08,
+          "array": "jobs/GW231206_233134/XPHM/array.npy",
+          "file_sha256": "db5f5c1687188e5a28070db35b61821acbfd10b2bb98d3bd4f0f344b3234b49f",
+          "array_sha256": "20a9fe1cf75f3afcd8910fa155ece9e991ca502359bc8d28490ac600f78dbb41",
+          "receipt": "jobs/GW231206_233134/XPHM/RESULT.json",
+          "receipt_sha256": "ce1a1e97f1c89b893c924bd2a72f17260fa37478bf44a512519dfe503b82ae76"
+        },
+        "EOB": {
+          "event": "GW231206_233134",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "0cec14108597d51d643084f3955bc55a06eacd7946cace0c3321da97e77a8255",
+          "context_sha256": "edd53df85e0cb065371f3e9563a48294ed47377252d1a393fd5bc694c06d0a48",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 378776,
+          "seconds": 11.017335247999995,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231206_233134/EOB/array.npy",
+          "file_sha256": "8a8711de3176b533319516d5390dd673118dee48bde0abdf1c58015a8994440d",
+          "array_sha256": "8aa93b0d2d0cb70c0530413c146167686f94e45f7a2b8cddea91305707f1ffb0",
+          "receipt": "jobs/GW231206_233134/EOB/RESULT.json",
+          "receipt_sha256": "7f7b61ca23cce47b603b30ccd981f0f193a237a58b06b7aa129b8ce0e44a84ef"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231206_233901",
+      "cohort": "confirm",
+      "parameter_sha256": "8fbd42ce7cafe546675b79a760e7f69e568b0e719c53f4c0b7c6c12b017e3724",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231206_233901",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "8fbd42ce7cafe546675b79a760e7f69e568b0e719c53f4c0b7c6c12b017e3724",
+          "context_sha256": "efb0d8a993b11fa2dd804a91c7b6256521b00fd64ee531e8a5b392d7ae915aef",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 123904,
+          "seconds": 2.9019531259999667,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.575327883677493e-08,
+          "array": "jobs/GW231206_233901/XPHM/array.npy",
+          "file_sha256": "0c2b1407c49cd7a58988d455db582786a7a71e79440a7dbd293647a46082001f",
+          "array_sha256": "a46011ab06042c3355cbd687d06f9198256af82ae956d789cba241b9e65239c5",
+          "receipt": "jobs/GW231206_233901/XPHM/RESULT.json",
+          "receipt_sha256": "8041224f3357f60aae1d946cd64cd47037eba0d5fab8b796694cee2bd5d7ec43"
+        },
+        "EOB": {
+          "event": "GW231206_233901",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "8fbd42ce7cafe546675b79a760e7f69e568b0e719c53f4c0b7c6c12b017e3724",
+          "context_sha256": "efb0d8a993b11fa2dd804a91c7b6256521b00fd64ee531e8a5b392d7ae915aef",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 379864,
+          "seconds": 12.226519233999966,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231206_233901/EOB/array.npy",
+          "file_sha256": "6472653d53f9d9287edb82e8bbd40f1eef03bb27678b808dab9a0d42423ba953",
+          "array_sha256": "ef6d10c56d18cdb71bff80064bc361bd19b21f298e857f4686232e860cb8e33a",
+          "receipt": "jobs/GW231206_233901/EOB/RESULT.json",
+          "receipt_sha256": "a23d6124886b6b4fb4b5eeb06b840d9c9c0edbb4240db2095eaa157e7bd014db"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231224_024321",
+      "cohort": "confirm",
+      "parameter_sha256": "5448e70b1bfcf026ac31be81857e2bec58ed069a5af9406f4e20058406acb95f",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231224_024321",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "5448e70b1bfcf026ac31be81857e2bec58ed069a5af9406f4e20058406acb95f",
+          "context_sha256": "35752610ec929ca2251efa1d2602f71d5463fb0eb13b33fb81c31ad5b190f52c",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 147316,
+          "seconds": 4.180834050000044,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.600563046541823e-08,
+          "array": "jobs/GW231224_024321/XPHM/array.npy",
+          "file_sha256": "75c9bca18368a47c9bb7c8e8c5e69913e224493616cdf24c275b73baff6e1f7f",
+          "array_sha256": "acd56d402cedf943871a1c6234d703edf2e3f530915619e183fd76d57cf719af",
+          "receipt": "jobs/GW231224_024321/XPHM/RESULT.json",
+          "receipt_sha256": "2e77d6a3c577ec12a25f070d9d3e6a592e115643e771834cda4541e33b12e34c"
+        },
+        "EOB": {
+          "event": "GW231224_024321",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "5448e70b1bfcf026ac31be81857e2bec58ed069a5af9406f4e20058406acb95f",
+          "context_sha256": "35752610ec929ca2251efa1d2602f71d5463fb0eb13b33fb81c31ad5b190f52c",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 469736,
+          "seconds": 14.472189302999936,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231224_024321/EOB/array.npy",
+          "file_sha256": "3d89a54f1d5d0bd36c71299d9b9920dd95d033bb4336cdb2da203c7793040f5e",
+          "array_sha256": "05a822db50398066a0eb63dc745617107d6df5379311bf0caa89b37220729236",
+          "receipt": "jobs/GW231224_024321/EOB/RESULT.json",
+          "receipt_sha256": "9d1817bd87ef246369dbe112321f88a2dba4180296684cf66d652c4d3304cec0"
+        }
+      },
+      "available": true
+    },
+    {
+      "event": "GW231226_101520",
+      "cohort": "confirm",
+      "parameter_sha256": "c35941ebc477d35dee8a12b1af32e1c39cbcd8a938a66c4422bf7f2fe79a74d6",
+      "jobs": {
+        "XPHM": {
+          "event": "GW231226_101520",
+          "family": "XPHM",
+          "actual_model": "IMRPhenomXPHM",
+          "parameter_sha256": "c35941ebc477d35dee8a12b1af32e1c39cbcd8a938a66c4422bf7f2fe79a74d6",
+          "context_sha256": "41bd945efca0c6d99c09bd81b272c96e31db64571bae90f353d9ec0838074636",
+          "retry_factors": [],
+          "worker_peak_RSS_sampled_KiB": 131968,
+          "seconds": 3.306484476000037,
+          "reason": null,
+          "status": "AVAILABLE",
+          "reference_relative_L2_error": 3.538753115263666e-08,
+          "array": "jobs/GW231226_101520/XPHM/array.npy",
+          "file_sha256": "3b9cdbf9c517df8d02656abe63ef84bfd266a02d1d815e69b90b44c38f85b785",
+          "array_sha256": "007db5868970e7c712f8a9990a9ae5b84b86f01783f434f25cba6e14e8e9029f",
+          "receipt": "jobs/GW231226_101520/XPHM/RESULT.json",
+          "receipt_sha256": "52095665e521741054e5a3136e2e03763ba2868f5d643cf9f01bb65169c3143e"
+        },
+        "EOB": {
+          "event": "GW231226_101520",
+          "family": "EOB",
+          "actual_model": "SEOBNRv5PHM",
+          "parameter_sha256": "c35941ebc477d35dee8a12b1af32e1c39cbcd8a938a66c4422bf7f2fe79a74d6",
+          "context_sha256": "41bd945efca0c6d99c09bd81b272c96e31db64571bae90f353d9ec0838074636",
+          "retry_factors": [
+            1
+          ],
+          "worker_peak_RSS_sampled_KiB": 374144,
+          "seconds": 13.049461913999949,
+          "reason": null,
+          "status": "AVAILABLE",
+          "array": "jobs/GW231226_101520/EOB/array.npy",
+          "file_sha256": "8e41a8fb0cf3bfe83ed40fe7897d6bf8757aae6333aca992c3db780d999c011e",
+          "array_sha256": "2f057606f6a1e51dd6c4dfe6e108814b1939f41e7c5e7798eb1f20e4b5c45274",
+          "receipt": "jobs/GW231226_101520/EOB/RESULT.json",
+          "receipt_sha256": "c3cd70a2b00dcb46d977c97becfec41680f3fa6e0595bcb46ae084dc67fb48ff"
+        }
+      },
+      "available": true
+    }
+  ],
+  "logical_jobs": 88,
+  "available_pairs": 44,
+  "internal_model_calls": 90,
+  "active_runner_seconds": 817.79727021,
+  "strain_access": false,
+  "o4c_access": false,
+  "qualification_authorized": false
+}
